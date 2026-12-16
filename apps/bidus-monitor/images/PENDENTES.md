@@ -1,0 +1,26 @@
+# Imagens pendentes — Monitor Lorcana + Union Arena
+
+Gerado em 2026-12-16T13:12:37.888Z. OK: 169 · Placeholder (imagem genérica, trocar): 15 · Download falhou: 0 · Sem fonte: 3.
+
+Para cada item abaixo, salvar a foto oficial da embalagem/carta em `images/<products|singles>/<refId>.jpg` (ou .png) e rodar `node tools/fetch-images.cjs --force --only missing` de novo, ou preencher `image` no arquivo de dados.
+
+| Item | Tipo | Nome | Fonte conhecida | Situação |
+| --- | --- | --- | --- | --- |
+| `lor-curators-collection-heroines` | Produto | Disney Lorcana TCG: Curator's Collection: Heroines Edition | [link](https://tcgplayer-cdn.tcgplayer.com/product/702474_in_1000x1000.jpg) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-jp-ua63bt` | Produto | UNION ARENA ブースターパック 涼宮ハルヒの憂鬱【UA63BT】 — Booster Box (16 packs × 8 cards) | [link](https://unionarena-tcg.com/jp/images/products/boosters/shs-1/img_item01.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-playmat-ap-kgr-1` | Produto | UNION ARENA Playmat & Action Point Cards Set KAGURABACHI | [link](https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/kgr-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-playmat-ap-slg-1` | Produto | UNION ARENA Playmat & Action Point Cards Set SOLO LEVELING | [link](https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/slg-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue01dc` | Produto | UNION ARENA ADVANCED DECK BLEACH: Thousand-Year Blood War [UE01DC] | [link](https://www.unionarena-tcg.com/na/images/products/decks/dc-blc/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue01nc` | Produto | UNION ARENA NEW CARD SELECTION BLEACH: Thousand-Year Blood War [UE01NC] | [link](https://www.unionarena-tcg.com/na/images/products/other/new_card_selection/blc/img_thumbnail_blc.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue19bt` | Produto | UNION ARENA BOOSTER PACK SAKAMOTO DAYS [UE19BT] — Booster Box (16 packs) | [link](https://tcgplayer-cdn.tcgplayer.com/product/666606_in_1000x1000.jpg) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue26bt` | Produto | UNION ARENA BOOSTER PACK GURREN LAGANN [UE26BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/ttg-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue27bt` | Produto | UNION ARENA BOOSTER PACK Umamusume: Pretty Derby [UE27BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/upd-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue27st` | Produto | UNION ARENA STARTER DECK Umamusume: Pretty Derby [UE27ST] | [link](https://www.unionarena-tcg.com/na/images/products/decks/upd-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue28bt` | Produto | UNION ARENA BOOSTER PACK D.Gray-man [UE28BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/dgm-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue29bt` | Produto | UNION ARENA BOOSTER PACK Puella Magi Madoka Magica [UE29BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/mmm-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue30bt` | Produto | UNION ARENA BOOSTER PACK Mushoku Tensei Jobless Reincarnation [UE30BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/mst-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue31bt` | Produto | UNION ARENA SPECIAL BOOSTER PACK ARKNIGHTS [UE31BT] — Booster Box (16 packs) | [link](https://www.unionarena-tcg.com/na/images/products/boosters/ark-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `ua-ue31st` | Produto | UNION ARENA STARTER DECK ARKNIGHTS [UE31ST] | [link](https://www.unionarena-tcg.com/na/images/products/decks/ark-1/img_thumbnail.png) | placeholder — imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir |
+| `lor-cosmic-quest-bb` | Produto | Disney Lorcana TCG: Cosmic Quest — Booster Box (anunciado) | — | sem fonte — sem URL de imagem na pesquisa |
+| `ua-jp-ua62bt` | Produto | UNION ARENA ブースターパック 『ジョジョの奇妙な冒険』シリーズ [UA62BT] — Booster Box (16 packs × 8 cards) | — | sem fonte — sem URL de imagem na pesquisa |
+| `ua-jp-ua62st` | Produto | UNION ARENA STARTER DECK 『ジョジョの奇妙な冒険』シリーズ [UA62ST] | — | sem fonte — sem URL de imagem na pesquisa |

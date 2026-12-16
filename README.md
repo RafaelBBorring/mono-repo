@@ -28,3 +28,4 @@ No Dokploy, aponte o "Build Path" para `apps/nome-do-projeto`.
 |---------|-------|-----------|
 | Codex Arcanum | `apps/codex-arcanum` | Gerador de fichas de personagem RPG com IA |
 | Morpheus | `apps/Morpheus` | Plataforma SaaS de gestao clinica para consultorios de psicologia |
+| Bidus Monitor | `apps/bidus-monitor` | Monitor de precos Lorcana + Union Arena (selados e cartas avulsas) |

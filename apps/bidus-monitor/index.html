@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monitor de Preços — Lorcana + Union Arena | Bidus House</title>
+<meta name="description" content="Monitor de preços de selados e cartas avulsas de Disney Lorcana e Union Arena — Bidus House. Menor preço BR e US, preço oficial, estoque, tendência e hype.">
+<meta name="color-scheme" content="dark light">
+<script>
+  /* Tema escuro é o padrão na primeira visita; só troca para claro se salvo pelo botão. */
+  (function () {
+    var t = 'dark';
+    try { if (localStorage.getItem('bidus.monitor.theme') === 'light') t = 'light'; } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ Cabeçalho fixo ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">BH</span>
+      <div class="brand-text">
+        <h1>Bidus House — Monitor Lorcana + Union Arena</h1>
+        <p class="brand-sub">Selados, cartas avulsas, hype e calendário de lançamentos</p>
+      </div>
+    </div>
+    <div class="topbar-meta">
+      <div class="meta-item">
+        <span class="meta-label">Atualizado em</span>
+        <strong id="meta-updated">—</strong>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Câmbio</span>
+        <strong id="meta-fx">—</strong>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Mudar para tema claro" title="Alternar tema claro/escuro">
+      <svg class="ico ico-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="ico ico-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Seções do monitor">
+    <a class="tab" id="tab-destaques" role="tab" data-tab="destaques" href="#destaques" aria-controls="sec-destaques" aria-selected="false" tabindex="-1">Destaques</a>
+    <a class="tab" id="tab-produtos" role="tab" data-tab="produtos" href="#produtos" aria-controls="sec-produtos" aria-selected="false" tabindex="-1">Produtos</a>
+    <a class="tab" id="tab-cartas" role="tab" data-tab="cartas" href="#cartas" aria-controls="sec-cartas" aria-selected="false" tabindex="-1">Cartas avulsas</a>
+    <a class="tab" id="tab-hype" role="tab" data-tab="hype" href="#hype" aria-controls="sec-hype" aria-selected="false" tabindex="-1">Hype &amp; Previsões</a>
+    <span class="tab-indicator" id="tab-indicator" aria-hidden="true"></span>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ DESTAQUES ============ -->
+  <section id="sec-destaques" class="section" role="tabpanel" aria-labelledby="tab-destaques" hidden>
+    <div class="section-head hl-head">
+      <div>
+        <h2 id="h-destaques">Destaques</h2>
+        <p class="section-sub">Curadoria do que está mais cobiçado agora: selados, cartas avulsas e o que deve estourar.</p>
+      </div>
+      <span class="curation" id="hl-curation" hidden></span>
+    </div>
+    <div id="watch-strip" hidden></div>
+    <div id="highlights-content"></div>
+  </section>
+
+  <!-- ============ PRODUTOS ============ -->
+  <section id="sec-produtos" class="section" role="tabpanel" aria-labelledby="tab-produtos" hidden>
+    <div class="section-head">
+      <h2 id="h-produtos">Produtos selados</h2>
+      <p class="section-sub">Caixas, decks e pacotes de Lorcana e Union Arena. Clique em um card para ver todas as lojas, o histórico e as observações.</p>
+    </div>
+
+    <div class="filters" role="search">
+      <label class="field">
+        <span>Jogo</span>
+        <select id="f-game">
+          <option value="all">Todos</option>
+          <option value="lorcana">Lorcana</option>
+          <option value="union-arena">Union Arena</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Tipo</span>
+        <select id="f-type">
+          <option value="all">Todos</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Franquia</span>
+        <select id="f-franchise">
+          <option value="all">Todas</option>
+        </select>
+      </label>
+
+      <label class="field field-check">
+        <input type="checkbox" id="f-stock">
+        <span>Só com estoque</span>
+      </label>
+
+      <label class="field field-search">
+        <span>Buscar</span>
+        <input type="search" id="f-q" placeholder="nome, código ou franquia" autocomplete="off">
+      </label>
+
+      <label class="field">
+        <span>Ordenar por</span>
+        <select id="f-sort">
+          <option value="relevance">Relevância (hype)</option>
+          <option value="name">Nome (A–Z)</option>
+          <option value="priceBR">Menor preço BR</option>
+          <option value="priceUS">Menor preço US</option>
+          <option value="drop">Maior queda</option>
+          <option value="official">Preço oficial</option>
+        </select>
+      </label>
+
+      <button type="button" class="btn ghost watch-toggle" id="f-watch" data-action="toggle-watch-filter" data-scope="products" aria-pressed="false" title="Mostrar só itens que você acompanha">
+        <span class="star-ico" aria-hidden="true">★</span> Acompanhando
+      </button>
+
+      <button type="button" class="btn ghost" id="f-clear">Limpar filtros</button>
+    </div>
+
+    <div class="list-bar">
+      <span class="count" id="f-count">0 itens</span>
+      <span class="sort-indicator" id="f-sort-info" aria-live="polite"></span>
+      <span class="hint">Preços em R$ e US$ · conversão aproximada pelo câmbio do dia</span>
+    </div>
+
+    <div class="active-filters" id="f-active" aria-label="Filtros ativos" hidden></div>
+
+    <div class="grid" id="grid-produtos"></div>
+  </section>
+
+  <!-- ============ CARTAS AVULSAS ============ -->
+  <section id="sec-cartas" class="section" role="tabpanel" aria-labelledby="tab-cartas" hidden>
+    <div class="section-head">
+      <h2 id="h-cartas">Cartas avulsas</h2>
+      <p class="section-sub">Staples competitivos e cartas de colecionador. A cotação US usa o market price do TCGplayer quando disponível; o melhor preço BR vem das lojas brasileiras.</p>
+    </div>
+
+    <div class="filters" role="search">
+      <label class="field">
+        <span>Jogo</span>
+        <select id="s-game">
+          <option value="all">Todos</option>
+          <option value="lorcana">Lorcana</option>
+          <option value="union-arena">Union Arena</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Papel</span>
+        <select id="s-role">
+          <option value="all">Todos</option>
+          <option value="staple">Staple</option>
+          <option value="collector">Colecionador</option>
+          <option value="both">Ambos</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Raridade</span>
+        <select id="s-rarity">
+          <option value="all">Todas</option>
+        </select>
+      </label>
+
+      <label class="field field-search">
+        <span>Buscar</span>
+        <input type="search" id="s-q" placeholder="nome, set ou raridade" autocomplete="off">
+      </label>
+
+      <label class="field">
+        <span>Ordenar por</span>
+        <select id="s-sort">
+          <option value="priceUS">Menor preço US</option>
+          <option value="drop">Maior queda</option>
+          <option value="name">Nome (A–Z)</option>
+        </select>
+      </label>
+
+      <button type="button" class="btn ghost watch-toggle" id="s-watch" data-action="toggle-watch-filter" data-scope="singles" aria-pressed="false" title="Mostrar só cartas que você acompanha">
+        <span class="star-ico" aria-hidden="true">★</span> Acompanhando
+      </button>
+
+      <button type="button" class="btn ghost" id="s-clear">Limpar filtros</button>
+    </div>
+
+    <div class="list-bar">
+      <span class="count" id="s-count">0 itens</span>
+      <span class="sort-indicator" id="s-sort-info" aria-live="polite"></span>
+      <span class="hint">Clique em uma linha para ver todas as ofertas e o histórico</span>
+    </div>
+
+    <div class="active-filters" id="s-active" aria-label="Filtros ativos" hidden></div>
+
+    <div class="table-wrap">
+      <table class="singles" id="tabela-cartas">
+        <thead>
+          <tr>
+            <th scope="col">Carta</th>
+            <th scope="col">Raridade</th>
+            <th scope="col">Papel</th>
+            <th scope="col">Por que é procurada</th>
+            <th scope="col">Cotação US</th>
+            <th scope="col">Melhor BR</th>
+            <th scope="col">Tendência</th>
+            <th scope="col"><span class="sr-only">Detalhes</span></th>
+          </tr>
+        </thead>
+        <tbody id="tbody-cartas"></tbody>
+      </table>
+      <div id="cartas-vazio"></div>
+    </div>
+  </section>
+
+  <!-- ============ HYPE ============ -->
+  <section id="sec-hype" class="section" role="tabpanel" aria-labelledby="tab-hype" hidden>
+    <div class="section-head">
+      <h2 id="h-hype">Hype &amp; Previsões</h2>
+      <p class="section-sub">O que a comunidade está procurando hoje, o que deve estourar e o calendário de lançamentos.</p>
+    </div>
+    <div id="hype-content"></div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p>Bidus House — monitor interno de preços. Dados atualizados manualmente pela rotina da loja; confira sempre na loja antes de comprar.</p>
+  <p class="foot-small">Página estática, sem dependências externas. Abra <code>index.html</code> direto no navegador.</p>
+</footer>
+
+<!-- Aviso breve (acompanhar / retirar) -->
+<div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+
+<!-- Voltar ao topo -->
+<button type="button" class="to-top" id="to-top" aria-label="Voltar ao topo" title="Voltar ao topo" hidden>
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<!-- ============ Modal de detalhe ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-action="close-modal"></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button type="button" class="modal-x" data-action="close-modal" aria-label="Fechar detalhe">×</button>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<noscript>
+  <div class="noscript">Este monitor precisa de JavaScript ativado para montar as listas e os filtros.</div>
+</noscript>
+
+<!-- Dados: JS puro, sem fetch(). A rotina de atualização reescreve estes arquivos. -->
+<script src="data/products.js"></script>
+<script src="data/singles.js"></script>
+<script src="data/hype.js"></script>
+<script src="data/highlights.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

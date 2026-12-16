@@ -13,6 +13,7 @@ on:
       - 'apps/codex-arcanum/**'
       - 'apps/Poseidon/**'
       - 'apps/System-Drako/**'
+      - 'apps/bidus-monitor/**'
       - '.github/workflows/deploy-olympo.yml'
   workflow_dispatch:
 
@@ -204,6 +205,10 @@ jobs:
           mkdir -p _site/system-drako
           cp -r apps/System-Drako/dist/* _site/system-drako/
           cp apps/System-Drako/dist/index.html _site/system-drako/404.html
+
+          # Bidus Monitor → /bidus-monitor/ (site estático, sem build)
+          mkdir -p _site/bidus-monitor
+          cp -r apps/bidus-monitor/* _site/bidus-monitor/
 
           touch _site/.nojekyll
 

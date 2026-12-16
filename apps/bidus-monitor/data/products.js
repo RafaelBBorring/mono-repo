@@ -1,0 +1,6219 @@
+window.__BIDUS__ = window.__BIDUS__ || {};
+window.__BIDUS__.products = {
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T10:40:00-03:00",
+  "fx": {
+    "usdBrl": 5.7868,
+    "updatedAt": "2026-12-16T09:35:00-03:00"
+  },
+  "items": [
+    {
+      "id": "ua-ue01bt",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War [UE01BT] — Booster Box (16 packs)",
+      "code": "UE01BT",
+      "edition": "EN",
+      "releaseDate": "2024-10-04",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/blc-1.php"
+      },
+      "image": "images/products/ua-ue01bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552230_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Primeiro set do jogo EN; pack a US$14 no TCGplayer (2,3× MSRP); pre-release 27/09/2024",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/552230",
+          "price": 184.21,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (snippet de busca do mesmo site mostrava US$182,23; TCGIndex: US$185,66)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue02bt",
+      "game": "union-arena",
+      "franchise": "Hunter x Hunter",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK HUNTER X HUNTER [UE02BT] — Booster Box (16 packs)",
+      "code": "UE02BT",
+      "edition": "EN",
+      "releaseDate": "2024-10-04",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/htr-1.php"
+      },
+      "image": "images/products/ua-ue02bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552227_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Set de lançamento; pack a US$8, box ~2× MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/552227",
+          "price": 164.79,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue03bt",
+      "game": "union-arena",
+      "franchise": "Jujutsu Kaisen",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Jujutsu Kaisen [UE03BT] — Booster Box (16 packs)",
+      "code": "UE03BT",
+      "edition": "EN",
+      "releaseDate": "2024-11-22",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/jjk-1.php"
+      },
+      "image": "images/products/ua-ue03bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552477_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "IP popular no Brasil; deck competitivo relevante (1 topo-4 nos Regionals 26-27)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/552477",
+          "price": 144.27,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (TCGIndex marca US$144,59 (−8,4% em 30 dias))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue04bt",
+      "game": "union-arena",
+      "franchise": "Code Geass: Lelouch of the Rebellion",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK CODE GEASS Lelouch of the Rebellion [UE04BT] — Booster Box (16 packs)",
+      "code": "UE04BT",
+      "edition": "EN",
+      "releaseDate": "2024-12-13",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/cgh-1.php"
+      },
+      "image": "images/products/ua-ue04bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/585094_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box próximo do MSRP (US$83); pack barato (US$2,17) — set frio",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/585094",
+          "price": 83.42,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue05bt",
+      "game": "union-arena",
+      "franchise": "Demon Slayer: Kimetsu no Yaiba",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Demon Slayer: Kimetsu no Yaiba [UE05BT] — Booster Box (16 packs)",
+      "code": "UE05BT",
+      "edition": "EN",
+      "releaseDate": "2025-01-24",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/kmy-1.php"
+      },
+      "image": "images/products/ua-ue05bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/603544_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Pack a US$24,94 e box a US$322 (4× MSRP): um dos sets mais caros e procurados do jogo",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/603544",
+          "price": 322.05,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via snippet da TCGplayer via busca em 2026-12-16 (9 anúncios a partir de US$370)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 322.05,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue06bt",
+      "game": "union-arena",
+      "franchise": "One Punch Man",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK ONE PUNCH MAN [UE06BT] — Booster Box (16 packs)",
+      "code": "UE06BT",
+      "edition": "EN",
+      "releaseDate": "2025-03-07",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/opm-1.php"
+      },
+      "image": "images/products/ua-ue06bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/604236_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Subiu ~35% desde out/2026 (maior alta entre os boxes UA)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/604236",
+          "price": 135.23,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (+US$29,71 em 30 dias)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue07bt",
+      "game": "union-arena",
+      "franchise": "Sword Art Online",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Sword Art Online [UE07BT] — Booster Box (16 packs)",
+      "code": "UE07BT",
+      "edition": "EN",
+      "releaseDate": "2025-05-02",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/sao-1.php"
+      },
+      "image": "images/products/ua-ue07bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/620565_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box a US$158 (2× MSRP); 2º set de SAO (UEX06BT) mais barato",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/620565",
+          "price": 158.32,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue08bt",
+      "game": "union-arena",
+      "franchise": "Black Clover",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Black Clover [UE08BT] — Booster Box (16 packs)",
+      "code": "UE08BT",
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/bcv-1.php"
+      },
+      "image": "images/products/ua-ue08bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607857_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Box a US$264, pack a US$18,43 — set forte no competitivo",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607857",
+          "price": 264.58,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via snippet da TCGplayer via busca em 2026-12-16 (16 anúncios a partir de US$289)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 264.58,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex01bt",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War Vol.2 [UEX01BT] — Booster Box (16 packs)",
+      "code": "UEX01BT",
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_blc.php"
+      },
+      "image": "images/products/ua-uex01bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607851_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Vol.2 de Bleach a US$193; Vol.3 (UEX08BT) novato pode puxar demanda",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607851",
+          "price": 193.27,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (TCGIndex marca US$194,03)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex02bt",
+      "game": "union-arena",
+      "franchise": "Jujutsu Kaisen",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK JUJUTSU KAISEN Vol.2 [UEX02BT] — Booster Box (16 packs)",
+      "code": "UEX02BT",
+      "edition": "EN",
+      "releaseDate": "2025-06-27",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_jjk.php"
+      },
+      "image": "images/products/ua-uex02bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607882_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Pack a US$18, box a US$190 (2,4× MSRP); subiu de US$31 para US$165 em um ano",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607882",
+          "price": 190.35,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (snippet em cache da TCGplayer mostrava market US$191,35 (24 anúncios a partir de US$165))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 190.35,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue09bt",
+      "game": "union-arena",
+      "franchise": "Fullmetal Alchemist",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK FULLMETAL ALCHEMIST [UE09BT] — Booster Box (16 packs)",
+      "code": "UE09BT",
+      "edition": "EN",
+      "releaseDate": "2025-07-25",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/fma-1.php"
+      },
+      "image": "images/products/ua-ue09bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625108_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$98, próximo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625108",
+          "price": 97.86,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue10bt",
+      "game": "union-arena",
+      "franchise": "Attack on Titan",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Attack on Titan [UE10BT] — Booster Box (16 packs)",
+      "code": "UE10BT",
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/aot-1.php"
+      },
+      "image": "images/products/ua-ue10bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625102_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$92; Vol.2 (UEX07BT) quase no MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625102",
+          "price": 92.44,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex03bt",
+      "game": "union-arena",
+      "franchise": "Code Geass: Lelouch of the Rebellion",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK CODE GEASS Lelouch of the Rebellion Vol.2 [UEX03BT] — Booster Box (16 packs)",
+      "code": "UEX03BT",
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_cgh.php"
+      },
+      "image": "images/products/ua-uex03bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/646794_in_1000x1000.jpg",
+      "hype": 1,
+      "hypeNote": "Box mais barato do jogo (US$65, abaixo do MSRP) — set frio",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/646794",
+          "price": 65.49,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue11bt",
+      "game": "union-arena",
+      "franchise": "Rurouni Kenshin",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Rurouni Kenshin [UE11BT] — Booster Box (16 packs)",
+      "code": "UE11BT",
+      "edition": "EN",
+      "releaseDate": "2025-09-26",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/rnk-1.php"
+      },
+      "image": "images/products/ua-ue11bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/626502_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$90; aparece em top-4 dos Regionals",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/626502",
+          "price": 90.07,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex04bt",
+      "game": "union-arena",
+      "franchise": "Hunter x Hunter",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK HUNTER X HUNTER Vol.2 [UEX04BT] — Booster Box (16 packs)",
+      "code": "UEX04BT",
+      "edition": "EN",
+      "releaseDate": "2025-09-26",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_htr.php"
+      },
+      "image": "images/products/ua-uex04bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624229_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$101 (+16% em 30 dias)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/624229",
+          "price": 100.9,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (+US$16,02 em 30 dias)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue12bt",
+      "game": "union-arena",
+      "franchise": "Kaiju No. 8",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Kaiju No. 8 [UE12BT] — Booster Box (16 packs)",
+      "code": "UE12BT",
+      "edition": "EN",
+      "releaseDate": "2025-10-31",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/kj8-1.php"
+      },
+      "image": "images/products/ua-ue12bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625081_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$99",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625081",
+          "price": 98.73,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue13bt",
+      "game": "union-arena",
+      "franchise": "Yu Yu Hakusho: Ghost Files",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Yu Yu Hakusho: Ghost Files [UE13BT] — Booster Box (16 packs)",
+      "code": "UE13BT",
+      "edition": "EN",
+      "releaseDate": "2025-10-31",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/yyh-1.php"
+      },
+      "image": "images/products/ua-ue13bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/635348_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box no MSRP (US$79); clássico com apelo nostálgico no Brasil",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/635348",
+          "price": 79.02,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue14bt",
+      "game": "union-arena",
+      "franchise": "Goddess of Victory: NIKKE",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK GODDESS OF VICTORY: NIKKE [UE14BT] — Booster Box (16 packs)",
+      "code": "UE14BT",
+      "edition": "EN",
+      "releaseDate": "2025-11-28",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/nik-1.php"
+      },
+      "image": "images/products/ua-ue14bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/638096_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box abaixo do MSRP (US$75); Precious Booster (UP01BT) é o produto quente da franquia",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/638096",
+          "price": 75.37,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex05bt",
+      "game": "union-arena",
+      "franchise": "Demon Slayer: Kimetsu no Yaiba",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Demon Slayer: Kimetsu no Yaiba Vol.2 [UEX05BT] — Booster Box (16 packs)",
+      "code": "UEX05BT",
+      "edition": "EN",
+      "releaseDate": "2025-12-12",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_kmy.php"
+      },
+      "image": "images/products/ua-uex05bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/642799_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Vol.2 de Demon Slayer a US$162 (2× MSRP), pack a US$13",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/642799",
+          "price": 161.58,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue15bt",
+      "game": "union-arena",
+      "franchise": "Evangelion: New Theatrical Edition",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Evangelion: New Theatrical Edition [UE15BT] — Booster Box (16 packs)",
+      "code": "UE15BT",
+      "edition": "EN",
+      "releaseDate": "2026-01-30",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/eva-1.php"
+      },
+      "image": "images/products/ua-ue15bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660052_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box a US$150; 6 top-4 nos Regionals 26-27",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660052",
+          "price": 150.52,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex06bt",
+      "game": "union-arena",
+      "franchise": "Sword Art Online",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Sword Art Online Vol.2 [UEX06BT] — Booster Box (16 packs)",
+      "code": "UEX06BT",
+      "edition": "EN",
+      "releaseDate": "2026-01-30",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_sao.php"
+      },
+      "image": "images/products/ua-uex06bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660047_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$99",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660047",
+          "price": 99.3,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue16bt",
+      "game": "union-arena",
+      "franchise": "Kagurabachi",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK KAGURABACHI [UE16BT] — Booster Box (16 packs)",
+      "code": "UE16BT",
+      "edition": "EN",
+      "releaseDate": "2026-02-27",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/kgr-1.php"
+      },
+      "image": "images/products/ua-ue16bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660060_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Box mais caro do jogo (US$492, 6× MSRP); chase Chihiro Rokuhira SR***; 4 top-4 nos Regionals",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660060",
+          "price": 491.76,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch e TCGIndex em 2026-12-16"
+        },
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-kagurabachi-booster-box-pre-order",
+          "price": 134.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: esgotado (US$134,99; preço antigo de pré-venda)"
+        },
+        {
+          "store": "Tako Games & Collectibles",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://takognc.com/products/union-arena-kagurabachi-booster-box-ue16bt",
+          "price": 79.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: esgotado (US$79,99)"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+kagurabachi+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+kagurabachi+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-kagurabachi-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 491.76,
+          "bestBR": null
+        }
+      ],
+      "notes": "Menor listagem vista em dez/2026: US$572 (acima do market de US$491,76, parado desde 30/11). Market baseado em poucas vendas — um único anúncio move o preço."
+    },
+    {
+      "id": "ua-ue17bt",
+      "game": "union-arena",
+      "franchise": "Solo Leveling",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK SOLO LEVELING [UE17BT] — Booster Box (16 packs; TCGplayer lista 1ª e 2ª edição)",
+      "code": "UE17BT",
+      "edition": "EN",
+      "releaseDate": "2026-03-20",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/slg-1.php"
+      },
+      "image": "images/products/ua-ue17bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660067_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Set vencedor de 5 dos 7 Regionals 26-27; 1ª edição a US$229, 2ª edição a US$167 (TCGplayer 709842)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660067",
+          "price": 229.28,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (1ª edição; −US$47,76 em 30 dias)"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/709842",
+          "price": 195.52,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Hoard (tryhoard) em 2026-12-16 (2ª edição; valor anterior (US$167,27) era o menor anúncio, não o market price)"
+        },
+        {
+          "store": "MGH Collectibles",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.mghcollectibles.com/product-page/union-arena-solo-leveling-booster-box",
+          "price": 269.95,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$269,95; resta 1 unidade"
+        },
+        {
+          "store": "KanZenGames",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://kanzengames.com/products/union-arena-tcg-solo-leveling-booster-box",
+          "price": 249.95,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+solo+leveling+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+solo+leveling+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-solo-leveling-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 195.52,
+          "bestBR": null
+        }
+      ],
+      "notes": "Existem duas edições na TCGplayer: 1ª (660067, com AP serializado) e 2ª (709842). Em queda: -48 em 30 dias (1ª ed.)."
+    },
+    {
+      "id": "ua-ue18bt",
+      "game": "union-arena",
+      "franchise": "Tokyo Ghoul",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Tokyo Ghoul series [UE18BT] — Booster Box (16 packs)",
+      "code": "UE18BT",
+      "edition": "EN",
+      "releaseDate": "2026-04-24",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/tkg-1.php"
+      },
+      "image": "images/products/ua-ue18bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660072_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box ~US$132; IP com fandom forte no Brasil",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660072",
+          "price": 132.01,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue19bt",
+      "game": "union-arena",
+      "franchise": "Sakamoto Days",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK SAKAMOTO DAYS [UE19BT] — Booster Box (16 packs)",
+      "code": "UE19BT",
+      "edition": "EN",
+      "releaseDate": "2026-05-29",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/smd-1.php"
+      },
+      "image": "images/products/ua-ue19bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666606_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box ~US$112 (+18,6% desde out/2026); 5 top-4 nos Regionals",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/666606",
+          "price": 111.87,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue20bt",
+      "game": "union-arena",
+      "franchise": "That Time I Got Reincarnated as a Slime",
+      "type": "special-booster",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK That Time I Got Reincarnated as a Slime [UE20BT] — Booster Box (16 packs)",
+      "code": "UE20BT",
+      "edition": "EN",
+      "releaseDate": "2026-06-26",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/tsk-1.php"
+      },
+      "image": "images/products/ua-ue20bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666597_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Special Booster (4 cores, ~200 cartas); box a US$163",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/666597",
+          "price": 163.16,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue21bt",
+      "game": "union-arena",
+      "franchise": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You [UE21BT] — Booster Box (16 packs)",
+      "code": "UE21BT",
+      "edition": "EN",
+      "releaseDate": "2026-07-10",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/rly-1.php"
+      },
+      "image": "images/products/ua-ue21bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/694936_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$135; nicho",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/694936",
+          "price": 134.86,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue22bt",
+      "game": "union-arena",
+      "franchise": "Chainsaw Man",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK CHAINSAW MAN [UE22BT] — Booster Box (16 packs)",
+      "code": "UE22BT",
+      "edition": "EN",
+      "releaseDate": "2026-07-31",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/csm-1.php"
+      },
+      "image": "images/products/ua-ue22bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685552_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "IP muito popular no Brasil; box a US$148 (quase 2× MSRP) e caindo desde o lançamento",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/685552",
+          "price": 148.57,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (TCGIndex marca US$148,86)"
+        },
+        {
+          "store": "GameNerdz",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.gamenerdz.com/union-arena-tcg-chainsaw-man-ue22bt-booster-box",
+          "price": 199.97,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$199,97; em estoque"
+        },
+        {
+          "store": "ToyWiz",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://toywiz.com/union-arena-tcg-chainsaw-man-series-1-booster-box-ue22bt-16-packs",
+          "price": 249.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$249,99; em estoque"
+        },
+        {
+          "store": "Double Infinity Gaming",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://doubleinfinitygaming.com/products/union-arena-chainsaw-man-booster-box-presale-expected-release-date-july-31st-2026",
+          "price": 139.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "Skybox Collectibles",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://skyboxct.com/products/bandai-union-arena-chainsaw-man-booster-box-ue22bt",
+          "price": 164,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "Best Buy",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.bestbuy.com/product/-/J3GWP8QT75",
+          "price": 214.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "Add to Cart ativo"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+chainsaw+man+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+chainsaw+man+booster+box&LH_BIN=1",
+          "price": 149.95,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via snippet do eBay via busca em 2026-12-16 (anúncio Buy It Now 'Factory Sealed NEW' com frete grátis)"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/unionarena/ue22bt-chainsaw-man",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página da edição só lista cartas avulsas; nenhum selado à venda em 16/12/2026"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-chainsaw-man-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 148.57,
+          "bestBR": null
+        }
+      ],
+      "notes": "UPC 810158838772. 13 cartas com ilustração exclusiva + AP serializado manuscrito (elenco JP)."
+    },
+    {
+      "id": "ua-ue23bt",
+      "game": "union-arena",
+      "franchise": "InuYasha",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK INUYASHA [UE23BT] — Booster Box (16 packs)",
+      "code": "UE23BT",
+      "edition": "EN",
+      "releaseDate": "2026-08-14",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/iys-1.php"
+      },
+      "image": "images/products/ua-ue23bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692504_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box a US$151 (quase 2× MSRP); clássico Rumiko Takahashi",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/692504",
+          "price": 150.81,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue24bt",
+      "game": "union-arena",
+      "franchise": "Re:ZERO -Starting Life in Another World-",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Re:ZERO -Starting Life in Another World- [UE24BT] — Booster Box (16 packs)",
+      "code": "UE24BT",
+      "edition": "EN",
+      "releaseDate": "2026-09-18",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/rez-1.php"
+      },
+      "image": "images/products/ua-ue24bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696138_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box abaixo do MSRP (US$76); caiu 28% desde out/2026",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/696138",
+          "price": 76.28,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+re%3Azero+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+rezero+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-rezero-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex07bt",
+      "game": "union-arena",
+      "franchise": "Attack on Titan",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Attack on Titan Vol.2 [UEX07BT] — Booster Box (16 packs)",
+      "code": "UEX07BT",
+      "edition": "EN",
+      "releaseDate": "2026-09-18",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_aot.php"
+      },
+      "image": "images/products/ua-uex07bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696147_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box no MSRP (US$82); primeira cor amarela de AoT",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/696147",
+          "price": 81.75,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        },
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-uex07bt-attack-on-titan-vol-2-booster-box-pre-order",
+          "price": 139.99,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$139,99; dados estruturados indicam o box em estoque, mas a página mostra 'Sold out' — confirmar"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/dp/B0HK9SJ4L5",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "ASIN B0HK9SJ4L5 (link divulgado pelo blog Joseph Writer Anderson); preço não lido (Amazon bloqueia com captcha)"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+attack+on+titan+vol+2+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-attack-on-titan-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 81.75,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-up01bt",
+      "game": "union-arena",
+      "franchise": "Goddess of Victory: NIKKE",
+      "type": "special-booster",
+      "name": "UNION ARENA PRECIOUS BOOSTER PACK GODDESS OF VICTORY: NIKKE [UP01BT] — Precious Booster Box (10 packs × 4 foil cards)",
+      "code": "UP01BT",
+      "edition": "EN",
+      "releaseDate": "2026-10-23",
+      "officialPrice": {
+        "value": 59.9,
+        "currency": "USD",
+        "label": "MSRP Bandai (10 packs × US$5.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/up_nik.php"
+      },
+      "image": "images/products/ua-up01bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704492_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Precious Booster (todas foil); box a US$51, abaixo do MSRP (10 × US$5,99 = US$59,90); set value alto no TCGplayer (US$10k)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/704492",
+          "price": 50.84,
+          "inStock": null,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-uex08bt",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War Vol.3 [UEX08BT] — Booster Box (16 packs)",
+      "code": "UEX08BT",
+      "edition": "EN",
+      "releaseDate": "2026-11-13",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ex_blc-3.php"
+      },
+      "image": "images/products/ua-uex08bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/708750_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Primeiro Vol.3 do jogo (Part 3 do anime); box a US$115 e subindo (+US$17 em 30 dias)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/708750",
+          "price": 115.25,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Pitt PokeResearch (dados de 16/12/2026) em 2026-12-16 (snippet em cache da TCGplayer mostrava market US$111,82 (16 anúncios a partir de US$113,98))"
+        },
+        {
+          "store": "CardsHQ",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.cardshq.com/products/bleach-thousand-year-blood-war-vol-3-union-arena-booster-box",
+          "price": 114.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: esgotado (US$114,99; de manhã estava a US$99,99 com carrinho ativo)"
+        },
+        {
+          "store": "Black Panther Sports Cards",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.blackpanthersportscards.com/product/union-arena-tcg-bleach-thousand-year-blood-war-vol-3-booster-box-uex08bt/",
+          "price": 119.98,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$119,98; 20 em estoque"
+        },
+        {
+          "store": "Universe TCG (ES)",
+          "country": "EU",
+          "currency": "EUR",
+          "url": "https://universetcg.com/products/union-arena-uex08bt-booster-box-case-english",
+          "price": null,
+          "inStock": false,
+          "checkedAt": null,
+          "note": "case de 16 boxes esgotado; referência Europa"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+bleach+vol+3+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+bleach+thousand+year+blood+war+vol+3+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-bleach-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 115.25,
+          "bestBR": null
+        }
+      ],
+      "notes": "Pre-release 06/11/2026. 9 box toppers (3 gold foil: Ichigo, Renji, Uryu — Ichigo gold a US$283 no TCGplayer)."
+    },
+    {
+      "id": "ua-ue25bt",
+      "game": "union-arena",
+      "franchise": "My Hero Academia",
+      "type": "special-booster",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK My Hero Academia [UE25BT] — Booster Box (16 packs)",
+      "code": "UE25BT",
+      "edition": "EN",
+      "releaseDate": "2026-12-11",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/mha-1.php"
+      },
+      "image": "images/products/ua-ue25bt.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714370_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Lançado há 5 dias; box no MSRP (US$79) e caindo (-US$21 em 7 dias); ~193 cartas + 15 AP, 4 cores",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/714370",
+          "price": 79.25,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via snippet da TCGplayer via busca em 2026-12-16 (página do produto: a partir de US$79,85; buscas em cache mostram US$83,44 e US$79,07 com 29–35 anúncios)"
+        },
+        {
+          "store": "Guardian Games",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://store.ggportland.com/union-arena-my-hero-academia-booster-box.html",
+          "price": 69.95,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$69,95; em estoque"
+        },
+        {
+          "store": "CardsHQ",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.cardshq.com/products/my-hero-academia-union-arena-booster-box",
+          "price": 79.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "Add To Cart ativo; limite 1 por pedido"
+        },
+        {
+          "store": "Black Panther Sports Cards",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.blackpanthersportscards.com/product/union-arena-tcg-my-hero-academia-special-booster-box-ue25bt/",
+          "price": 79.98,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$79,98; 10 em estoque"
+        },
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-ue25bt-my-hero-academia-booster-box-pre-order",
+          "price": 119.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "pré-venda esgotada (preço antigo)"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=union+arena+my+hero+academia+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+my+hero+academia+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-my-hero-academia-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado anúncio de box novo nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 69.95,
+          "bestBR": null
+        }
+      ],
+      "notes": "UPC 810199502922. Combina Vol.1 + Vol.2 japoneses em um produto só (EN-first). Release event 11–17/12/2026."
+    },
+    {
+      "id": "ua-ue26bt",
+      "game": "union-arena",
+      "franchise": "Gurren Lagann",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK GURREN LAGANN [UE26BT] — Booster Box (16 packs)",
+      "code": "UE26BT",
+      "edition": "EN",
+      "releaseDate": "2027-01-22",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ttg-1.php"
+      },
+      "image": "images/products/ua-ue26bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/ttg-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Anunciado; pré-release 15/01/2027; pré-vendas esgotadas nas lojas",
+      "sources": [
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-ue26bt-gurren-laggan-booster-box-pre-order",
+          "price": 119.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: pré-venda esgotada (US$119,99)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue27bt",
+      "game": "union-arena",
+      "franchise": "Umamusume: Pretty Derby",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Umamusume: Pretty Derby [UE27BT] — Booster Box (16 packs)",
+      "code": "UE27BT",
+      "edition": "EN",
+      "releaseDate": "2027-02-12",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/upd-1.php"
+      },
+      "image": "images/products/ua-ue27bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/upd-1/img_thumbnail.png",
+      "hype": 4,
+      "hypeNote": "Anunciado; pré-release 05/02/2027; JP saiu 11/12/2026 (UA59BT)",
+      "sources": [
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-ue27bt-umamusume-pretty-derby-booster-box-pre-order",
+          "price": 119.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: pré-venda esgotada (US$119,99); loja indica lançamento em 15/02/2027"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue28bt",
+      "game": "union-arena",
+      "franchise": "D.Gray-man",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK D.Gray-man [UE28BT] — Booster Box (16 packs)",
+      "code": "UE28BT",
+      "edition": "EN",
+      "releaseDate": "2027-03-19",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/dgm-1.php"
+      },
+      "image": "images/products/ua-ue28bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/dgm-1/img_thumbnail.png",
+      "hype": 2,
+      "hypeNote": "Anunciado; 2º set de mangá do EN; JP saiu 27/11/2026 (UA58BT)",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue29bt",
+      "game": "union-arena",
+      "franchise": "Puella Magi Madoka Magica",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Puella Magi Madoka Magica [UE29BT] — Booster Box (16 packs)",
+      "code": "UE29BT",
+      "edition": "EN",
+      "releaseDate": "2027-04-30",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/mmm-1.php"
+      },
+      "image": "images/products/ua-ue29bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/mmm-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Anunciado (release event 30/04–06/05/2027); JP saiu em 2024",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue30bt",
+      "game": "union-arena",
+      "franchise": "Mushoku Tensei: Jobless Reincarnation",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK Mushoku Tensei Jobless Reincarnation [UE30BT] — Booster Box (16 packs)",
+      "code": "UE30BT",
+      "edition": "EN",
+      "releaseDate": "2027-05-21",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/mst-1.php"
+      },
+      "image": "images/products/ua-ue30bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/mst-1/img_thumbnail.png",
+      "hype": 2,
+      "hypeNote": "Anunciado; pré-release 14/05/2027",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue31bt",
+      "game": "union-arena",
+      "franchise": "Arknights",
+      "type": "special-booster",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK ARKNIGHTS [UE31BT] — Booster Box (16 packs)",
+      "code": "UE31BT",
+      "edition": "EN",
+      "releaseDate": "2027-06-18",
+      "officialPrice": {
+        "value": 79.84,
+        "currency": "USD",
+        "label": "MSRP Bandai (16 packs × US$4.99)",
+        "url": "https://www.unionarena-tcg.com/na/products/boosters/ark-1.php"
+      },
+      "image": "images/products/ua-ue31bt.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/ark-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Anunciado; pré-release 11–17/06/2027; vem com Starter Deck UE31ST",
+      "sources": [
+        {
+          "store": "88 Cardhouse",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.88cardhouse.com/products/union-arena-tcg-english-ue31bt-arknights-booster-box-pre-order",
+          "price": 149.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "pré-venda esgotada (preço antigo de pré-venda)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-ue01st",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK BLEACH: Thousand-Year Blood War [UE01ST]",
+      "code": "UE01ST",
+      "edition": "EN",
+      "releaseDate": "2024-09-27",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/blc-1.php"
+      },
+      "image": "images/products/ua-ue01st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552233_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Deck de entrada de Bleach; ~US$8,63 no TCGplayer",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/552233",
+          "price": 8.63,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue02st",
+      "game": "union-arena",
+      "franchise": "Hunter x Hunter",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK HUNTER X HUNTER [UE02ST]",
+      "code": "UE02ST",
+      "edition": "EN",
+      "releaseDate": "2024-09-27",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/htr-1.php"
+      },
+      "image": "images/products/ua-ue02st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552232_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada de HxH; abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/552232",
+          "price": 7.06,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue05st",
+      "game": "union-arena",
+      "franchise": "Demon Slayer: Kimetsu no Yaiba",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Demon Slayer: Kimetsu no Yaiba [UE05ST]",
+      "code": "UE05ST",
+      "edition": "EN",
+      "releaseDate": "2025-01-17",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/kmy-1.php"
+      },
+      "image": "images/products/ua-ue05st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/603436_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Deck do set mais quente do jogo",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/603436",
+          "price": 12.17,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue07st",
+      "game": "union-arena",
+      "franchise": "Sword Art Online",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Sword Art Online [UE07ST]",
+      "code": "UE07ST",
+      "edition": "EN",
+      "releaseDate": "2025-04-25",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/sao-1.php"
+      },
+      "image": "images/products/ua-ue07st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/605127_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de SAO acima do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/605127",
+          "price": 13.08,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue09st",
+      "game": "union-arena",
+      "franchise": "Fullmetal Alchemist",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK FULLMETAL ALCHEMIST [UE09ST]",
+      "code": "UE09ST",
+      "edition": "EN",
+      "releaseDate": "2025-07-18",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/fma-1.php"
+      },
+      "image": "images/products/ua-ue09st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625110_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de FMA abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625110",
+          "price": 9.32,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue10st",
+      "game": "union-arena",
+      "franchise": "Attack on Titan",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Attack on Titan [UE10ST]",
+      "code": "UE10ST",
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/aot-1.php"
+      },
+      "image": "images/products/ua-ue10st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625104_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de AoT abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625104",
+          "price": 8.86,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue11st",
+      "game": "union-arena",
+      "franchise": "Rurouni Kenshin",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Rurouni Kenshin [UE11ST]",
+      "code": "UE11ST",
+      "edition": "EN",
+      "releaseDate": "2025-09-26",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/rnk-1.php"
+      },
+      "image": "images/products/ua-ue11st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625872_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de Kenshin no MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/625872",
+          "price": 11.73,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue15st",
+      "game": "union-arena",
+      "franchise": "Evangelion: New Theatrical Edition",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Evangelion: New Theatrical Edition [UE15ST]",
+      "code": "UE15ST",
+      "edition": "EN",
+      "releaseDate": "2026-01-30",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/eva-1.php"
+      },
+      "image": "images/products/ua-ue15st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660055_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Deck de Eva acima do MSRP (US$14)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660055",
+          "price": 14.46,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue18st",
+      "game": "union-arena",
+      "franchise": "Tokyo Ghoul",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Tokyo Ghoul [UE18ST]",
+      "code": "UE18ST",
+      "edition": "EN",
+      "releaseDate": "2026-04-24",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/tkg-1.php"
+      },
+      "image": "images/products/ua-ue18st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660075_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Deck de Tokyo Ghoul abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/660075",
+          "price": 10.56,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue24st",
+      "game": "union-arena",
+      "franchise": "Re:ZERO -Starting Life in Another World-",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Re:ZERO -Starting Life in Another World- [UE24ST]",
+      "code": "UE24ST",
+      "edition": "EN",
+      "releaseDate": "2026-09-18",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/rez-1.php"
+      },
+      "image": "images/products/ua-ue24st.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696143_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck mais recente com preço; abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/696143",
+          "price": 8.65,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "preço exibido no ExBurst (TCGplayer), lido em 16/12/2026 sem data de referência; estoque não verificado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue27st",
+      "game": "union-arena",
+      "franchise": "Umamusume: Pretty Derby",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK Umamusume: Pretty Derby [UE27ST]",
+      "code": "UE27ST",
+      "edition": "EN",
+      "releaseDate": "2027-02-05",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/upd-1.php"
+      },
+      "image": "images/products/ua-ue27st.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/decks/upd-1/img_thumbnail.png",
+      "hype": 4,
+      "hypeNote": "Anunciado (uma semana antes do booster)",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue31st",
+      "game": "union-arena",
+      "franchise": "Arknights",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK ARKNIGHTS [UE31ST]",
+      "code": "UE31ST",
+      "edition": "EN",
+      "releaseDate": "2027-06-11",
+      "officialPrice": {
+        "value": 11.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/ark-1.php"
+      },
+      "image": "images/products/ua-ue31st.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/decks/ark-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Anunciado",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "50 cartas prontas + 3 AP + play sheet."
+    },
+    {
+      "id": "ua-ue01dc",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "starter-deck",
+      "name": "UNION ARENA ADVANCED DECK BLEACH: Thousand-Year Blood War [UE01DC]",
+      "code": "UE01DC",
+      "edition": "EN",
+      "releaseDate": "2026-11-06",
+      "officialPrice": {
+        "value": 24.99,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/decks/dc-blc.php"
+      },
+      "image": "images/products/ua-ue01dc.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/decks/dc-blc/img_thumbnail.png",
+      "hype": 4,
+      "hypeNote": "Novo tipo de produto (deck 50 cartas todas foil, mais forte que starter); lançado 06/11/2026 junto do Vol.3",
+      "sources": [
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/union-arena-bleach-advanced-deck",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não verificado em 2026-12-16: busca não retornou anúncio brasileiro do deck"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Primeiro Advanced Deck do EN. Preço de selado não localizado nos agregadores."
+    },
+    {
+      "id": "ua-ue01nc",
+      "game": "union-arena",
+      "franchise": "Bleach: Thousand-Year Blood War",
+      "type": "other",
+      "name": "UNION ARENA NEW CARD SELECTION BLEACH: Thousand-Year Blood War [UE01NC]",
+      "code": "UE01NC",
+      "edition": "EN",
+      "releaseDate": null,
+      "officialPrice": {
+        "value": 25,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/other/new_card_selection/blc.php"
+      },
+      "image": "images/products/ua-ue01nc.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/other/new_card_selection/blc/img_thumbnail_blc.png",
+      "hype": 3,
+      "hypeNote": "Card set com cartas novas de Bleach (out/2025 em diante)",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Site oficial informa 'outubro de 2025 em diante', sem data única."
+    },
+    {
+      "id": "ua-playmat-ap-slg-1",
+      "game": "union-arena",
+      "franchise": "Solo Leveling",
+      "type": "accessory",
+      "name": "UNION ARENA Playmat & Action Point Cards Set SOLO LEVELING",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-02-14",
+      "officialPrice": {
+        "value": 45,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/other/playmat_apcard_set/slg-1.php"
+      },
+      "image": "images/products/ua-playmat-ap-slg-1.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/slg-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Playmat + 3 cartas AP dos sets mais quentes de 2026",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Sem código Bandai público (id próprio do catálogo)."
+    },
+    {
+      "id": "ua-playmat-ap-kgr-1",
+      "game": "union-arena",
+      "franchise": "Kagurabachi",
+      "type": "accessory",
+      "name": "UNION ARENA Playmat & Action Point Cards Set KAGURABACHI",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-02-14",
+      "officialPrice": {
+        "value": 45,
+        "currency": "USD",
+        "label": "MSRP Bandai",
+        "url": "https://www.unionarena-tcg.com/na/products/other/playmat_apcard_set/kgr-1.php"
+      },
+      "image": "images/products/ua-playmat-ap-kgr-1.png",
+      "imageUrl": "https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/kgr-1/img_thumbnail.png",
+      "hype": 3,
+      "hypeNote": "Playmat + 3 cartas AP dos sets mais quentes de 2026",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Sem código Bandai público (id próprio do catálogo)."
+    },
+    {
+      "id": "ua-jp-ua62bt",
+      "game": "union-arena",
+      "franchise": "JoJo's Bizarre Adventure Series",
+      "type": "booster-box",
+      "name": "UNION ARENA ブースターパック 『ジョジョの奇妙な冒険』シリーズ [UA62BT] — Booster Box (16 packs × 8 cards)",
+      "code": "UA62BT",
+      "edition": "JP",
+      "releaseDate": "2027-02-12",
+      "officialPrice": {
+        "value": 6160,
+        "currency": "JPY",
+        "label": "MSRP Bandai JP (16 packs × ¥385)",
+        "url": "https://unionarena-tcg.com/en/boosters/jba-1.php"
+      },
+      "image": null,
+      "imageUrl": null,
+      "hype": 5,
+      "hypeNote": "JoJo é IP gigante no Brasil; JP é a única edição anunciada (sem EN)",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "7 autógrafos foil-stamped do elenco + AP serializado manuscrito. Sem EN anunciado em 16/12/2026."
+    },
+    {
+      "id": "ua-jp-ua62st",
+      "game": "union-arena",
+      "franchise": "JoJo's Bizarre Adventure Series",
+      "type": "starter-deck",
+      "name": "UNION ARENA STARTER DECK 『ジョジョの奇妙な冒険』シリーズ [UA62ST]",
+      "code": "UA62ST",
+      "edition": "JP",
+      "releaseDate": "2027-02-12",
+      "officialPrice": {
+        "value": 1650,
+        "currency": "JPY",
+        "label": "MSRP Bandai JP",
+        "url": "https://unionarena-tcg.com/en/decks/jba-1.php"
+      },
+      "image": null,
+      "imageUrl": null,
+      "hype": 4,
+      "hypeNote": "Deck inicial de JoJo (JP), lançamento simultâneo ao booster",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ua-jp-ua63bt",
+      "game": "union-arena",
+      "franchise": "The Melancholy of Haruhi Suzumiya",
+      "type": "booster-box",
+      "name": "UNION ARENA ブースターパック 涼宮ハルヒの憂鬱【UA63BT】 — Booster Box (16 packs × 8 cards)",
+      "code": "UA63BT",
+      "edition": "JP",
+      "releaseDate": "2027-03-12",
+      "officialPrice": {
+        "value": 6160,
+        "currency": "JPY",
+        "label": "MSRP Bandai JP (16 packs × ¥385)",
+        "url": "https://www.unionarena-tcg.com/jp/products/boosters/shs-1.php"
+      },
+      "image": "images/products/ua-jp-ua63bt.png",
+      "imageUrl": "https://unionarena-tcg.com/jp/images/products/boosters/shs-1/img_item01.png",
+      "hype": 4,
+      "hypeNote": "Haruhi Suzumiya é clássico com fandom fiel; sem EN anunciado",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Autógrafos foil-stamped de 5 dubladores (Hirano, Chihara, Goto, Sugita, Ono)."
+    },
+    {
+      "id": "ua-jp-ua19bt",
+      "game": "union-arena",
+      "franchise": "HAIKYU!!",
+      "type": "booster-box",
+      "name": "UNION ARENA BOOSTER PACK HAIKYU!! [UA19BT] — Booster Box (16 packs × 8 cards)",
+      "code": "UA19BT",
+      "edition": "JP",
+      "releaseDate": "2024-03-22",
+      "officialPrice": {
+        "value": 6160,
+        "currency": "JPY",
+        "label": "MSRP Bandai JP (16 packs × ¥385)",
+        "url": "https://www.unionarena-tcg.com/en/products/boosters/hiq-1.php"
+      },
+      "image": "images/products/ua-jp-ua19bt.png",
+      "imageUrl": "https://unionarena-tcg.com/en/images/products/boosters/hiq-1/img_item01.png",
+      "hype": 3,
+      "hypeNote": "Haikyu!! só existe em JP/EN-Asia; box raro e caro no mercado secundário",
+      "sources": [
+        {
+          "store": "Toys Store Japan",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://toysstorejapan.com/en/collections/japanese-union-arena/products/japanese-union-arena-card-game-booster-pack-haikyu-box-16-packs-included-ua19bt",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página mostra 'a partir de US$206' sem especificar se é box ou case; não confirmado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Sem campanha de AP serializado neste produto (site oficial)."
+    },
+    {
+      "id": "lor-the-first-chapter-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: The First Chapter — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/485256_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Box a US$420 (2,9× MSRP); fora de Core Constructed mas alvo de colecionador",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/485256",
+          "price": 419.77,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (20 lojas em estoque no mundo; snippet em cache da TCGplayer mostrava market US$419,07 (90 unidades em 44 vendedores))"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 419.77,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 1. 204 cartas + 12 Enchanted. Rotacionado (só Infinity). Venda geral: 2023-09-01."
+    },
+    {
+      "id": "lor-rise-of-the-floodborn-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-11-17",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/rise-of-the-floodborn/"
+      },
+      "image": "images/products/lor-rise-of-the-floodborn-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516276_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box a US$174 (+82% em 1 ano); set rotacionado",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/516276",
+          "price": 173.6,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Lorcana Compare",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/price-report",
+          "price": 140,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "menor loja dos EUA segundo o relatório de 13/12/2026 (loja não nomeada)"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 140,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 2. Rotacionado (só Infinity). Venda geral: 2023-12-01."
+    },
+    {
+      "id": "lor-into-the-inklands-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Into the Inklands — Booster Box (24 packs × 12 cards)",
+      "code": "11098312",
+      "edition": "EN",
+      "releaseDate": "2024-02-23",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-into-the-inklands-booster-pack-display-11098312"
+      },
+      "image": "images/products/lor-into-the-inklands-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531521_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$115, entre os mais baratos",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/531521",
+          "price": 114.96,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana/disney-lorcana-into-the-inklands-booster-box",
+          "price": 1148.99,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro ('Compra c/ parceiro'); estoque não confirmado"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 114.96,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 3. Rotacionado (só Infinity). Venda geral: 2024-03-08."
+    },
+    {
+      "id": "lor-ursulas-return-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Ursula's Return — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-05-17",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/ursulas-return/"
+      },
+      "image": "images/products/lor-ursulas-return-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543859_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Box ~US$127",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/543859",
+          "price": 127.13,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 127.13,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 4. Rotacionado (só Infinity). Venda geral: 2024-05-31."
+    },
+    {
+      "id": "lor-shimmering-skies-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Shimmering Skies — Booster Box (24 packs × 12 cards)",
+      "code": "11098455",
+      "edition": "EN",
+      "releaseDate": "2024-08-09",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-shimmering-skies-booster-pack-display-11098455"
+      },
+      "image": "images/products/lor-shimmering-skies-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555130_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box no MSRP (US$144)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/555130",
+          "price": 143.63,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana-marca/disney-lorcana-shimmering-skies-booster-box",
+          "price": 949.99,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro; estoque não confirmado"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/453189/booster-boxe-lorcana-shimmering-skies",
+          "price": 915,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "marketplace: 7 un. novas"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 143.63,
+          "bestBR": 915
+        }
+      ],
+      "notes": "Set 5. Rotacionado (só Infinity). Venda geral: 2024-08-23."
+    },
+    {
+      "id": "lor-azurite-sea-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Azurite Sea — Booster Box (24 packs × 12 cards)",
+      "code": "11098466",
+      "edition": "EN",
+      "releaseDate": "2024-11-15",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-azurite-sea-booster-pack-display--11098466"
+      },
+      "image": "images/products/lor-azurite-sea-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578093_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box ~US$118 (média dos boxes); Stitch e Baymax puxam demanda no Brasil",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/578093",
+          "price": 118.11,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana/disney-lorcana-azurite-sea-booster-box",
+          "price": 902.49,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro; estoque não confirmado"
+        },
+        {
+          "store": "Dalaran Games",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://www.dalaran.com.br/lorcana-tcg-azurite-sea-booster-box",
+          "price": 899.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "Disponibilidade imediata; resta 1 unidade"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/487816/ing-booster-box-disney-lorcana-tcg-azurite-sea",
+          "price": 999.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "1 un. nova"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 118.11,
+          "bestBR": 899.9
+        }
+      ],
+      "notes": "Set 6. Rotacionado (só Infinity). Primeiro set com 'Single-Player Deck' no lugar de Starter Deck. Venda geral: 2024-11-25."
+    },
+    {
+      "id": "lor-archazias-island-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Archazia's Island — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-03-07",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/archazias-island/"
+      },
+      "image": "images/products/lor-archazias-island-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607758_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box ~US$133",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607758",
+          "price": 133.21,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana/disney-lorcana-archazia-island-booster-box",
+          "price": 899.87,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro; estoque não confirmado"
+        },
+        {
+          "store": "Epic One (lorcana.com.br)",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lorcana.com.br/produto/disney-lorcana-archazia-s-island-booster-box-24-packs-en",
+          "price": 899.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "últimas 4 unidades"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 133.21,
+          "bestBR": 899.9
+        }
+      ],
+      "notes": "Set 7. Rotacionado (só Infinity). Venda geral: 2025-03-21."
+    },
+    {
+      "id": "lor-reign-of-jafar-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Reign of Jafar — Booster Box (24 packs × 12 cards)",
+      "code": "11098558",
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-reign-of-jafar-booster-display-box-11098558"
+      },
+      "image": "images/products/lor-reign-of-jafar-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623064_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Box ~US$156 (mediana dos boxes Lorcana)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/623064",
+          "price": 156.11,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, com listagens em estoque)"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 156.11,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 8. Rotacionado (só Infinity). Venda geral: 2025-06-05."
+    },
+    {
+      "id": "lor-fabled-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Fabled — Booster Box (24 packs × 12 cards)",
+      "code": "11098639",
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-fabled-booster-display-box-11098639"
+      },
+      "image": "images/products/lor-fabled-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645298_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Box mais caro do Lorcana (US$804, 5,6× MSRP); +483% em 1 ano; raridades Epic/Iconic e reprints de staples",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/645298",
+          "price": 804.46,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (14 lojas em estoque no mundo; TCGplayer: venda mais recente US$813,49)"
+        },
+        {
+          "store": "Lorcana Compare",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/price-report",
+          "price": 750,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "menor loja dos EUA segundo Lorcana Compare em 2026-12-16: eBay, US$750,00 com frete grátis (17 anúncios em estoque no mundo)"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/364903/ing-caixa-de-booster-fabled",
+          "price": 4500,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: 2 ofertas novas — R$4.500 (LanceTCG, 1 un.) e R$5.000 (JoseChaves, 1 un., frete grátis)"
+        },
+        {
+          "store": "Place Games",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://www.placegames.com.br/cardgame/disney-lorcana-fabled-booster-box",
+          "price": null,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: página de produto não encontrada (anúncio removido); sem preço exibido"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "lista genérica de boxes Lorcana; anúncio específico não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 750,
+          "bestBR": 4500
+        }
+      ],
+      "notes": "Set 9. Base do Core Constructed (reprints). EAN 4050368986399 (Place Games). Venda geral: 2025-09-05."
+    },
+    {
+      "id": "lor-whispers-in-the-well-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Whispers in the Well — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-11-07",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/whispers-in-the-well/"
+      },
+      "image": "images/products/lor-whispers-in-the-well-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652703_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Box a US$233 (1,6× MSRP), +126% em 1 ano; Iconic de Ariel é a carta mais cara do set",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/652703",
+          "price": 233.34,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (10 lojas em estoque nos EUA; menor anúncio TCGplayer US$224,99; snippet em cache da TCGplayer mostrava market US$240,34)"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/652703",
+          "price": 233.34,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (menor anúncio TCGplayer US$224,99)"
+        },
+        {
+          "store": "GameNerdz",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.gamenerdz.com/disney-lorcana-tcg-whispers-in-the-well-booster-box-24",
+          "price": 259.97,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado; SKU RVN98812, UPC 4050368988126"
+        },
+        {
+          "store": "Wilson Trading Card Co.",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-whispers-in-the-well-booster-box",
+          "price": 219.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "loja mais barata dos EUA segundo Lorcana Compare em 2026-12-16: Wilson Trading Card Co., US$219,99 + frete"
+        },
+        {
+          "store": "Epic One (lorcana.com.br)",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lorcana.com.br/produto/disney-lorcana-whispers-in-the-well-booster-box-24-packs",
+          "price": 1199.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "em estoque (1 un.); nota fiscal"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana-marca/disney-lorcana-whispers-in-the-well-booster-box",
+          "price": 828.42,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: esgotado (R$828,42; venda via parceiro)"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/315419/ing-caixa-de-booster-whispers-in-the-well",
+          "price": 1200,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "marketplace: 5 un."
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": 1398,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "anúncio novo 'Whispers In The Well Booster Box Lacrado'; outros a R$1.406–1.466"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+whispers+in+the+well+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+whispers+in+the+well+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 219.99,
+          "bestBR": 1199.9
+        }
+      ],
+      "notes": "Set 10. Legal em Core Constructed. Venda geral: 2025-11-14."
+    },
+    {
+      "id": "lor-winterspell-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Winterspell — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-02-13",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/winterspell/"
+      },
+      "image": "images/products/lor-winterspell-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664819_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Box a US$233 (1,6× MSRP), +48% em 1 ano; Iconic Moana",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/664819",
+          "price": 233.2,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (33 lojas em estoque no mundo; menor anúncio TCGplayer US$220; snippet em cache mostrava US$232,63 (61 unidades em 30 vendedores))"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/664819",
+          "price": 233.2,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (menor anúncio TCGplayer US$220)"
+        },
+        {
+          "store": "GameNerdz",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.gamenerdz.com/disney-lorcana-tcg-winterspell-booster-box-24",
+          "price": 289.97,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado; SKU RVN98881, UPC 4050368988812"
+        },
+        {
+          "store": "Lorcana Compare",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-winterspell-booster-box",
+          "price": 199.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "menor loja dos EUA segundo Lorcana Compare em 2026-12-16: eBay, US$199,99 com frete grátis (36 anúncios em estoque no mundo)"
+        },
+        {
+          "store": "Place Games",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://placegames.com.br/cardgame/disney-lorcana-set-11-winterspell-booster-box",
+          "price": 899.88,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: página de produto não encontrada (anúncio removido); preço anterior R$899,88"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/319860/booster-box-winterspell-disney-lorcana",
+          "price": 1300,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "marketplace: 2 un."
+        },
+        {
+          "store": "Epic One (lorcana.com.br)",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lorcana.com.br/produto/disney-lorcana-winterspell-booster-box-24-packs-en",
+          "price": 1299.9,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": 1551,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "anúncio novo; outros a R$1.599"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+winterspell+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+winterspell+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 199.99,
+          "bestBR": 1300
+        }
+      ],
+      "notes": "Set 11. Legal em Core Constructed. Venda geral: 2026-02-20."
+    },
+    {
+      "id": "lor-wilds-unknown-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Wilds Unknown — Booster Box (24 packs × 12 cards)",
+      "code": "11098887",
+      "edition": "EN",
+      "releaseDate": "2026-05-08",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-wilds-unknownbooster-pack-display-11098887"
+      },
+      "image": "images/products/lor-wilds-unknown-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/678165_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Box a US$221; primeiro set Pixar (Toy Story, Incredibles, Brave); Iconic Buzz Lightyear a US$2.946",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/678165",
+          "price": 220.85,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (34 lojas em estoque no mundo; menor anúncio TCGplayer US$200; snippet em cache mostrava US$221,02 (78 unidades em 40 vendedores))"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/678165",
+          "price": 220.85,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (menor anúncio TCGplayer US$200)"
+        },
+        {
+          "store": "GameNerdz",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.gamenerdz.com/disney-lorcana-tcg-wilds-unknown-booster-box",
+          "price": 139.97,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado; SKU RVN98887, UPC 4050368988874"
+        },
+        {
+          "store": "Lorcana Compare",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-wilds-unknown-booster-box",
+          "price": 189.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "menor loja dos EUA segundo Lorcana Compare em 2026-12-16: eBay, US$189,99 com frete grátis (37 anúncios em estoque no mundo)"
+        },
+        {
+          "store": "Epic One (lorcana.com.br)",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lorcana.com.br/produto/disney-lorcana-wilds-unknown-booster-box-24-booster-packs",
+          "price": 1399.9,
+          "inStock": false,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: esgotado (R$1.399,90; de manhã ainda constava 'última unidade')"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": 1799,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "anúncio novo 'Wilds Unknown Booster Box 24 Booster Packs'"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+wilds+unknown+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+wilds+unknown+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 189.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 12. Legal em Core Constructed. Venda geral: 2026-05-15."
+    },
+    {
+      "id": "lor-attack-of-the-vine-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Attack of the Vine! — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-07-17",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/attack-of-the-vine/"
+      },
+      "image": "images/products/lor-attack-of-the-vine-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690384_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Box a US$187; 207 cartas (Up, Monsters Inc., Turning Red); Iconic Belle & Beast",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/690384",
+          "price": 187.04,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (66 lojas em estoque no mundo; snippet em cache mostrava US$186,44 (111 unidades em 39 vendedores))"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/690384",
+          "price": 187.04,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16"
+        },
+        {
+          "store": "On-Board Gaming",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-attack-of-the-vine-booster-box",
+          "price": 159.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "loja mais barata dos EUA segundo Lorcana Compare em 2026-12-16: On-Board Gaming, US$159,99 (+ frete); 19 lojas em estoque nos EUA"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "anúncio 'Attack Of The Vine 24 Boosters' listado; preço cortado no snippet"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+attack+of+the+vine+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+attack+of+the+vine+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 159.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 13. Legal em Core Constructed. Venda geral: 2026-07-24."
+    },
+    {
+      "id": "lor-hyperia-city-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Hyperia City — Booster Box (24 packs × 12 cards)",
+      "code": "11090098",
+      "edition": "EN",
+      "releaseDate": "2026-10-16",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/boosters/disney-lorcana-tcg-hyperia-city-booster-pack-display-11090098"
+      },
+      "image": "images/products/lor-hyperia-city-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706239_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Set mais recente (Coco, Zootopia, ink drops); box a US$126, 12% abaixo do MSRP e caindo",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/706239",
+          "price": 126.3,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (134 lojas em estoque no mundo; TCGIndex marca US$126,61)"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/706239",
+          "price": 126.3,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16"
+        },
+        {
+          "store": "TCGplayer (menor anúncio)",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-hyperia-city-booster-box",
+          "price": 119.97,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "menor loja dos EUA segundo Lorcana Compare em 2026-12-16: próprio anúncio da TCGplayer a US$119,97 (+ frete), em estoque; 134 lojas em estoque no mundo; a oferta anterior (Alchemist's Refuge, US$109,99) não aparece mais"
+        },
+        {
+          "store": "CoolStuffInc",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.coolstuffinc.com/p/Disney-Lorcana-Hyperia-City-Booster-Box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página não retornou conteúdo ao fetch; preço não obtido"
+        },
+        {
+          "store": "Miniature Market",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.miniaturemarket.com/searchresults?q=lorcana+hyperia+city+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "URL de busca retornou 404; página de produto não localizada"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+hyperia+city+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+hyperia+city+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "CHQ Jogos",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://www.chqjogos.com.br/card-games/disney-lorcana/lorcana-booster-box-hyperia-city",
+          "price": 1149.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "Comprar Agora ativo; R$1.092,41 à vista"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/478973/ing-caixa-de-booster-hyperia-city",
+          "price": 899.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: R$899,99 (de R$1.399,99); marketplace GoobaStore; 2 un. disponíveis"
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/490242/boosterbox-hyperia-city",
+          "price": 1080,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "vendedor manabolt: 1 un."
+        },
+        {
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/456511/disney-lorcana-hyperia-city-booster-box",
+          "price": 989.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "marketplace: 6 un. (ofertas a partir de R$1.100 em 16/12)"
+        },
+        {
+          "store": "MetaCards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://metacards.com.br/product/ing-caixa-de-booster-lorcana-hyperia-city",
+          "price": 1299.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "Disponível; envio para todo o Brasil"
+        },
+        {
+          "store": "Canal40",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://www.canal40.com.br/produtos/booster-box-set-14-hyperia-city-disney-lorcana-cards-ingles-display-ravensburger-copag-cartas-tcg-1vzkt",
+          "price": 1399.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "30% OFF; importado pela COPAG"
+        },
+        {
+          "store": "MoxLand",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mox.land/products/box-hyperia-city",
+          "price": 1199,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": 999.9,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "anúncio novo 'Hyperia City Inglês Lacrada' R$999,90; 'melhor preço' R$1.050 em outro anúncio"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 119.97,
+          "bestBR": 899.99
+        }
+      ],
+      "notes": "Set 14. Legal em Core Constructed. EAN 4050368900982 (Canal40). CHQ Jogos indica lançamento BR em 24/10/2026. Venda geral: 2026-10-23."
+    },
+    {
+      "id": "lor-into-the-inkdark-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Into the Inkdark — Booster Box (24 packs × 12 cards)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2027-02-05",
+      "officialPrice": {
+        "value": 143.76,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (24 packs × US$5.99)",
+        "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+      },
+      "image": "images/products/lor-into-the-inkdark-bb.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723336_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Pré-venda: market US$228 (já caiu 17% em 7 dias); vilões (Hades), 1º Collector Booster e raridade Illustrious",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/723336",
+          "price": 227.74,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (pré-venda; −17,3% em 30 dias; 27 lojas em estoque no mundo; TCGIndex marca US$235,10)"
+        },
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/723336",
+          "price": 227.74,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (pré-venda)"
+        },
+        {
+          "store": "Minted TCG",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://mintedtcg.com/products/disney-lorcana-into-the-inkdark-booster-box-into-the-inkdark",
+          "price": 143.76,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (pré-venda a MSRP confirmada em 2026-12-16 (4 lojas em estoque nos EUA; menor anúncio TCGplayer US$184,95))"
+        },
+        {
+          "store": "The Castle Games",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-into-the-inkdark-booster-box",
+          "price": 179.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "loja citada pelo Lorcana Compare (16/12/2026) como a única em estoque nos EUA"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+into+the+inkdark+booster+box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+into+the+inkdark+booster+box&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-into-the-inkdark-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "pré-venda BR não localizada nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 143.76,
+          "bestBR": null
+        }
+      ],
+      "notes": "Set 15 (anunciado). Pré-venda aberta; lançamento 12/02/2027. Sem starter deck no lineup da distribuidora (PHD). Venda geral: 2027-02-12."
+    },
+    {
+      "id": "lor-cosmic-quest-bb",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Cosmic Quest — Booster Box (anunciado)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": null,
+      "officialPrice": null,
+      "image": null,
+      "imageUrl": null,
+      "hype": 4,
+      "hypeNote": "Set 16 anunciado (2º tri/2027): WALL-E e EVE estreiam, Stitch; sem data exata nem lineup",
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Sem data, produtos ou preços publicados pela Ravensburger em 16/12/2026 (página oficial: 'Coming Q2 2027')."
+    },
+    {
+      "id": "lor-the-first-chapter-sd-moana-mickey-mouse",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Amber & Amethyst) — Moana & Mickey Mouse",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-sd-moana-mickey-mouse.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482417_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Decks do set 1 acima do MSRP (pack TFC vale US$16)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/482417",
+          "price": 24.73,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 24.73,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'The Heart of Magic' (Amber & Amethyst). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-the-first-chapter-sd-cruella-de-vil-aladdin",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Emerald & Ruby) — Cruella De Vil & Aladdin",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-sd-cruella-de-vil-aladdin.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482418_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Decks do set 1 acima do MSRP (pack TFC vale US$16)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/482418",
+          "price": 17.77,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 17.77,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Daring and Deception' (Emerald & Ruby). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-the-first-chapter-sd-aurora-simba",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Sapphire & Steel) — Aurora & Simba",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-sd-aurora-simba.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482419_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Decks do set 1 acima do MSRP (pack TFC vale US$16)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/482419",
+          "price": 19.63,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 19.63,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'A Steadfast Strategy' (Sapphire & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-rise-of-the-floodborn-sd-the-queen-gaston",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn Starter Deck (Amber & Sapphire) — The Queen & Gaston",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-11-17",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/rise-of-the-floodborn/"
+      },
+      "image": "images/products/lor-rise-of-the-floodborn-sd-the-queen-gaston.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516290_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/516290",
+          "price": 7.11,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 7.11,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Tactical Teamwork' (Amber & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-rise-of-the-floodborn-sd-merlin-tiana",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn Starter Deck (Amethyst & Steel) — Merlin & Tiana",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-11-17",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/rise-of-the-floodborn/"
+      },
+      "image": "images/products/lor-rise-of-the-floodborn-sd-merlin-tiana.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516293_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/516293",
+          "price": 8.38,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 8.38,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Might and Magic' (Amethyst & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-into-the-inklands-sd-pongo-peter-pan",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Into the Inklands Starter Deck (Amber & Emerald) — Pongo & Peter Pan",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-02-23",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/into-the-inklands/"
+      },
+      "image": "images/products/lor-into-the-inklands-sd-pongo-peter-pan.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531526_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/531526",
+          "price": 6.83,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 6.83,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Dogged and Dynamic' (Amber & Emerald). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-into-the-inklands-sd-moana-scrooge-mcduck",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Into the Inklands Starter Deck (Ruby & Sapphire) — Moana & Scrooge McDuck",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-02-23",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/into-the-inklands/"
+      },
+      "image": "images/products/lor-into-the-inklands-sd-moana-scrooge-mcduck.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531527_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/531527",
+          "price": 6.86,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 6.86,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Plenty of Pluck' (Ruby & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-ursulas-return-sd-mirabel-bruno",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Ursula's Return Starter Deck (Amber & Amethyst) — Mirabel & Bruno",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-05-17",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/ursulas-return/"
+      },
+      "image": "images/products/lor-ursulas-return-sd-mirabel-bruno.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543863_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/543863",
+          "price": 8.25,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 8.25,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Madrigal Magic' (Amber & Amethyst). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-ursulas-return-sd-anna-hercules",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Ursula's Return Starter Deck (Sapphire & Steel) — Anna & Hercules",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-05-17",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/ursulas-return/"
+      },
+      "image": "images/products/lor-ursulas-return-sd-anna-hercules.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543864_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/543864",
+          "price": 8.28,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 8.28,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Stand Together' (Sapphire & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-shimmering-skies-sd-elsa-wreck-it-ralph",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Shimmering Skies Starter Deck (Amethyst & Ruby) — Elsa & Wreck-It Ralph",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-08-09",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/shimmering-skies/"
+      },
+      "image": "images/products/lor-shimmering-skies-sd-elsa-wreck-it-ralph.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555144_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/555144",
+          "price": 16.24,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 16.24,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Ready to Let Loose' (Amethyst & Ruby). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-shimmering-skies-sd-scar-kronk",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Shimmering Skies Starter Deck (Emerald & Steel) — Scar & Kronk",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-08-09",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/shimmering-skies/"
+      },
+      "image": "images/products/lor-shimmering-skies-sd-scar-kronk.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555145_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/555145",
+          "price": 10.75,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 10.75,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'A Roaring Guest List' (Emerald & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-azurite-sea-sd-jim-hawkins-tigger",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Azurite Sea Starter Deck (Amber & Ruby) — Jim Hawkins & Tigger",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-11-15",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/azurite-sea/"
+      },
+      "image": "images/products/lor-azurite-sea-sd-jim-hawkins-tigger.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578123_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/578123",
+          "price": 11.17,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana/disney-lorcana-azurite-sea-starter-deck-b",
+          "price": 121.35,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro; página não indica qual dos 2 decks ('starter-deck-b'); estoque não confirmado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 11.17,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'A Seaworthy Crew' (Amber & Ruby). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-azurite-sea-sd-go-go-tomago-gadget-hackwrench",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Azurite Sea Starter Deck (Emerald & Sapphire) — Go Go Tomago & Gadget Hackwrench",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-11-15",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/azurite-sea/"
+      },
+      "image": "images/products/lor-azurite-sea-sd-go-go-tomago-gadget-hackwrench.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578124_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/578124",
+          "price": 9.23,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 9.23,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Genius Reinvented' (Emerald & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-archazias-island-sd-belle-beast",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Archazia's Island Starter Deck (Ruby & Sapphire) — Belle & Beast",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-03-07",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/archazias-island/"
+      },
+      "image": "images/products/lor-archazias-island-sd-belle-beast.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607802_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607802",
+          "price": 11.23,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 11.23,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'An Inventive Pair' (Ruby & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-archazias-island-sd-iago-jafar",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Archazia's Island Starter Deck (Amethyst & Steel) — Iago & Jafar",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-03-07",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/archazias-island/"
+      },
+      "image": "images/products/lor-archazias-island-sd-iago-jafar.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607803_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607803",
+          "price": 10.02,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 10.02,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Feathered and Feared' (Amethyst & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-reign-of-jafar-sd-bruno-tiana",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Reign of Jafar Starter Deck (Amber & Amethyst) — Bruno & Tiana",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/reign-of-jafar/"
+      },
+      "image": "images/products/lor-reign-of-jafar-sd-bruno-tiana.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623058_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/623058",
+          "price": 7.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 7.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'A Harmonious Team' (Amber & Amethyst). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-reign-of-jafar-sd-mulan-stitch",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Reign of Jafar Starter Deck (Ruby & Steel) — Mulan & Stitch",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/reign-of-jafar/"
+      },
+      "image": "images/products/lor-reign-of-jafar-sd-mulan-stitch.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623059_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/623059",
+          "price": 15.82,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 15.82,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Brave and Brazen' (Ruby & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-fabled-sd-ariel-mulan",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Fabled Starter Deck (Amber & Sapphire) — Ariel & Mulan",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/fabled/"
+      },
+      "image": "images/products/lor-fabled-sd-ariel-mulan.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645306_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Deck do Fabled vende a 2–3× o MSRP (pack de Fabled dentro vale US$29)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/645306",
+          "price": 39.2,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (único anúncio: US$50 + frete))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 39.2,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Princess Power' (Amber & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-fabled-sd-powerline-max-goof",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Fabled Starter Deck (Emerald & Ruby) — Powerline & Max Goof",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/fabled/"
+      },
+      "image": "images/products/lor-fabled-sd-powerline-max-goof.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645305_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Deck do Fabled vende a 2–3× o MSRP (pack de Fabled dentro vale US$29)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/645305",
+          "price": 57.08,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (único anúncio: US$58 + frete))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 57.08,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Standout Headliners' (Emerald & Ruby). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-whispers-in-the-well-sd-judy-hopps-robin-hood",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Whispers in the Well Starter Deck (Sapphire & Steel) — Judy Hopps & Robin Hood",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-11-07",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/whispers-in-the-well/"
+      },
+      "image": "images/products/lor-whispers-in-the-well-sd-judy-hopps-robin-hood.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652706_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/652706",
+          "price": 17.5,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana-marca/disney-lorcana-whispers-in-the-well-deck-booster",
+          "price": 249.99,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "venda via parceiro; preço parece alto para um starter deck — confirmar"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 17.5,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'On the Case' (Sapphire & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-whispers-in-the-well-sd-simba-megara",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Whispers in the Well Starter Deck (Amber & Emerald) — Simba & Megara",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-11-07",
+      "officialPrice": {
+        "value": 16.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/whispers-in-the-well/"
+      },
+      "image": "images/products/lor-whispers-in-the-well-sd-simba-megara.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652707_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Deck de entrada; 15 dos 21 decks vendem abaixo do MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/652707",
+          "price": 13.66,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026 / TableTopMeta 13/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 13.66,
+          "bestBR": null
+        }
+      ],
+      "notes": "Deck 'Spectacular Specters' (Amber & Emerald). 60 cartas + 2 foil + 11 tokens + 1 booster."
+    },
+    {
+      "id": "lor-wilds-unknown-sd-2player",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Wilds Unknown 2-Player Starter Set (Elastigirl & Buzz Lightyear)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-05-08",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/2-player-starter-set/"
+      },
+      "image": "images/products/lor-wilds-unknown-sd-2player.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682038_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Dois decks prontos (Amber & Emerald / Amethyst & Ruby) a ~US$17 (42% abaixo do MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/682038",
+          "price": 17.28,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026, 5 em estoque)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 17.28,
+          "bestBR": null
+        }
+      ],
+      "notes": "2 decks de 60 cartas, 2 deck boxes, 13 tokens, 2 lore trackers. Sem booster."
+    },
+    {
+      "id": "lor-hyperia-city-sd-2player",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana TCG: Hyperia City 2-Player Starter Set (Madam Mim & Baymax)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-10-23",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (lojas dos EUA; não confirmado em página da Ravensburger)",
+        "url": "https://disneylorcana.com/en/product/hyperia-city/"
+      },
+      "image": "images/products/lor-hyperia-city-sd-2player.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717854_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Produto de entrada do set mais recente; ~US$17 nos EUA (44% abaixo do MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/717854",
+          "price": 16.71,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (71 lojas em estoque no mundo)"
+        },
+        {
+          "store": "CHQ Jogos",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://www.chqjogos.com.br/card-games/disney-lorcana/disney-lorcana-hyperia-city-2-player-starter-deck",
+          "price": 169.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: R$169,90 (de R$249,90); disponível"
+        },
+        {
+          "store": "Spellbox",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://spellbox.com.br/lorcana/disney-lorcana-hyperia-city-2-player-starter-set",
+          "price": 249.9,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: R$249,90; 'Em estoque' só para retirada na loja física (venda online desativada)"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+hyperia+city+2-player+starter+set",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+hyperia+city+2-player+starter+set&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 16.71,
+          "bestBR": 169.9
+        }
+      ],
+      "notes": "Decks 'Madcap Whimsy' (Amethyst & Steel, Madam Mim) e 'Technically Terrific' (Emerald & Sapphire, Baymax). 17 tokens. Sem booster."
+    },
+    {
+      "id": "lor-gateway",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "starter-deck",
+      "name": "Disney Lorcana: Gateway (learn-to-play, 2 players)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-08-09",
+      "officialPrice": {
+        "value": 24.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/gateway/"
+      },
+      "image": "images/products/lor-gateway.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555143_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Kit para iniciantes/crianças; ~US$13 (46% abaixo do MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/555143",
+          "price": 13.4,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026); estoque não informado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "2 decks de 30 cartas que crescem para 60 com 4 reward packs; tabuleiro e 30 contadores."
+    },
+    {
+      "id": "lor-the-first-chapter-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: The First Chapter Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482411_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Trove do set 1 a US$402 (8× MSRP); item de colecionador",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/482411",
+          "price": 401.64,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$380 + frete); Littleroot Games US$385 em estoque)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 401.64,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-fabled-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Fabled Illumineer's Trove (8 booster packs)",
+      "code": "11098613",
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/trove-packs/disney-lorcana-tcg-fabled-illumineers-trove-11098613"
+      },
+      "image": "images/products/lor-fabled-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645299_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Trove do Fabled a US$288; case a US$1.497",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/645299",
+          "price": 288.4,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$279,99))"
+        },
+        {
+          "store": "eBay (via Lorcana Compare)",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-fabled-illumineers-trove",
+          "price": 265,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "menor loja dos EUA segundo Lorcana Compare em 2026-12-16: anúncio Buy It Now US$265,00 + US$9,99 de frete"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 265,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-whispers-in-the-well-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Whispers in the Well Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-11-07",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/whispers-in-the-well/"
+      },
+      "image": "images/products/lor-whispers-in-the-well-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652709_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Trove a US$105 (2,1× MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/652709",
+          "price": 105.22,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$109,58); Minted TCG também aparece em estoque)"
+        },
+        {
+          "store": "GameLandia",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://gamelandia.fun/products/disney-lorcana-whispers-in-the-well-illumineer-s-trove-whispers-in-the-well-652709",
+          "price": 44.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado (era US$59,99)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 105.22,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-winterspell-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Winterspell Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-02-13",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/winterspell/"
+      },
+      "image": "images/products/lor-winterspell-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664826_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Trove a US$98 (2× MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/664826",
+          "price": 98.1,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$89,99))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 98.1,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-wilds-unknown-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Wilds Unknown Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-05-08",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/wilds-unknown/"
+      },
+      "image": "images/products/lor-wilds-unknown-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/678168_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Trove a US$101 (2× MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/678168",
+          "price": 100.72,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$90,00))"
+        },
+        {
+          "store": "Guardian Cards & Comics",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-wilds-unknown-illumineers-trove",
+          "price": 89.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "loja mais barata dos EUA segundo Lorcana Compare em 2026-12-16: US$89,99 + frete"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 89.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-attack-of-the-vine-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Attack of the Vine! Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-07-17",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/attack-of-the-vine/"
+      },
+      "image": "images/products/lor-attack-of-the-vine-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690388_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Trove a US$89",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/690388",
+          "price": 89.45,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; sem estoque listado)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-hyperia-city-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Hyperia City Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-10-16",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/hyperia-city/"
+      },
+      "image": "images/products/lor-hyperia-city-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706243_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Trove do set atual a US$61 (23% acima do MSRP); produto favorito da comunidade",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/706243",
+          "price": 61.51,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$58,45; 26 anúncios de US$58,45 a US$101,95))"
+        },
+        {
+          "store": "Games and Stuff",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-hyperia-city-illumineers-trove",
+          "price": 59.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "loja mais barata dos EUA segundo Lorcana Compare (16/12/2026)"
+        },
+        {
+          "store": "Minted TCG",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.mintedtcg.com/products/disney-lorcana-hyperia-city-illumineers-trove-hyperia-city",
+          "price": 63.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "lido direto da loja em 2026-12-16: US$63,99; encomenda/pré-venda com carrinho ativo"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 59.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-into-the-inkdark-trove",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Into the Inkdark Illumineer's Trove (8 booster packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2027-02-05",
+      "officialPrice": {
+        "value": 49.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+      },
+      "image": "images/products/lor-into-the-inkdark-trove.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723343_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Pré-venda a US$109 (2,2× MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/723343",
+          "price": 108.59,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (pré-venda; 19 lojas em estoque no mundo)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 108.59,
+          "bestBR": null
+        }
+      ],
+      "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
+    },
+    {
+      "id": "lor-illuminers-quest-deep-trouble",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: Deep Trouble",
+      "code": "11098356",
+      "edition": "EN",
+      "releaseDate": "2024-05-17",
+      "officialPrice": {
+        "value": 59.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/gift-sets/illumineers-quest-deep-trouble-11098356"
+      },
+      "image": "images/products/lor-illuminers-quest-deep-trouble.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543862_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Co-op vs. Ursula; a US$48 (20% abaixo do MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/543862",
+          "price": 48.02,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026); estoque não informado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Jogo cooperativo (não é set numerado). Venda geral: 2024-05-31."
+    },
+    {
+      "id": "lor-illuminers-quest-palace-heist",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: Palace Heist",
+      "code": "11098525",
+      "edition": "EN",
+      "releaseDate": "2025-05-30",
+      "officialPrice": {
+        "value": 59.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/gift-sets/disney-lorcana-tcg-illumineers-quest-palace-heist-11098525"
+      },
+      "image": "images/products/lor-illuminers-quest-palace-heist.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623065_in_1000x1000.jpg",
+      "hype": 1,
+      "hypeNote": "Co-op vs. Jafar; a US$21 (65% abaixo do MSRP) — produto frio",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/623065",
+          "price": 21.12,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026); estoque não informado"
+        },
+        {
+          "store": "GameLandia",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://gamelandia.fun/products/lorcana-reign-of-jafar-illumineers-quest-palace-heist",
+          "price": 69.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Jogo cooperativo (não é set numerado). Venda geral: 2025-06-06."
+    },
+    {
+      "id": "lor-illuminers-quest-great-hunny-rescue",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: The Great Hunny Rescue",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-10-02",
+      "officialPrice": {
+        "value": 59.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-great-hunny-rescue/"
+      },
+      "image": "images/products/lor-illuminers-quest-great-hunny-rescue.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/701135_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Co-op vs. Heffalumps (Winnie the Pooh); a US$25 (58% abaixo do MSRP)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/701135",
+          "price": 25.03,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026); estoque não informado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Jogo cooperativo (não é set numerado). Venda geral: 2026-10-02."
+    },
+    {
+      "id": "lor-the-first-chapter-giftset",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: The First Chapter Gift Set (Mulan – Imperial Soldier & Hades – King of Olympus)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2023-08-18",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en/product/the-first-chapter/"
+      },
+      "image": "images/products/lor-the-first-chapter-giftset.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482407_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Gift set do set 1 a US$90 (3× MSRP); só 5 lojas nos EUA",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/482407",
+          "price": 89.68,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; estoque não informado)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "2 cartas oversize + 2 foil jogáveis + 4 boosters + 32 contadores."
+    },
+    {
+      "id": "lor-into-the-inklands-giftset",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Into the Inklands Gift Set",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-02-23",
+      "officialPrice": null,
+      "image": "images/products/lor-into-the-inklands-giftset.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531528_in_1000x1000.jpg",
+      "hype": 1,
+      "hypeNote": "Gift set de set rotacionado, ~MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/531528",
+          "price": 28.1,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; estoque não informado)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "MSRP não confirmado nesta pesquisa (market US$28 sugere US$29,99)."
+    },
+    {
+      "id": "lor-azurite-sea-giftset-stitch",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Stitch Collector's Gift Set (Azurite Sea)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-11-15",
+      "officialPrice": null,
+      "image": "images/products/lor-azurite-sea-giftset-stitch.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578122_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Gift set do Stitch a US$27,55; 63 lojas com estoque nos EUA",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/578122",
+          "price": 27.55,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; estoque não informado)"
+        },
+        {
+          "store": "GameLandia",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://gamelandia.fun/products/disney-lorcana-stitch-collector-s-gift-set-azurite-sea-578122",
+          "price": 24.99,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Conteúdo: cartas exclusivas de Stitch + boosters (GameLandia listava a US$24,99)."
+    },
+    {
+      "id": "lor-archazias-island-giftbox",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Archazia's Island Gift Box",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-03-07",
+      "officialPrice": null,
+      "image": "images/products/lor-archazias-island-giftbox.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607765_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Gift box de Archazia's Island a US$36,56 (1 em estoque); case a US$199,67",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/607765",
+          "price": 36.56,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 36.56,
+          "bestBR": null
+        }
+      ],
+      "notes": "MSRP não confirmado nesta pesquisa."
+    },
+    {
+      "id": "lor-fabled-giftbox-elsa",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Fabled Gift Box — Elsa",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": null,
+      "image": "images/products/lor-fabled-giftbox-elsa.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645308_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Gift box do Fabled (Elsa) a US$43",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/645308",
+          "price": 43.4,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$26,85))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 43.4,
+          "bestBR": null
+        }
+      ],
+      "notes": "MSRP não confirmado nesta pesquisa."
+    },
+    {
+      "id": "lor-winterspell-giftbox-scrooge",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Winterspell Gift Box — Scrooge McDuck",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-03-13",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (ACD/shonentcg)",
+        "url": "https://disneylorcana.com/en/product/winterspell/"
+      },
+      "image": "images/products/lor-winterspell-giftbox-scrooge.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668328_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Gift box a US$28 (6 em estoque), ~MSRP",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/668328",
+          "price": 28.44,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026)"
+        },
+        {
+          "store": "GameLandia",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://gamelandia.fun/products/disney-lorcana-winterspell-gift-box-scrooge-mcduck-winterspell-668328",
+          "price": 24.79,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "estoque não mostrado"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-booster-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "anúncio 'Scrooge Mcduck Caixa Presente 5 Boosters' listado; preço cortado no snippet"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 28.44,
+          "bestBR": null
+        }
+      ],
+      "notes": "Lançado 13/03/2026 (pós-set)."
+    },
+    {
+      "id": "lor-hyperia-city-giftbox-beast",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Hyperia City Gift Box — Beast",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-11-13",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger (ACD/ICv2)",
+        "url": "https://disneylorcana.com/en/product/hyperia-city/"
+      },
+      "image": "images/products/lor-hyperia-city-giftbox-beast.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/719729_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Gift box novato (13/11/2026) a US$39,68 (+32% em 30 dias); chegou a US$54",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/719729",
+          "price": 39.68,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026; menor anúncio US$28,08 (24 anúncios) — market ainda acima dos anúncios)"
+        },
+        {
+          "store": "Amazon US",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.amazon.com/s?k=disney+lorcana+hyperia+city+gift+box+beast",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "página bloqueada (captcha) — preço não obtido; buscar manualmente"
+        },
+        {
+          "store": "eBay",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=disney+lorcana+hyperia+city+gift+box+beast&LH_BIN=1",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "HTTP 403 (bloqueio anti-bot) — Buy It Now novo não obtido; buscar manualmente"
+        },
+        {
+          "store": "Mercado Livre",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://lista.mercadolivre.com.br/lorcana-hyperia-city-gift-box",
+          "price": null,
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não localizado nesta passada"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 39.68,
+          "bestBR": null
+        }
+      ],
+      "notes": "5 boosters + carta promo Beast."
+    },
+    {
+      "id": "lor-fabled-collection-starter-set",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Fabled Edition",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2025-08-29",
+      "officialPrice": null,
+      "image": "images/products/lor-fabled-collection-starter-set.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/646033_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Kit colecionável do Fabled a US$105 (3,5× MSRP); case a US$825",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/646033",
+          "price": 104.65,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$104,51))"
+        },
+        {
+          "store": "Guardian Cards & Comics",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://lorcanacompare.com/card/disney-lorcana-fabled-collection-starter-set",
+          "price": 99.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "loja mais barata dos EUA segundo Lorcana Compare em 2026-12-16: US$99,99 + frete"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 99.99,
+          "bestBR": null
+        }
+      ],
+      "notes": "4 boosters + promo + portfolio + guia (sem deck). MSRP não confirmado."
+    },
+    {
+      "id": "lor-winterspell-collection-starter-set-stitch",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Stitch Edition (Winterspell)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-02-13",
+      "officialPrice": {
+        "value": 29.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://disneylorcana.com/en-US/product/collection-starter-set"
+      },
+      "image": "images/products/lor-winterspell-collection-starter-set-stitch.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668330_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Kit do Stitch a US$45",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/668330",
+          "price": 45.21,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; estoque não informado)"
+        },
+        {
+          "store": "GameLandia",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://gamelandia.fun/products/disney-lorcana-winterspell-collection-starter-set-stitch-edition-winterspell-668330",
+          "price": 39.92,
+          "inStock": false,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "esgotado"
+        },
+        {
+          "store": "MYP Cards (MangaStation)",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/393894/kit-colecionavel-collection-starter-set-winterspell",
+          "price": 499.99,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "1 un. nova"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": 499.99
+        }
+      ],
+      "notes": "4 boosters? Não: 48 cartas aleatórias + portfolio + promo (shonentcg)."
+    },
+    {
+      "id": "lor-attack-of-the-vine-collection-starter-set-rapunzel",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Rapunzel Edition (Attack of the Vine!)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-07-17",
+      "officialPrice": null,
+      "image": "images/products/lor-attack-of-the-vine-collection-starter-set-rapunzel.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696136_in_1000x1000.jpg",
+      "hype": 2,
+      "hypeNote": "Kit Rapunzel a US$27 (4 em estoque)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/696136",
+          "price": 27.37,
+          "inStock": true,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; pré-venda)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 27.37,
+          "bestBR": null
+        }
+      ],
+      "notes": "4 boosters + promo Rapunzel + portfolio + guia. MSRP não confirmado ('n/a' nas lojas)."
+    },
+    {
+      "id": "lor-curators-collection-heroines",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Curator's Collection: Heroines Edition",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-07-17",
+      "officialPrice": null,
+      "image": "images/products/lor-curators-collection-heroines.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/702474_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Exclusivo de lojas Disney; a US$317 no TCGplayer",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/702474",
+          "price": 317.46,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$316,99); TCGIndex marca US$317,06)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 317.46,
+          "bestBR": null
+        }
+      ],
+      "notes": "Collection box com 6 cartas; preço oficial não divulgado."
+    },
+    {
+      "id": "lor-curators-collection-beauty-and-the-beast",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Curator's Collection: Beauty and the Beast Edition",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2026-10-16",
+      "officialPrice": null,
+      "image": "images/products/lor-curators-collection-beauty-and-the-beast.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712752_in_1000x1000.jpg",
+      "hype": 3,
+      "hypeNote": "Exclusivo Disney (World of Disney, DisneyStore.co.uk); a US$205",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/712752",
+          "price": 205.38,
+          "inStock": null,
+          "checkedAt": "2026-12-16T09:55:00-03:00",
+          "note": "market price (LorcanaValues 16/12/2026; estoque não informado)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        }
+      ],
+      "notes": "Lançado 16/10/2026; preço oficial não divulgado."
+    },
+    {
+      "id": "lor-d23-collection-2026",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: DLC 2026 D23 Collector's Set",
+      "code": "11090062",
+      "edition": "EN",
+      "releaseDate": null,
+      "officialPrice": {
+        "value": 99.99,
+        "currency": "USD",
+        "label": "MSRP Ravensburger",
+        "url": "https://ravensburger.us/en-US/products/disney-lorcana/starter-decks/dlc-2026-d23-collectors-set-11090062"
+      },
+      "image": "images/products/lor-d23-collection-2026.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/711071_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Set D23 2026 a US$133 (+32% sobre os US$99,99 oficiais)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/711071",
+          "price": 132.82,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$115,39); TCGIndex marca US$137,36)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 132.82,
+          "bestBR": null
+        }
+      ],
+      "notes": "Anunciado na D23 (ago/2026); data exata de venda não confirmada."
+    },
+    {
+      "id": "lor-d23-collection-2024",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: D23 Collection 2024 (D23 Expo exclusive)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2024-08-09",
+      "officialPrice": null,
+      "image": "images/products/lor-d23-collection-2024.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/559531_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Coleção D23 2024 a US$425; item de colecionador",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/559531",
+          "price": 424.67,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$397,98); TCGIndex marca US$415,82)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 424.67,
+          "bestBR": null
+        }
+      ],
+      "notes": "Exclusiva da D23 Expo 2024 (set de 6 cartas + acessórios)."
+    },
+    {
+      "id": "lor-disney100-collectors-edition",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "gift-set",
+      "name": "Disney Lorcana TCG: Disney100 Collector's Edition (Rise of the Floodborn)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": null,
+      "officialPrice": null,
+      "image": "images/products/lor-disney100-collectors-edition.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516281_in_1000x1000.jpg",
+      "hype": 4,
+      "hypeNote": "Collector's edition Disney100 a US$135",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/516281",
+          "price": 135.17,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (TCGplayer em estoque em 16/12/2026 (menor anúncio US$114,66))"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 135.17,
+          "bestBR": null
+        }
+      ],
+      "notes": "Data de lançamento não registrada no TCGplayer."
+    },
+    {
+      "id": "lor-into-the-inkdark-collector-booster-display",
+      "game": "lorcana",
+      "franchise": "Disney",
+      "type": "booster-box",
+      "name": "Disney Lorcana TCG: Into the Inkdark Collector Booster Display (12 packs)",
+      "code": null,
+      "edition": "EN",
+      "releaseDate": "2027-02-12",
+      "officialPrice": null,
+      "image": "images/products/lor-into-the-inkdark-collector-booster-display.jpg",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723333_in_1000x1000.jpg",
+      "hype": 5,
+      "hypeNote": "Novo produto: display de 12 Collector Boosters a US$1.293 em pré-venda; raridade Illustrious (23 cópias serializadas por carta)",
+      "sources": [
+        {
+          "store": "TCGplayer",
+          "country": "US",
+          "currency": "USD",
+          "url": "https://www.tcgplayer.com/product/723333",
+          "price": 1293,
+          "inStock": true,
+          "checkedAt": "2026-12-16T10:40:00-03:00",
+          "note": "market price via Lorcana Compare em 2026-12-16 (pré-venda; 2 lojas em estoque no mundo)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "bestUS": 1293,
+          "bestBR": null
+        }
+      ],
+      "notes": "Display = 12 packs (Lorcana Compare). Preço oficial do pack/display não publicado. Pack avulso: TCGplayer 723335 (sem market)."
+    }
+  ]
+};

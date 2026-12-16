@@ -1,0 +1,1891 @@
+window.__BIDUS__ = window.__BIDUS__ || {};
+window.__BIDUS__.hype = {
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T10:12:07-03:00",
+  "games": {
+    "lorcana": {
+      "hypeScore": 4,
+      "global": "Em dezembro/2026 Disney Lorcana está no auge competitivo e em transição de modelo de produto. Na D23 (ago/2026) a Ravensburger anunciou mais de 2,8 bilhões de cartas vendidas, sets planejados até 2029 e um jogo digital em desenvolvimento.\nA temporada 2025-26 fechou com o North America Championship (Anaheim, 136 jogadores, campeão Dillon LeDuc com Amber/Amethyst), o Europe Championship (Disneyland Paris, ~200 classificados após LCQ de ~1.000; campeão Wojciech Złomek com Amber/Emerald aggro) e o World Championship em Aulani (4-6/dez/2026, 38 jogadores, formatos Core, Infinity e Super Sealed), vencido por Jacob Frank (Áustria) com Amber/Emerald 'Songs Control', invicto no Core.\nO Lorcana Challenge London (13-15/nov) reuniu 1.633 jogadores em 18 rodadas: 23% do campo em Amber/Emerald, 19% Emerald/Steel, 16% Amber/Sapphire; campeão Kurt Speiss com Amber/Sapphire Detectives. Próximo Challenge: Tampa, 18-20/dez.\nMeta Core (InkDecks, 15/dez/2026): Emerald/Steel Evasive 15,8%, Amber/Emerald Circle 14,4% e Amber/Sapphire Detectives 12,3% no Tier 1; Grandmother Willow – Ancient Advisor está em 100% dos decks, Malicious, Mean, and Scary em 95,1% e Max Goof – Karaoke Star (Hyperia City) em 74%.\nSet atual: Hyperia City (14, lançado 23/out/2026, estreia de Coco e dos ink drops). Core legal = sets 9 a 14 (Fabled a Hyperia City). Banidos: Hiram Flaversham – Toymaker, Fortisphere e My Adventure Book.\nSelado: Fabled (set 9, legal no Core e esgotado) é a grande procura: box US$ 802,09 e case US$ 3.825; Hyperia City, o set mais novo, fica perto do MSRP (US$ 126,61 no mercado; MSRP listado US$ 143,76).\nPolêmica principal: Into the Inkdark (pré-release 5/fev/2027, lançamento 12/fev/2027) estreia Collector Booster (US$ 34,99/pack, display de 12 a US$ 420; só em inglês) e a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo), vendidos só em lojas Ravensburger Play Hub selecionadas, loja online Ravensburger e Disney. Parte da comunidade vê uma 'corrida de raridade' indevida para um jogo familiar, e lojistas relatam queda de frequência após a criação dos tiers de loja Welcome/Standard/Legendary e cortes de alocação.",
+      "brasil": "O Brasil entrou no circuito oficial em 2026. A Copag é distribuidora exclusiva e operadora local (lançamento na CCXP25, dez/2025) e importa o jogo em inglês; o gerente de categoria TCG da Copag, Edgar Shinagawa, disse em ago/2026 que a procura 'tem superado as expectativas' e que a empresa trabalha para viabilizar uma versão em português no futuro.\nOrganized play oficial: dois Disney Lorcana Challenge no Clube Esperia (São Paulo) — abril (25-26, cerca de 440-450 jogadores, campeão Zan Syed/EUA com Amber/Emerald Dogs) e julho (4-5, 380-450 inscritos, campeão Chris Oyola/EUA) — e o primeiro DLC Championship Brazil (19/set, 34 classificados, 6 rodadas suíças + top 8), vencido por Frank Karsten com Emerald/Steel 'Ducktectives'.\nBruno Arruda (5º lugar, Amber/Amethyst 'Yurple') garantiu o primeiro 'Golden Mickey' do Brasil. Credencial de competidor R$ 150, visitante R$ 30, side events R$ 70-210, média de 900-1.000 visitantes por fim de semana e transmissão em português no Twitch/YouTube da Copag.\nPara a temporada 2026-27 (Season of Villainy) não há Challenge na América do Sul, e CCQs/Local Qualifiers existem só na América do Norte e Europa; o caminho local é Weekly Play, Prerelease e Set Championship em loja, mais o Circuito LigaLorcana, com final na LigaFest (12-13/dez, Frei Caneca, SP, entrada grátis, mais de R$ 250 mil em prêmios).\nPreços: booster R$ 28-45 e box R$ 900-1.000 (reportagem GZH, ago/2026). Em dez/2026 uma revendedora independente (Loja da Lorcana) listava o box de Hyperia City como esgotado a R$ 2.500 (o snippet de busca mostrava R$ 1.100 no Pix), o Starter 2 jogadores Hyperia City a R$ 169,99 (Shisui Store) e booster avulso a R$ 45 (Top Geek).\nLojista de Porto Alegre (Ilusões Industriais) afirma que Lorcana já fatura mais que Yu-Gi-Oh! e Magic e 'só não é mais por falta do produto'.\nReclamações: falta de produto e cotas regionais desiguais (reclamação no Reclame Aqui, ago/2026, contra loja que estocaria caixas de Fabled enquanto outras 'mal recebem 4 caixas'), preços altos de revendedores (a Copag não fixa preço de revenda), ausência de edição em português e atraso de produto e de 'mileage' competitivo dos brasileiros frente a EUA e Europa.",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — 2026 World Championship Recap (7/dez/2026)",
+          "url": "https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship"
+        },
+        {
+          "label": "InkDecks — Lorcana Meta Report: Core Constructed December 2026",
+          "url": "https://inkdecks.com/lorcana-metagame"
+        },
+        {
+          "label": "InkDecks — Lorcana Core Constructed Staple Cards (30 dias)",
+          "url": "https://inkdecks.com/staples"
+        },
+        {
+          "label": "Kanto Post — All Disney Lorcana sets in release order (7/dez/2026)",
+          "url": "https://kantopost.com/disney-lorcana/sets-4"
+        },
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices (TCGplayer market)",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Tabletop Sentinel — 2.8+ Billion Cards Sold (D23 2026)",
+          "url": "https://www.tabletopsentinel.com/news/fantasy/2-8-billion-cards-sold-and-a-lot-more-planned-for-disney-lorcana-tcg-15082026"
+        },
+        {
+          "label": "Card Horizon — Into the Inkdark: Illustrious Cards & Collector Boosters",
+          "url": "https://cardhorizon.com/blogs/news/into-the-inkdark-illustrious-cards-lorcana"
+        },
+        {
+          "label": "TCG Nomad — Lorcana London Challenge Results (1.633 jogadores)",
+          "url": "https://tcgnomad.com/lorcana/lorcana-london-challenge-results"
+        },
+        {
+          "label": "Lorcana.gg — North America Championship Recap (set/2026)",
+          "url": "https://lorcana.gg/north-america-championship-recap/"
+        },
+        {
+          "label": "Lorcana.gg — Europe Championship Recap (set/2026)",
+          "url": "https://lorcana.gg/europe-championship-recap/"
+        },
+        {
+          "label": "Reddit r/Lorcana — Collector Booster Box Details: hype or rage (93 comentários)",
+          "url": "https://www.reddit.com/r/Lorcana/comments/1voqhk2/collector_booster_box_details_come_hype_it_up_or/"
+        },
+        {
+          "label": "Reddit r/Lorcana — Is Hyperia City just a placeholder for Into the Inkdark?",
+          "url": "https://reddit.com/r/Lorcana/comments/1wsi0z9/is_hyperia_city_just_a_placeholder_for_into_the"
+        },
+        {
+          "label": "Reddit r/Lorcana — LGS tiers Welcome/Standard/Legendary",
+          "url": "https://reddit.com/r/Lorcana/comments/1vrsd0t/important_starting_next_year_local_game_stores"
+        },
+        {
+          "label": "Reddit r/Lorcana — Shop owners: queda de frequência local",
+          "url": "https://www.reddit.com/r/Lorcana/comments/1y6z355/do_any_other_shop_owners_share_this_sentiment_how/"
+        },
+        {
+          "label": "Printed Price — Hyperia City MSRP e data de lançamento",
+          "url": "https://printedprice.com/releases/hyperia-city"
+        },
+        {
+          "label": "BMJ TCG — Lorcana cria níveis de loja; Collector Booster vai para lojas oficiais (27/out/2026)",
+          "url": "https://bmjtcg.com.br/lorcana-niveis-lojas-rph-collector-booster-into-the-inkdark/"
+        },
+        {
+          "label": "Arkade — Disney Lorcana Challenge Brazil Championship 2026 (15/set/2026)",
+          "url": "https://arkade.com.br/sao-paulo-recebe-neste-fim-de-semana-o-disney-lorcana-challenge-brazil-championship-2026"
+        },
+        {
+          "label": "Copag — Análise: Top 8 do DLC Championship Brasil (16/out/2026)",
+          "url": "https://copag.com.br/disney-lorcana/blog/detalhes/analysis-brazils-dlc-championship-top-8-decks"
+        },
+        {
+          "label": "BMJ TCG — Torneio de Lorcana: como funciona e como jogar no Brasil (19/out/2026)",
+          "url": "https://bmjtcg.com.br/torneio-lorcana-como-funciona"
+        },
+        {
+          "label": "GZH — Cartas de R$ 2 a R$ 200 mil: o que é o Disney Lorcana (8/ago/2026)",
+          "url": "https://gauchazh.clicrbs.com.br/cultura-e-lazer/noticia/2026/08/cartas-de-r-2-a-r-200-mil-o-que-e-o-disney-lorcana-jogo-que-atrai-de-colecionadores-a-investidores-cmshst0lm01he013l6mytufgs.html"
+        },
+        {
+          "label": "Reclame Aqui — reclamação sobre preços e cotas de Lorcana (18/ago/2026)",
+          "url": "https://reclameaqui.com.br/freitas-tcg-comercio-de-produtos-colecionaveis/empresa-pratica-precos-abusivos-na-venda-de-lorcana-desrespeitando-valores-da-distribuidora_63U4CO1rFU9kOiba"
+        },
+        {
+          "label": "Loja da Lorcana — Hyperia City Booster Box (preço BR, dez/2026)",
+          "url": "https://lojadalorcana.com.br/product/hyperia-city-booster-box"
+        },
+        {
+          "label": "Shisui Store — Lorcana (Starter Hyperia City R$ 169,99)",
+          "url": "https://shisuistore.com.br/lorcana"
+        },
+        {
+          "label": "Deck Certo — Hyperia City: nova coleção sai em 23 de outubro (16/out/2026)",
+          "url": "https://deckcerto.com/disney-lorcana/hyperia-city"
+        },
+        {
+          "label": "Arkade — CCXP25: Copag lança Disney Lorcana no Brasil (5/dez/2025)",
+          "url": "https://arkade.com.br/ccxp25-copag-lanca-disney-lorcana-e-fala-sobre-alta-procura-por-jogos-de-cartas-no-brasil/"
+        },
+        {
+          "label": "BMJ TCG — LigaFest dez/2026: finais de oito circuitos, incluindo LigaLorcana",
+          "url": "https://bmjtcg.com.br/ligafest-dezembro-2026-finais-circuitos-entrada-gratis-sao-paulo/"
+        },
+        {
+          "label": "Copag — FAQ Disney Lorcana (preço de revenda, PT-BR, DLCs)",
+          "url": "https://copag.com.br/disney-lorcana/faq"
+        },
+        {
+          "label": "Anexo Geek — Lorcana Challenge São Paulo (23/abr/2026)",
+          "url": "https://anexogeek.com/disney-lorcana-challenge-brasil-sao-paulo"
+        },
+        {
+          "label": "Lorbrarian — Max Goof songs vence o qualifier de Fenton (nov/2026)",
+          "url": "https://lorbrarian.com/news/max-goof-songs-fenton-lorcana-qualifier"
+        }
+      ]
+    },
+    "union-arena": {
+      "hypeScore": 3,
+      "global": "Em dezembro/2026 Union Arena (Bandai) cresce em preço de selado e em structured play, mas convive com problemas crônicos de distribuição e uma base de jogadores locais ainda pequena.\nForam 19 sets em inglês lançados em 2026 (último: My Hero Academia Special Booster UE25BT, 11/dez, com release event de 11 a 17/dez) e o calendário vai até jun/2027: Gurren Lagann UE26BT (22/jan), Umamusume Starter Deck (5/fev) e booster (12/fev), D.Gray-man (19/mar), Madoka Magica (30/abr), Mushoku Tensei (21/mai) e Arknights (jun). MSRP: US$ 4,99 por pack de 12 cartas; box de 16 packs = US$ 79,84.\nMercado secundário (TCGplayer via TCGIndex/ShonenTCG): em 15/out/2026, 27 dos 30 boxes em inglês estavam acima do MSRP e os 15 boxes com um ano de vida subiram em média 2,2x (Jujutsu Kaisen Vol.2 de US$ 31,66 para US$ 165,53). Kagurabachi é o box mais caro (US$ 491,76), depois Demon Slayer (US$ 344,58) e Solo Leveling 1ª edição (US$ 229-233; existe 2ª edição a US$ 175-188, sem cartas serializadas).\nPorém o mercado esfriou em parte: Chainsaw Man, Sakamoto Days e Re:ZERO vendem abaixo da semana de lançamento, o box de MHA caiu 62% do presale em 30 dias (US$ 79,73) e, de 32 boxes, 19 subiram e 13 caíram entre 15/out e 8/dez.\nMeta (Regionais 26-27 da Bandai, 7 eventos publicados): Solo Leveling Purple venceu 5 dos 7 e tem 7 dos 28 lugares de top-4; Evangelion Yellow 6, Sakamoto Days Yellow 5, Kagurabachi 4, Rurouni Kenshin 3. Bandai limitou Monarch's Domain a 2 cópias desde 1º/nov/2026; criadores como ProDMJoey chamaram de 'tapinha'.\nOrganized play: Regionais Wave 1 (abr-jul) e Wave 2 (ago-dez), North America Finals em Orlando (7-8/jan/2027), primeiro campeonato nacional na Bandai Card Games Fest em Las Vegas, na Ásia o Championship 26-27 com Grand Final em 12/mar/2027 e BANDAI CARD GAMES Fest em Kuala Lumpur, Singapura, Bangkok, Manila e Jacarta.\nCartas de quatro dígitos (Evangelion serializado US$ 3.400 com 1 venda; Makima SR*** US$ 2.637 com 5; Sung Jinwoo SR*** US$ 2.500 com 5) repousam em pouquíssimas vendas, enquanto o Sung Jinwoo SR comum (US$ 28,15) vendeu 2.541 cópias.\nQueixas recorrentes no r/Union_Arena_TCG: alocações baixas, scalpers e bots ('zero inventory anywhere physical'), lojas sem produto para release events, quase nenhum reprint (só Solo Leveling teve 2ª edição), Reino Unido sem licença de distribuição e threads periódicas 'is the game dying'. Elogios: regras simples, partidas rápidas, decks competitivos baratos (Shadow Army ~US$ 130; maioria das cartas abaixo de US$ 1) e o apelo dos IPs de anime.",
+      "brasil": "Union Arena não tem distribuição oficial no Brasil: a página oficial da Bandai sobre uso de cartas por região lista a versão em inglês apenas para EUA e Canadá e a japonesa para Japão e países asiáticos; o Brasil não aparece, e não existe edição em português (idiomas oficiais: japonês, inglês e chinês simplificado).\nO produto chega por importação independente: Mercado Livre (box UA28BT japonês com 16 packs a R$ 92,81 pela loja oficial nocnoc USA), Amazon.com.br (One Punch Man Booster Box em até 10x de R$ 107,44, cerca de R$ 1.074), Carrefour e Collectors Emporium (box Attack on Titan Vol.2 a R$ 1.021, esgotado).\nO marketplace brasileiro MYP Cards tem vendedores em SP, PR, CE e GO, com cartas promo de R$ 20-40 e decks prontos de R$ 200 (SAO Starter) a R$ 2.500 (Red Kenshin) — indício de uma cena de jogo caseiro pequena, com alguns decks competitivos montados.\nO site brasileiro TCGPreço indexa 7.610 cartas em 83 coleções (Índice Union Arena 943,8) e mostra o interesse colecionador concentrado em Kagurabachi (coleção UE16BT avaliada em R$ 208 mil em referência; Chihiro Rokuhira serializada R$ 162 mil), Solo Leveling (Sung Jinwoo SR*** R$ 26,6 mil), Jujutsu Kaisen (Sukuna SR*** R$ 57,8 mil) e My Hero Academia (Izuku Midoriya SR*** R$ 17,3 mil); o próprio site avisa que são valores de referência, não preço de loja brasileira.\nA Akagami se anunciou em jan/2025 como a primeira loja do Brasil a trazer Union Arena; há unboxings brasileiros no YouTube ('Sword Art Online no Union Arena TCG! (Vale a pena?)', 'Unboxing e overview direto do Japão') e um guia brasileiro (Otaku Shelf) sobre escolher japonês ou inglês, reforçando que a compra é guiada por coleção de personagens, não por torneio.\nNão há torneios oficiais da Bandai no Brasil: o Championship 26-27 usa configuração regional 'Region 2' na Ásia e circuito próprio na América do Norte; o MYP Cards cobre esse calendário em português.\nSentimento: maioria indiferente/cética; nicho animado de colecionadores de anime (Kagurabachi, Solo Leveling, Jujutsu Kaisen e Chainsaw Man são fortes no Brasil); compra mais para colecionar do que para jogar; preço percebido como alto por causa de importação e câmbio.",
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena sealed prices (TCGplayer market)",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "TCGIndex — Union Arena release dates 2026 e 2027",
+          "url": "https://tcgindex.io/union-arena/release-dates"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting in 2026? A Real Price Check",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy: Play, Open or Hold (Dec 2026)",
+          "url": "https://shonentcg.com/blog/best-union-arena-sets-to-buy"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Current Meta: Tier List From Official Regionals",
+          "url": "https://shonentcg.com/blog/union-arena-current-meta-tier-list"
+        },
+        {
+          "label": "Shonen TCG — My Hero Academia Special Booster: Date, Price",
+          "url": "https://shonentcg.com/blog/union-arena-my-hero-academia-special-booster-guide"
+        },
+        {
+          "label": "UNION ARENA oficial (Asia English) — News",
+          "url": "https://unionarena-tcg.com/en/news"
+        },
+        {
+          "label": "UNION ARENA oficial (NA) — Rules Regarding the Use of Cards in Different Languages",
+          "url": "https://www.unionarena-tcg.com/na/rules/region-card.php"
+        },
+        {
+          "label": "UNION ARENA oficial — Championship 26-27 North America Finals (Orlando, 7-8/jan/2027)",
+          "url": "https://unionarena-tcg.com/na/events/championship/2026-27/north-america-finals"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Is this game gonna die?",
+          "url": "https://www.reddit.com/r/Union_Arena_TCG/comments/1rvna0h/is_this_game_gonna_die/"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Union Arena's Distribution Is Failing Local Stores and Players",
+          "url": "https://www.reddit.com/r/Union_Arena_TCG/comments/1x8n8of/union_arenas_distribution_is_failing_local_stores/"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Second edition Solo Leveling will NOT have serialized cards",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1sgyg0z/second_edition_solo_leveling_will_not_have"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Zero inventory anywhere physical",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1rz4m5z/zero_inventory_anywhere_physical"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Solo leveling allocations",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1rwk0x7/solo_leveling_allocations"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Do they usually do Booster box reprints?",
+          "url": "https://www.reddit.com/r/Union_Arena_TCG/comments/1sgdlrm/im_new_to_union_arena_do_they_usually_do_booster/"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Anyone else frustrated with the current state of the game?",
+          "url": "https://www.reddit.com/r/Union_Arena_TCG/comments/1xgw3bw/anyone_else_frustrated_with_the_current_state_of/"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — Is Union Arena Dying or growing",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1mns271/is_union_arena_dying_or_growing"
+        },
+        {
+          "label": "Reddit r/Union_Arena_TCG — How is Union Arena to Play in 2026?",
+          "url": "https://www.reddit.com/r/Union_Arena_TCG/comments/1vzws8t/how_is_union_arena_to_play_in_2026/"
+        },
+        {
+          "label": "TCG Nomad — Union Arena My Hero Academia UE25BT Release Event (11-17/dez/2026)",
+          "url": "https://tcgnomad.com/union-arena/union-arena-my-hero-academia-release-event"
+        },
+        {
+          "label": "TCG King — Union Arena My Hero Academia New Card Selection lands December 11",
+          "url": "https://tcgking.com/en/news/union-arena-my-hero-academia-new-card-selection-lands-december-11"
+        },
+        {
+          "label": "Joseph Writer Anderson — Union Arena Lights Up Bandai Card Fest in Las Vegas (primeiro campeonato nacional)",
+          "url": "https://www.josephwriteranderson.com/blog/union-arena-lights-up-bandai-card-fest-in-las-vegas"
+        },
+        {
+          "label": "Bandai Card Games Fest 26-27 — Union Arena tournaments (Jacarta)",
+          "url": "https://www.bandaicardgames-fest.com/26-27/en/jakarta/contents/jakarta-ua-tornaments.html"
+        },
+        {
+          "label": "MYP Cards (BR) — Calendário do Championship 26-27 define caminho para o Mundial",
+          "url": "https://mypcards.com/blog/806/Calendario_do_Championship_26_27_define_caminho_para_o_Mundial"
+        },
+        {
+          "label": "MYP Cards (BR) — categoria Union Arena",
+          "url": "https://mypcards.com/unionarena"
+        },
+        {
+          "label": "TCGPreço (BR) — Preço das cartas de Union Arena em reais",
+          "url": "https://tcgpreco.com.br/union-arena/"
+        },
+        {
+          "label": "Otaku Shelf (BR) — UNION ARENA japonês ou inglês: como escolher sua versão",
+          "url": "https://otakushelf.com.br/read/union-arena-japones-ou-ingles"
+        },
+        {
+          "label": "Mercado Livre — Union Arena UA28BT 16 pacotes (loja oficial nocnoc USA)",
+          "url": "https://www.mercadolivre.com.br/cartas-colecionaveis-bandai-union-arena-ua28bt-16-pacotes/p/MLB2119020131"
+        },
+        {
+          "label": "Amazon.com.br — busca 'union arena'",
+          "url": "https://amazon.com.br/union-arena/s?k=union+arena"
+        },
+        {
+          "label": "Collectors Emporium (BR) — Attack on Titan Vol.02 Booster Box",
+          "url": "https://collectorsemporium.com/en-br/products/union-arena-ccg-attack-on-titan-vol-02-booster-box-uex07bt-16-packs"
+        },
+        {
+          "label": "Instagram — Akagami, primeira loja no Brasil a trazer Union Arena",
+          "url": "https://www.instagram.com/p/DFIslBqvyDK/"
+        },
+        {
+          "label": "YouTube (BR) — [UNBOXING] Sword Art Online no Union Arena TCG! (Vale a pena?)",
+          "url": "https://www.youtube.com/watch?v=8-7jSo6iR0o"
+        },
+        {
+          "label": "YouTube (BR) — Union Arena TCG! Unboxing e overview direto do Japão",
+          "url": "https://www.youtube.com/watch?v=ivutI4p6vmI"
+        },
+        {
+          "label": "UnionArena.gg — database e tools da comunidade",
+          "url": "https://unionarena.gg/"
+        }
+      ]
+    }
+  },
+  "hot": [
+    {
+      "rank": 1,
+      "game": "lorcana",
+      "subject": "Fabled Booster Box (Set 9)",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-fabled-bb",
+      "why": "Set mais procurado do jogo: é o set 9 (primeiro da janela de rotação do Core, legal até a próxima rotação), está fora de impressão e introduziu Epic e Iconic. Box a US$ 802,09, case a US$ 3.825, booster avulso US$ 28,90 e Illumineer's Trove case US$ 1.497 (TCGplayer via TCGIndex). No Brasil, reclamação no Reclame Aqui cita caixas de Fabled estocadas e retiradas de venda enquanto outras lojas 'mal recebem 4 caixas'.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Kanto Post — All Disney Lorcana sets (Core legal = sets 9-14)",
+          "url": "https://kantopost.com/disney-lorcana/sets-4"
+        },
+        {
+          "label": "Reclame Aqui — reclamação sobre cotas e Fabled",
+          "url": "https://reclameaqui.com.br/freitas-tcg-comercio-de-produtos-colecionaveis/empresa-pratica-precos-abusivos-na-venda-de-lorcana-desrespeitando-valores-da-distribuidora_63U4CO1rFU9kOiba"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "game": "lorcana",
+      "subject": "Hyperia City (Set 14)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "lor-hyperia-city-bb",
+      "why": "Set mais novo (23/out/2026), estreia de Coco, ink drops e as Iconic Mickey Mouse – Best in Town e Cinderella – Unintentional Icon; usado no Super Sealed do Mundial e fonte de staples como Max Goof – Karaoke Star (74% dos decks), Merlin's Shop and Smithy – Magical Market e Flash – Efficient Clerk (67%). Box ainda perto do MSRP nos EUA (US$ 126,61), mas esgotado em revendedora BR (R$ 2.500).",
+      "score": 5,
+      "sources": [
+        {
+          "label": "InkDecks — Staples Core Constructed (dez/2026)",
+          "url": "https://inkdecks.com/staples"
+        },
+        {
+          "label": "Deck Certo — Hyperia City: 242 cartas, 2 Iconic",
+          "url": "https://deckcerto.com/disney-lorcana/hyperia-city"
+        },
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Loja da Lorcana — Hyperia City Booster Box (esgotado, R$ 2.500)",
+          "url": "https://lojadalorcana.com.br/product/hyperia-city-booster-box"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "game": "lorcana",
+      "subject": "Into the Inkdark Collector Booster / cartas Illustrious",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-into-the-inkdark-collector-booster-display",
+      "why": "Primeiro Collector Booster de Lorcana (pré-release 5/fev/2027, lançamento 12/fev/2027): 12 cartas foil a US$ 34,99 o pack, display de 12 a US$ 420, só em inglês e limitado a lojas Ravensburger Play Hub, loja Ravensburger e Disney. Traz a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo, legais só em Infinity). Display já aparece em presale a US$ 1.294 no TCGIndex; threads no Reddit discutem se Hyperia City virou 'placeholder' enquanto colecionadores guardam dinheiro para este produto.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "Card Horizon — Into the Inkdark: Illustrious Cards & Collector Boosters",
+          "url": "https://cardhorizon.com/blogs/news/into-the-inkdark-illustrious-cards-lorcana"
+        },
+        {
+          "label": "Tabletop Sentinel — D23 2026: Collector Booster e Illustrious",
+          "url": "https://www.tabletopsentinel.com/news/fantasy/2-8-billion-cards-sold-and-a-lot-more-planned-for-disney-lorcana-tcg-15082026"
+        },
+        {
+          "label": "TCGIndex — Into the Inkdark Collector Booster Display (presale US$ 1.294)",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Reddit r/Lorcana — Is Hyperia City just a placeholder for Into the Inkdark?",
+          "url": "https://reddit.com/r/Lorcana/comments/1wsi0z9/is_hyperia_city_just_a_placeholder_for_into_the"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "game": "union-arena",
+      "subject": "KAGURABACHI (UE16BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue16bt",
+      "why": "Box mais caro de Union Arena: US$ 491,76 (pack US$ 31,58) e maior valor de set do jogo segundo TCGIndex (US$ 8.477 no set, R$ 208 mil em referência no TCGPreço BR). Chihiro Rokuhira SR** a US$ 1.266 (22 vendas no ano) e a versão Regionals 26-27 a US$ 2.250; 4 lugares de top-4 nos Regionais (deck Red Kagurabachi). Procurado para colecionar e para jogar.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting (tabela de singles)",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        },
+        {
+          "label": "TCGPreço (BR) — coleção UE16BT",
+          "url": "https://tcgpreco.com.br/union-arena/"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy (Dez 2026)",
+          "url": "https://shonentcg.com/blog/best-union-arena-sets-to-buy"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "game": "union-arena",
+      "subject": "SOLO LEVELING (UE17BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue17bt",
+      "why": "Deck Purple Shadow Army venceu 5 dos 7 Regionais 26-27 e tem 7 dos 28 top-4; Sung Jinwoo SR (SLG-1-022) é a carta mais negociada do jogo (US$ 28,15; 2.541 vendas no ano) e a SR*** chega a US$ 2.500. Box 1ª edição US$ 229-233 e 2ª edição US$ 175-188 — único set com reprint confirmado (sem serializadas). Monarch's Domain limitada a 2 desde 1º/nov/2026. Queixas de scalpers e alocações mínimas ('release event com 5 jogadores').",
+      "score": 5,
+      "sources": [
+        {
+          "label": "Shonen TCG — Union Arena Current Meta (Regionais 26-27)",
+          "url": "https://shonentcg.com/blog/union-arena-current-meta-tier-list"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy (Dez 2026)",
+          "url": "https://shonentcg.com/blog/best-union-arena-sets-to-buy"
+        },
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "Reddit — Solo leveling allocations",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1rwk0x7/solo_leveling_allocations"
+        },
+        {
+          "label": "Reddit — Second edition Solo Leveling will NOT have serialized cards",
+          "url": "https://reddit.com/r/Union_Arena_TCG/comments/1sgyg0z/second_edition_solo_leveling_will_not_have"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "game": "union-arena",
+      "subject": "Demon Slayer: Kimetsu no Yaiba (UE05BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue05bt",
+      "why": "Box a US$ 344,58 (+10,9% em 30 dias) e o case mais caro do jogo (US$ 3.500); booster pack US$ 24,94. Tanjiro Kamado SR*** a US$ 2.200 (8 vendas). Set antigo (jan/2025), sem reprint, com apelo de colecionador do maior IP de anime — compra dominantemente para colecionar.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting (tabela de singles)",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "game": "lorcana",
+      "subject": "Grandmother Willow – Ancient Advisor e o núcleo Amber/Emerald Songs (Max Goof – Rebellious Teen, Circle of Life, Chernabog – Unnatural Force, Prince Phillip – Vanquisher of Foes)",
+      "kind": "card",
+      "refType": "single",
+      "refId": "lor-winterspell-013",
+      "why": "Grandmother Willow – Ancient Advisor é a carta nº 1 do Core (100% dos decks, 427 decks); Max Goof – Rebellious Teen (Fabled) em 73,5% e a base do deck campeão mundial de Jacob Frank (Amber/Emerald Songs Control) e do vencedor do qualifier de Fenton (Level9001, 18 canções). Prince Phillip e Chernabog puxam demanda por singles de Fabled e Whispers in the Well.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "InkDecks — Staples Core Constructed",
+          "url": "https://inkdecks.com/staples"
+        },
+        {
+          "label": "Disney Lorcana — 2026 World Championship Recap (lista de Jacob Frank)",
+          "url": "https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship"
+        },
+        {
+          "label": "Lorbrarian — Max Goof songs vence o qualifier de Fenton",
+          "url": "https://lorbrarian.com/news/max-goof-songs-fenton-lorcana-qualifier"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "game": "lorcana",
+      "subject": "Núcleo Amber/Sapphire Detectives de Hyperia City (Judy Hopps – Day Camp Instructor, Nick Wilde – Toy Drive Officer, Elisa Maza – Hardworking Detective)",
+      "kind": "card",
+      "refType": null,
+      "refId": null,
+      "why": "Arquétipo nº 3 do Core (12,3% de metashare, 55% de win rate) e campeão do Challenge London (Kurt Speiss, 1.633 jogadores); as três cartas de Hyperia City citadas no recap oficial como pilares do deck. Deck relativamente barato (US$ 89 em média), o que aumenta a procura pelos singles.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "InkDecks — Core Constructed December 2026",
+          "url": "https://inkdecks.com/lorcana-metagame"
+        },
+        {
+          "label": "TCG Nomad — Lorcana London Challenge Results",
+          "url": "https://tcgnomad.com/lorcana/lorcana-london-challenge-results"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "game": "lorcana",
+      "subject": "Winterspell e Wilds Unknown Booster Box (sets 11 e 12)",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-winterspell-bb",
+      "why": "Boxes Core legais e já escassos: US$ 229,76 e US$ 220,51. Na Polônia, os boxes já custavam 70% e 84% acima do dia de lançamento em out/2026. Winterspell abastece o deck nº 1 (Emerald/Steel Evasive: Hades – Looking for a Deal 86%, Demona – Scourge of the Wyvern Clan 70%, Cheshire Cat – Inexplicable 69%); Wilds Unknown tem o Best Buddies Bundle da Costco (US$ 68,88; R$ 1.701 importado em loja BR).",
+      "score": 4,
+      "sources": [
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Card Horizon — preços de varejo polonês (mTCG.pl)",
+          "url": "https://cardhorizon.com/blogs/news/into-the-inkdark-illustrious-cards-lorcana"
+        },
+        {
+          "label": "InkDecks — Staples Core Constructed",
+          "url": "https://inkdecks.com/staples"
+        },
+        {
+          "label": "Loja da Lorcana — Best Buddies Bundle importado",
+          "url": "https://lojadalorcana.com.br/product/hyperia-city-booster-box"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "game": "lorcana",
+      "subject": "Hyperia City 2-Player Starter Set",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-hyperia-city-sd-2player",
+      "why": "Produto de entrada do set atual: R$ 169,99 em loja BR (Shisui Store, marca Copag) e US$ 29,99 nos EUA; case caiu 18% em 30 dias no TCGIndex, sinal de boa disponibilidade. Procurado por iniciantes e pelo público familiar que os eventos brasileiros (Learn to Play, espaço de troca) atraíram.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "Shisui Store — Kit Inicial Hyperia City 2-Player Starter Set",
+          "url": "https://shisuistore.com.br/lorcana"
+        },
+        {
+          "label": "Printed Price — Hyperia City MSRP (Starter US$ 29,99)",
+          "url": "https://printedprice.com/lorcana-buying-guide"
+        },
+        {
+          "label": "TCGIndex — Hyperia City 2-Player Starter Set Case",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "BMJ TCG — torneios de Lorcana no Brasil (Learn to Play, side events)",
+          "url": "https://bmjtcg.com.br/torneio-lorcana-como-funciona"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "game": "lorcana",
+      "subject": "The First Chapter Booster Box / Gift Set",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-the-first-chapter-bb",
+      "why": "Set 1 (2023), fora do Core mas legal em Infinity e item de coleção: box a US$ 419,56 e case US$ 2.385 (+8,6% em 30 dias). No Brasil, The First Chapter Gift Set aparece a R$ 1.650 no Pix (de R$ 2.100) em revendedora independente.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Loja da Lorcana — The First Chapter Gift Set",
+          "url": "https://lojadalorcana.com.br/product/hyperia-city-booster-box"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "game": "union-arena",
+      "subject": "CHAINSAW MAN (UE22BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue22bt",
+      "why": "Maior valor de set por cartas no TCGIndex (US$ 10.644): Makima SR*** US$ 2.637 (5 vendas) e Reze SR*** US$ 2.225 (4 vendas); box a US$ 148,29. Porém o box está abaixo do preço da semana de lançamento (US$ 180,52), ou seja, a febre de lançamento (jul/2026) já arrefeceu — demanda agora é de colecionador das SR***.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena release dates (set values)",
+          "url": "https://tcgindex.io/union-arena/release-dates"
+        },
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "game": "union-arena",
+      "subject": "Evangelion: New Theatrical Edition (UE15BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue15bt",
+      "why": "6 top-4 e 1 vitória nos Regionais 26-27 (Yellow Evangelion, 2º decks mais consistente); box a US$ 150,47 e starter deck a US$ 12,91 — porta de entrada competitiva. A Evangelion Test Type-01 serializada é a carta mais cara do jogo (US$ 3.400, 1 venda).",
+      "score": 4,
+      "sources": [
+        {
+          "label": "Shonen TCG — Union Arena Current Meta",
+          "url": "https://shonentcg.com/blog/union-arena-current-meta-tier-list"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy (Dez 2026)",
+          "url": "https://shonentcg.com/blog/best-union-arena-sets-to-buy"
+        },
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "game": "union-arena",
+      "subject": "My Hero Academia Special Booster (UE25BT)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue25bt",
+      "why": "Lançado em 11/dez/2026 com release event até 17/dez; primeiro produto de MHA na América do Norte, junta Vol.1 + Vol.2 japoneses em um box (193 tipos + 15 AP, 4 cores) ao preço normal (US$ 79,84 de MSRP; mercado US$ 79,73 após cair 62% do presale). Izuku Midoriya SR*** já é a 14ª carta mais cara na referência BR (R$ 17,3 mil). Demanda de lançamento em curso.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "Shonen TCG — My Hero Academia Special Booster",
+          "url": "https://shonentcg.com/blog/union-arena-my-hero-academia-special-booster-guide"
+        },
+        {
+          "label": "TCG Nomad — UE25BT Release Event 11-17/dez",
+          "url": "https://tcgnomad.com/union-arena/union-arena-my-hero-academia-release-event"
+        },
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "TCGPreço (BR) — cartas mais caras de Union Arena",
+          "url": "https://tcgpreco.com.br/union-arena/"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "game": "union-arena",
+      "subject": "Jujutsu Kaisen (UE03BT + Vol.2 UEX02BT)",
+      "kind": "franchise",
+      "refType": "product",
+      "refId": "ua-uex02bt",
+      "why": "Box Vol.2 subiu de US$ 31,66 para US$ 165,53 em um ano (5,2x) e o case está a US$ 1.998; Purple Todo venceu 1 Regional. Sukuna SR*** (Vol.2) e Yuji Itadori serializada aparecem com R$ 57,8 mil e R$ 43,4 mil na referência BR — IP muito forte entre colecionadores brasileiros.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting (JJK Vol.2 de US$ 31,66 a US$ 165,53)",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        },
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "TCGPreço (BR) — Sukuna e Yuji SR***",
+          "url": "https://tcgpreco.com.br/union-arena/"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "game": "union-arena",
+      "subject": "BLEACH: Thousand-Year Blood War (UE01BT, Vol.2 UEX01BT, Vol.3 UEX08BT, Advanced Deck UE10DC)",
+      "kind": "franchise",
+      "refType": "product",
+      "refId": "ua-uex08bt",
+      "why": "Vol.3 (13/nov/2026) e o Advanced Deck (6/nov) são os lançamentos mais recentes antes de MHA; display do Vol.3 a US$ 114,39 (+7% em 30 dias). O box original tem case a US$ 2.387 (+22,3% em 30 dias) e o Vol.2 +13% — franquia com demanda sustentada em todas as edições e 1 top-4 regional (Green Bleach).",
+      "score": 4,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        },
+        {
+          "label": "TCGIndex — Union Arena release dates 2026",
+          "url": "https://tcgindex.io/union-arena/release-dates"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy (Dez 2026)",
+          "url": "https://shonentcg.com/blog/best-union-arena-sets-to-buy"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "game": "union-arena",
+      "subject": "HUNTER X HUNTER (UE02BT + Vol.2 UEX04BT)",
+      "kind": "franchise",
+      "refType": "product",
+      "refId": "ua-uex04bt",
+      "why": "Case do box original subiu 64,8% em 30 dias (US$ 2.000) e o display de starter deck +35,3% — um dos movimentos de preço mais fortes do jogo em dez/2026, provavelmente por escassez (sem reprint) e pelo apelo do anime; box a US$ 163,29, Vol.2 a US$ 103,64 (+14,9%).",
+      "score": 3,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena sealed prices",
+          "url": "https://tcgindex.io/union-arena/sealed"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "game": "union-arena",
+      "subject": "Umamusume: Pretty Derby (booster + Starter Deck, fev/2027)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue27bt",
+      "why": "Card list revelada em 11/dez/2026; Starter Deck em 5/fev/2027 e booster em 12/fev/2027. Franquia nova no OC (Cygames) e protagonista do racing anime popular — pré-venda a observar; sem preço de mercado ainda.",
+      "score": 3,
+      "sources": [
+        {
+          "label": "UNION ARENA oficial — News (card list Umamusume, 11/dez/2026)",
+          "url": "https://unionarena-tcg.com/en/news"
+        },
+        {
+          "label": "TCGIndex — Union Arena release dates 2026 e 2027",
+          "url": "https://tcgindex.io/union-arena/release-dates"
+        },
+        {
+          "label": "MYP Cards (BR) — Umamusume em Union Arena: lista completa",
+          "url": "https://mypcards.com/unionarena"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "game": "union-arena",
+      "subject": "Gurren Lagann (UE26BT, 22/jan/2027)",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue26bt",
+      "why": "Próximo set em inglês (22/jan/2027), primeiro de 2027; IP clássico com base de fãs fiel. Pré-venda é o momento de maior giro, mas o guia da ShonenTCG alerta que pré-encomendas costumam sair mais caras que a semana de lançamento.",
+      "score": 3,
+      "sources": [
+        {
+          "label": "TCGIndex — Union Arena release dates 2026 e 2027",
+          "url": "https://tcgindex.io/union-arena/release-dates"
+        },
+        {
+          "label": "Shonen TCG — Union Arena Worth Collecting (alerta sobre pré-encomenda)",
+          "url": "https://shonentcg.com/blog/union-arena-worth-collecting-investment-guide"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "game": "lorcana",
+      "subject": "D23 Collection 2026 e Curator's Collection (Heroines / Beauty and the Beast)",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-d23-collection-2026",
+      "why": "Produtos de colecionador fora dos boxes: D23 Collection 2024 a US$ 415,82, Curator's Collection Heroines Edition a US$ 317,06, Beauty and the Beast Edition a US$ 203,16 e D23 Collection 2026 a US$ 137,36 (−4,8% em 30 dias). A Beauty and the Beast Edition chega em out/2027 como próxima edição temática.",
+      "score": 3,
+      "sources": [
+        {
+          "label": "TCGIndex — Disney Lorcana sealed prices (bundles e coleções)",
+          "url": "https://tcgindex.io/lorcana/sealed"
+        },
+        {
+          "label": "Tabletop Sentinel — Beauty and the Beast Curator's Collection (out/2027)",
+          "url": "https://www.tabletopsentinel.com/news/fantasy/2-8-billion-cards-sold-and-a-lot-more-planned-for-disney-lorcana-tcg-15082026"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "game": "lorcana",
+      "subject": "Into the Inkdark — Collector Booster e raridade Illustrious (Set 15)",
+      "kind": "product",
+      "refType": "product",
+      "refId": "lor-into-the-inkdark-bb",
+      "why": "Pré-lançamento 5/fev e lançamento 12/fev/2027. É o primeiro Collector Booster da Lorcana: 12 cartas all-foil e a raridade serializada Illustrious (6 cartas por set, só 23 cópias cada, 138 no mundo). Pré-venda já aparece no TCGplayer; distribuição restrita a Play Hub, loja Ravensburger e pontos Disney.",
+      "score": 5,
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — Into the Inkdark",
+          "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+        },
+        {
+          "label": "POP! Shop — Everything We Know About Into the Inkdark (dez/2026)",
+          "url": "https://www.popshophq.com/article/step-into-the-shadows-everything-we-know-about-disney-lorcana-into-the-inkdark"
+        },
+        {
+          "label": "PCC Grading — Lorcana 2027 Release Schedule",
+          "url": "https://pcc-grading.com/en/blog/lorcana-2027-release-schedule-dates-sets/"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "game": "union-arena",
+      "subject": "Demon Slayer: Kimetsu no Yaiba (UE05BT / UEX05BT) — Infinity Castle Part 2",
+      "kind": "franchise",
+      "refType": "product",
+      "refId": "ua-uex05bt",
+      "why": "Part 1 foi o primeiro filme japonês a passar ¥100 bi (US$793,5 mi). Part 2 em produção na ufotable, sem data oficial (especulação: outono 2027); anúncio esperado no Jump Festa 20/dez (14:40 JST). Blu-ray Deluxe chega aos EUA em 23/fev/2027. Sem top-4 no meta competitivo EN.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "CBR — Infinity Castle Returns With February 2027 Blu-ray Release",
+          "url": "https://www.cbr.com/demon-slayer-infinity-castle-blu-ray-release-february-2027/"
+        },
+        {
+          "label": "Slayer Wiki — Infinity Castle Part 2: Release Date & News (8/dez/2026: sem data oficial)",
+          "url": "https://slayerwiki.com/guides/infinity-castle-part-2/"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "game": "union-arena",
+      "subject": "SAKAMOTO DAYS (UE19BT) — Season 2 em 18/jan/2027",
+      "kind": "set",
+      "refType": "product",
+      "refId": "ua-ue19bt",
+      "why": "Yellow Sakamoto Days é o deck mais constante depois de Solo Leveling (5 top-4). Box subiu 18,6% desde out/2026 (US$111). Mangá encerrou em 24/nov/2026, filme live-action no Prime Video desde 30/out e Season 2 estreia 18/jan/2027.",
+      "score": 4,
+      "sources": [
+        {
+          "label": "Wikipedia — Sakamoto Days (Season 2, 18/jan/2027)",
+          "url": "https://en.wikipedia.org/wiki/Sakamoto_Days"
+        },
+        {
+          "label": "Netflix Tudum — SAKAMOTO DAYS Season 2",
+          "url": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news"
+        },
+        {
+          "label": "Shonen TCG — Best Union Arena Sets to Buy (Dez 2026)",
+          "url": "https://www.shonentcg.com/blog/best-union-arena-sets-to-buy"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "game": "union-arena",
+      "subject": "Hunter x Hunter (UE02BT / UEX04BT) — ONE BATTLE CUP na Final NA e retorno do mangá",
+      "kind": "franchise",
+      "refType": "product",
+      "refId": "ua-ue02bt",
+      "why": "Sem novo anime confirmado, mas HxH é um dos dois títulos do ONE BATTLE CUP Season 1 na Final Norte-Americana (7–8/jan/2027) e ganha palco de mangá no Jump Festa. Box Vol.2 não aparece entre os mais caros — é uma compra de nicho aguardando notícia.",
+      "score": 3,
+      "sources": [
+        {
+          "label": "Bandai — Championship 26-27 North America Finals (side events)",
+          "url": "https://www.unionarena-tcg.com/na/events/championship/2026-27/north-america-finals/"
+        },
+        {
+          "label": "CBR — Hunter x Hunter: The Stage 4 Part 1 (jan–fev/2027)",
+          "url": "https://www.cbr.com/hunter-x-hunter-the-stage-4-cast-interview/"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18–20/dez/2026",
+      "event": "Disney Lorcana Challenge — Tampa, FL (1º Challenge NA da Season of Villainy; Core Constructed com Hyperia City)",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-hyperia-city-bb"
+      ],
+      "impact": "high",
+      "why": "Primeiro grande evento pós-Mundial (4–6/dez). Cap de 4.096 + 1.280 jogadores. Define o meta Core até o pré-lançamento de Into the Inkdark e move singles de Hyperia City.",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — Lorcana Challenge 26-27",
+          "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+        },
+        {
+          "label": "Lorcana Player — Challenge 26/27 Season Tracker",
+          "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "19–20/dez/2026",
+      "event": "Jump Festa 2027 (Makuhari Messe): palcos de Jujutsu Kaisen S4, Chainsaw Man, Demon Slayer, Kagurabachi, Sakamoto Days, My Hero Academia, Bleach, Haikyu!! e Kaiju No. 8",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue03bt",
+        "ua-uex02bt",
+        "ua-ue22bt",
+        "ua-uex05bt",
+        "ua-ue16bt",
+        "ua-ue19bt",
+        "ua-ue25bt",
+        "ua-uex08bt",
+        "ua-ue12bt"
+      ],
+      "impact": "high",
+      "why": "Gatilho de hype em 3 dias. Deve trazer data de JJK Culling Game Part 2 (15:25 JST, sáb), novidades de Chainsaw Man Assassins Arc (12:25 JST, dom) e a primeira notícia oficial de Infinity Castle Part 2 (14:40 JST, dom). Cada anúncio com data vira uma onda de compra do set correspondente.",
+      "sources": [
+        {
+          "label": "FuransuJapon — Jump Festa 2027: Schedule, Stages, Cast",
+          "url": "https://furansujapon.com/en/jump-festa-2027-schedule-announcements/"
+        },
+        {
+          "label": "Mantan Web — lineup de 34 títulos (citado pela FuransuJapon)",
+          "url": "https://en.mantan-web.jp/e_article/20260925dog00m200054000a.html"
+        },
+        {
+          "label": "CBR — Chainsaw Man: Assassins Arc update at Jump Festa 2027",
+          "url": "https://www.cbr.com/chainsaw-man-assassins-arc-update-jump-festa-2027/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "dateLabel": "7–8/jan/2027",
+      "event": "UNION ARENA Championship 26-27 North America Finals (Orange County Convention Center, Orlando)",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue17bt",
+        "ua-ue15bt",
+        "ua-ue19bt",
+        "ua-ue16bt",
+        "ua-ue11bt",
+        "ua-uex07bt",
+        "ua-uex08bt",
+        "ua-ue02bt"
+      ],
+      "impact": "high",
+      "why": "Encerra a temporada competitiva EN. Solo Leveling, Evangelion, Sakamoto Days e Kagurabachi devem dominar; side events Rare Battle (AoT Vol.2/Bleach Vol.3) e ONE BATTLE CUP (HxH/Bleach) puxam essas coleções. Resultado define o que comprar antes de Gurren Lagann.",
+      "sources": [
+        {
+          "label": "Bandai — Championship 26-27 North America Finals",
+          "url": "https://www.unionarena-tcg.com/na/events/championship/2026-27/north-america-finals/"
+        },
+        {
+          "label": "Shonen TCG — Current Meta Tier List",
+          "url": "https://www.shonentcg.com/blog/union-arena-current-meta-tier-list"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "dateLabel": "Pré 15/jan · varejo 22/jan/2027",
+      "event": "GURREN LAGANN (UE26BT) — pré-lançamento 15/jan e lançamento EN 22/jan/2027",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue26bt"
+      ],
+      "impact": "high",
+      "why": "Primeiro set novo do EN em 2027. Versão JP (UA56BT) já tem 6 cartas assinadas pelo elenco e AP serializados; a EN não confirma assinaturas. Pré-venda vista a US$239.52/box contra MSRP de US$79.84 — sinal de demanda antecipada.",
+      "sources": [
+        {
+          "label": "Bandai — Gurren Lagann UE26BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/ttg-1.php"
+        },
+        {
+          "label": "Shonen TCG — Gurren Lagann English Release: UE26BT Box Guide",
+          "url": "https://www.shonentcg.com/blog/union-arena-gurren-lagann-english-ue26bt-set-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "dateLabel": "16/jan/2027 (EUA/UK)",
+      "event": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising- estreia nos cinemas EUA e UK",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue29bt"
+      ],
+      "impact": "medium",
+      "why": "O filme (SHAFT) abriu no Japão em 28/ago/2026 e chega ao Ocidente 3 meses antes do set EN (30/abr/2027). A janela é curta, mas é o que vai colocar Madoka de novo em evidência antes do lançamento.",
+      "sources": [
+        {
+          "label": "Puella Magi Wiki — Walpurgisnacht Rising (datas globais)",
+          "url": "https://wiki.puella-magi.net/Puella_Magi_Madoka_Magica_the_Movie_-Walpurgisnacht:_Rising-"
+        },
+        {
+          "label": "Crunchyroll — Walpurgisnacht Rising anuncia 28/ago/2026 no Japão",
+          "url": "https://www.crunchyroll.com/news/latest/2026/2/27/puella-magi-madoka-magica-walpurgisnacht-rising-anime-film-august-28-2026-release-date"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "dateLabel": "18/jan/2027",
+      "event": "SAKAMOTO DAYS Season 2 estreia (Netflix; 18/jan 24h JST)",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue19bt"
+      ],
+      "impact": "high",
+      "why": "Mangá recém-encerrado, live-action no Prime Video e um deck Yellow que é tier 2 no meta. O box já subiu 18,6% desde outubro — a Season 2 deve manter a pressão.",
+      "sources": [
+        {
+          "label": "Wikipedia — Sakamoto Days",
+          "url": "https://en.wikipedia.org/wiki/Sakamoto_Days"
+        },
+        {
+          "label": "Netflix Tudum — SAKAMOTO DAYS Season 2",
+          "url": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "dateLabel": "Pré 5/fev · lançamento 12/fev/2027",
+      "event": "Disney Lorcana: Into the Inkdark (Set 15) — pré-lançamento 5/fev, lançamento mundial 12/fev + estreia dos Collector Boosters e da raridade Illustrious",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb",
+        "lor-hyperia-city-bb"
+      ],
+      "impact": "high",
+      "why": "Vilões (Hades, Jafar, Capitão Gancho, Ursula) e primeira aparição de Onward. Collector Booster só em inglês, com 6 Illustrious serializadas 1/23 a 23/23 (legal só em Infinity). É a maior mudança de produto desde o lançamento do jogo.",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — Into the Inkdark",
+          "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+        },
+        {
+          "label": "PCC Grading — Lorcana 2027 Release Schedule",
+          "url": "https://pcc-grading.com/en/blog/lorcana-2027-release-schedule-dates-sets/"
+        },
+        {
+          "label": "POP! Shop — Everything We Know About Into the Inkdark",
+          "url": "https://www.popshophq.com/article/step-into-the-shadows-everything-we-know-about-disney-lorcana-into-the-inkdark"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "dateLabel": "Starter 5/fev · booster 12/fev/2027",
+      "event": "Umamusume: Pretty Derby EN — Starter Deck (UE27ST) 5/fev e Booster (UE27BT) 12/fev/2027",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue27bt",
+        "ua-ue27st"
+      ],
+      "impact": "high",
+      "why": "Set JP saiu em 11/dez/2026 com 22 assinaturas do elenco e AP serializados; a EN é o primeiro produto da franquia em inglês. ToyWiz já pratica US$169.99 no box (MSRP US$79.84) e US$24.99 no starter.",
+      "sources": [
+        {
+          "label": "Bandai EN — Umamusume UE27ST / UE27BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/upd-1.php"
+        },
+        {
+          "label": "Shonen TCG — Umamusume: Dec 11 in Japan, Feb 12 in English",
+          "url": "https://www.shonentcg.com/blog/union-arena-umamusume-pretty-derby-starter-booster-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "dateLabel": "19–21/fev/2027",
+      "event": "Disney Lorcana Challenge — Milwaukee (primeiro Challenge grande com Into the Inkdark legal em Core)",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "impact": "high",
+      "why": "Uma semana depois do lançamento: os decks vilões de Into the Inkdark aparecem pela primeira vez em alto nível. Soma a DLC Singapore (26–28/fev) no mesmo mês.",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — Lorcana Challenge 26-27",
+          "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+        },
+        {
+          "label": "Lorcana Wiki — 2026-2027 Competitive Season",
+          "url": "https://lorcana.fandom.com/wiki/Disney_Lorcana_2026-2027_Competitive_Season"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "dateLabel": "27–28/fev/2027 (Japão)",
+      "event": "Bleach Fes. — primeiro grande evento da franquia após o fim do anime (possível anúncio de Hell Arc)",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-uex08bt",
+        "ua-ue01dc",
+        "ua-uex01bt"
+      ],
+      "impact": "medium",
+      "why": "Nenhum novo anime foi anunciado até 19/nov/2026. Se o Hell Arc for confirmado, Vol.1/Vol.2 (boxes ~US$182–193) e o Advanced Deck sobem; se não, Vol.3 (recém-lançado) continua sendo o produto quente.",
+      "sources": [
+        {
+          "label": "Tracker de Bleach — 'What's next' e Bleach Fes. 27–28/fev/2027",
+          "url": "https://www.comicshoplocator.com/anime/bleach/"
+        },
+        {
+          "label": "Crunchyroll — Bleach Anime Concludes After 22 Years",
+          "url": "https://www.crunchyroll.com/news/latest/2026/10/26/bleach-anime-concludes-after-22-years-with-special-ending-video"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "dateLabel": "19/mar/2027 (eventos 19–25/mar)",
+      "event": "D.Gray-man (UE28BT) lançamento EN",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue28bt"
+      ],
+      "impact": "medium",
+      "why": "JP (UA58BT) saiu em 27/nov/2026; a EN chega 112 dias depois. Mangá em hiato e sem anime novo — a demanda é de colecionador da obra, não de meta.",
+      "sources": [
+        {
+          "label": "Bandai — D.Gray-man UE28BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/dgm-1.php"
+        },
+        {
+          "label": "Shonen TCG — All Union Arena Sets: EN Release Schedule",
+          "url": "https://www.shonentcg.com/blog/all-union-arena-sets-en-release-schedule"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "dateLabel": "3/abr/2027 (Crunchyroll confirma abril)",
+      "event": "KAGURABACHI — estreia do anime (estúdio Cypic, Crunchyroll)",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue16bt"
+      ],
+      "impact": "high",
+      "why": "O box UE16BT já é o mais caro do EN (US$491.76) e Red Kagurabachi tem 4 top-4. Um anime de sucesso deve sustentar o preço; um fracasso, devolver o box ao resto do mercado.",
+      "sources": [
+        {
+          "label": "Crunchyroll — Kagurabachi TV Anime Announced, Premieres in April 2027",
+          "url": "https://www.crunchyroll.com/news/latest/2026/4/27/kagurabachi-tv-anime-announced-april-2027-premiere-trailer-visual"
+        },
+        {
+          "label": "Site oficial — Kagurabachi anime",
+          "url": "https://anime.kagurabachi.jp/en/news/official-site-open/"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-30",
+      "dateLabel": "30/abr/2027 (eventos 30/abr–6/mai)",
+      "event": "Puella Magi Madoka Magica (UE29BT) lançamento EN",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue29bt"
+      ],
+      "impact": "medium",
+      "why": "Volta da franquia ao EN 882 dias depois da versão Asia-EN (29/nov/2024). Vem depois do filme nos cinemas (jan/2027), então a janela de anime já passou — conta com o apelo de colecionador.",
+      "sources": [
+        {
+          "label": "Bandai — Madoka Magica UE29BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/mmm-1.php"
+        },
+        {
+          "label": "Shonen TCG — Madoka Magica Set Announced: UE29BT 2027",
+          "url": "https://www.shonentcg.com/blog/union-arena-madoka-magica-set-announced"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-21",
+      "dateLabel": "21/mai/2027 (eventos 14–20/mai)",
+      "event": "Mushoku Tensei: Jobless Reincarnation (UE30BT) lançamento EN — Season 3 Cour 2 prevista para 2027",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue30bt"
+      ],
+      "impact": "medium",
+      "why": "EN chega 336 dias depois da Asia-EN (19/jun/2026). Cour 2 da Season 3 estreia em 2027 sem data, então o anime pode coincidir com o lançamento.",
+      "sources": [
+        {
+          "label": "Bandai — Mushoku Tensei UE30BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/mst-1.php"
+        },
+        {
+          "label": "Crunchyroll — Mushoku Tensei Season 3 Cour 2 Set to Premiere in 2027",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/28/mushoku-tensei-jobless-reincarnation-season-3-cour2-anime-premiere-2027"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-11",
+      "dateLabel": "Starter 11/jun · booster 18/jun/2027",
+      "event": "ARKNIGHTS EN — Starter Deck (UE31ST) 11/jun e Special Booster (UE31BT) 18/jun/2027",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue31bt",
+        "ua-ue31st"
+      ],
+      "impact": "medium",
+      "why": "Special Booster reúne Vol.1 e Vol.2 num box só (padrão que a Bandai usou em Slime e MHA). Anime S3 Rise from Ember já passou (jul/2025); o apelo é o jogo mobile e o grupo de colecionadores.",
+      "sources": [
+        {
+          "label": "Bandai — Arknights UE31ST / UE31BT",
+          "url": "https://www.unionarena-tcg.com/na/products/boosters/ark-1.php"
+        },
+        {
+          "label": "Shonen TCG — Arknights English: One June Box for Vol.1 and 2",
+          "url": "https://www.shonentcg.com/blog/union-arena-arknights-english-release-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-25",
+      "dateLabel": "25/jun/2027 (Netflix)",
+      "event": "Steel Ball Run JoJo's Bizarre Adventure — 4th–6th STAGE (12 episódios semanais)",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-jp-ua62bt"
+      ],
+      "impact": "medium",
+      "why": "O set JP (UA62BT/UA62ST) sai 12/fev/2027 e ganha nova leva de anime 4 meses depois — casamento perfeito para o mercado japonês. Ainda não há data EN.",
+      "sources": [
+        {
+          "label": "Netflix Tudum — Steel Ball Run 4th–6th STAGE release date",
+          "url": "https://www.netflix.com/tudum/articles/steel-ball-run-jojos-bizarre-adventure-4th-6th-stage-release-date-news"
+        },
+        {
+          "label": "Wikipedia — Steel Ball Run: JoJo's Bizarre Adventure",
+          "url": "https://en.wikipedia.org/wiki/Steel_Ball_Run:_JoJo%27s_Bizarre_Adventure"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Sem data (novidades em 19/dez/2026)",
+      "event": "Jujutsu Kaisen Season 4 — The Culling Game Part 2",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue03bt",
+        "ua-uex02bt"
+      ],
+      "impact": "high",
+      "why": "Em produção desde mar/2026; palco no Jump Festa (19/dez, 15:25 JST) deve trazer data. JJK é a terceira coleção EN e Vol.2 está a ~US$187 — uma data de 2027 com Gojo x Sukuna tende a puxar as duas caixas.",
+      "sources": [
+        {
+          "label": "Crunchyroll — JUJUTSU KAISEN Season 3 Premieres on January 8, 2026",
+          "url": "https://www.crunchyroll.com/news/latest/2025/11/7/jujutsu-kaisen-season-3-premieres-january-8-2026"
+        },
+        {
+          "label": "FuransuJapon — Jump Festa 2027 schedule",
+          "url": "https://furansujapon.com/en/jump-festa-2027-schedule-announcements/"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Fim de 2027 (sem dia)",
+      "event": "Chainsaw Man — anime International Assassins Arc",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue22bt"
+      ],
+      "impact": "high",
+      "why": "MAPPA listou 2027 (fontes apontam 'fim de 2027'); novo teaser/infos no Jump Festa 20/dez (12:25 JST). UE22BT saiu 31/jul/2026 — estoque comprado agora chega na frente da onda de anime.",
+      "sources": [
+        {
+          "label": "IMDb News — Chainsaw Man's Assassins Arc gets 2027 release (Polygon)",
+          "url": "https://www.imdb.com/news/ni65896128/"
+        },
+        {
+          "label": "CBR — Chainsaw Man: Assassins Arc update at Jump Festa 2027",
+          "url": "https://www.cbr.com/chainsaw-man-assassins-arc-update-jump-festa-2027/"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Janela 2027–2028 (sem dia)",
+      "event": "Solo Leveling Season 3",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue17bt"
+      ],
+      "impact": "high",
+      "why": "D&C Media projeta lançamento entre 2027 e 2028; Crunchyroll não confirmou produção. Como o deck Shadow Army já é o nº 1 e o box custa ~US$190–230, qualquer anúncio de data deve aquecer ainda mais.",
+      "sources": [
+        {
+          "label": "CBR — Solo Leveling Season 3 Officially Confirmed With 2027–2028 Window",
+          "url": "https://www.cbr.com/solo-leveling-season-3-2027-release/"
+        },
+        {
+          "label": "Polygon — Solo Leveling season 3 official release window",
+          "url": "https://www.polygon.com/solo-leveling-season-3-official-release-window-bad-news/"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "2027 (sem data oficial)",
+      "event": "Demon Slayer: Kimetsu no Yaiba — Infinity Castle Part 2",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue05bt",
+        "ua-uex05bt"
+      ],
+      "impact": "high",
+      "why": "Em produção na ufotable; relatos de imprensa apontam 2027 e conclusão em 2029. Anúncio aguardado no Jump Festa 20/dez. Demon Slayer não tem top-4 competitivo no EN, então a onda é puramente de anime/colecionador.",
+      "sources": [
+        {
+          "label": "CBR — Infinity Castle Returns With February 2027 Blu-ray Release",
+          "url": "https://www.cbr.com/demon-slayer-infinity-castle-blu-ray-release-february-2027/"
+        },
+        {
+          "label": "Slayer Wiki — Infinity Castle Part 2 (sem data em 8/dez/2026)",
+          "url": "https://slayerwiki.com/guides/infinity-castle-part-2/"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Q2 2027 (Ravensburger: primavera)",
+      "event": "Disney Lorcana Set 16 — Cosmic Quest (WALL-E, EVE e Stitch; Lorcana no espaço)",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-cosmic-quest-bb",
+        "lor-into-the-inkdark-bb"
+      ],
+      "impact": "high",
+      "why": "Anunciado sem dia; distribuidores falam em Q2 e o padrão aponta maio/2027 com pré-lançamento uma semana antes. Seta legal nos DLC Lyon e Utrecht (mai/2027). Depois vêm Set 17 (verão) e Set 18 (outono), ambos ainda sem nome.",
+      "sources": [
+        {
+          "label": "PCC Grading — Lorcana 2027 Release Schedule",
+          "url": "https://pcc-grading.com/en/blog/lorcana-2027-release-schedule-dates-sets/"
+        },
+        {
+          "label": "Lorcana Player — Disney Lorcana Sets",
+          "url": "https://lorcanaplayer.com/sets/"
+        },
+        {
+          "label": "Lorcana Wiki — 2026-2027 Competitive Season",
+          "url": "https://lorcana.fandom.com/wiki/Disney_Lorcana_2026-2027_Competitive_Season"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Data e local não anunciados",
+      "event": "Disney Lorcana World Championship 2027 + rotação de Core provável em meados de 2027",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-fabled-bb",
+        "lor-whispers-in-the-well-bb",
+        "lor-winterspell-bb",
+        "lor-wilds-unknown-bb"
+      ],
+      "impact": "high",
+      "why": "Mundial 2026 foi em 4–6/dez em Aulani; o de 2027 ainda não tem data/local, só o prêmio Hades – Dark Usurper serializado. A primeira rotação foi em 17/jul/2026; se o ritmo se repetir, os sets mais antigos do Core (a partir de Fabled) saem no meio de 2027 — nada confirmado.",
+      "sources": [
+        {
+          "label": "Lorcana Player — Challenge 26/27 Season Tracker (Worlds 2027 sem data)",
+          "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+        },
+        {
+          "label": "PCC Grading — Lorcana 2027 Release Schedule (rotação)",
+          "url": "https://pcc-grading.com/en/blog/lorcana-2027-release-schedule-dates-sets/"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "2027 (sem dia)",
+      "event": "Kaiju No. 8: The Final Mission (filme final), Code Geass: Star Chaser Aspal e nova série de Evangelion",
+      "game": "union-arena",
+      "relatedIds": [
+        "ua-ue12bt",
+        "ua-ue04bt",
+        "ua-uex03bt",
+        "ua-ue15bt"
+      ],
+      "impact": "medium",
+      "why": "Kaiju No. 8 vira filme em 2027 (sem data, mais info no Jump Festa 19/dez); Star Chaser Aspal estreia em 2027 e um segundo anime de Code Geass foi anunciado; Evangelion (khara × CloverWorks) está em produção. Nenhum dos três tem dia — cada trailer é uma micro-onda.",
+      "sources": [
+        {
+          "label": "Crunchyroll — Kaiju No. 8: The Final Mission Announced for 2027",
+          "url": "https://www.crunchyroll.com/news/latest/2026/10/24/kaiju-no-8-the-final-mission-anime-film-announced-for-2027"
+        },
+        {
+          "label": "Crunchyroll — Code Geass Star Chaser Aspal 2027",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/26/code-geass-star-chaser-aspal-anime-2027-launch-teaser-trailr"
+        },
+        {
+          "label": "Anime News Network — Evangelion Franchise Announces New Series",
+          "url": "https://www.animenewsnetwork.com/news/2026-02-23/evangelion-franchise-announces-new-series/.234476"
+        }
+      ]
+    },
+    {
+      "date": null,
+      "dateLabel": "Sem data (dev blog 1 em 20/nov/2026)",
+      "event": "Disney Lorcana Digital — cliente oficial para desktop e mobile",
+      "game": "lorcana",
+      "relatedIds": [],
+      "impact": "medium",
+      "why": "Anunciado no D23 (ago/2026), primeiro dev blog saiu em novembro. Um lançamento digital tende a trazer público novo para o físico (mesmo efeito que MTG Arena e Pokémon TCG Live tiveram).",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — D23 Announcements",
+          "url": "https://disneylorcana.com/en/news/2026/08/d23-announcements/"
+        },
+        {
+          "label": "Disney Lorcana (oficial) — Digital Game Dev Blog #1",
+          "url": "https://disneylorcana.com/en/news/2026/11/disney-lorcana-digital-game-dev-blog-1/"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-18",
+      "event": "Disney Lorcana Challenge — Tampa, FL (18–20/dez), Season of Villainy",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-hyperia-city-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Jump Festa 2027, dia 1 — palcos de KAGURABACHI (11:40 JST), SAKAMOTO DAYS (14:40), Jujutsu Kaisen (15:25), My Hero Academia (16:10) e Kaiju No. 8 (Jump Studio, 14:00)",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-ue16bt",
+        "ua-ue19bt",
+        "ua-ue03bt",
+        "ua-ue25bt",
+        "ua-ue12bt"
+      ],
+      "url": "https://furansujapon.com/en/jump-festa-2027-schedule-announcements/"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Jump Festa 2027, dia 2 — Haikyu!! (11:40 JST), Chainsaw Man (12:25), Demon Slayer (14:40), Bleach (Jump Studio, 15:10)",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-jp-ua19bt",
+        "ua-ue22bt",
+        "ua-uex05bt",
+        "ua-uex08bt"
+      ],
+      "url": "https://furansujapon.com/en/jump-festa-2027-schedule-announcements/"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "Weekly Lorecast volta (Lorcana, Twitch)",
+      "game": "lorcana",
+      "kind": "other",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/news/"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "UNION ARENA Championship 26-27 North America Finals (7–8/jan, Orange County Convention Center, Orlando)",
+      "game": "union-arena",
+      "kind": "tournament",
+      "relatedIds": [
+        "ua-ue17bt",
+        "ua-ue15bt",
+        "ua-ue19bt",
+        "ua-ue16bt",
+        "ua-uex07bt",
+        "ua-uex08bt",
+        "ua-ue02bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/events/championship/2026-27/north-america-finals/"
+    },
+    {
+      "date": "2027-01-09",
+      "event": "One-Punch Man Season 3 Part 2 estreia no Japão (Winter 2027)",
+      "game": "union-arena",
+      "kind": "anime",
+      "relatedIds": [
+        "ua-ue06bt"
+      ],
+      "url": "https://comicbook.com/anime/news/new-one-punch-man-season-3-trailer-confirms-release-date-for-2027-return-watch-now/"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "新春ユニアリパーティー2027 in幕張 (evento oficial UNION ARENA no Japão, Makuhari Messe)",
+      "game": "union-arena",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://www.unionarena-tcg.com/jp/events/shinsyun-uniare-party/2027/"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "GURREN LAGANN [UE26BT] pré-lançamento nas lojas EUA/Canadá",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue26bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/ttg-1.php"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "いちご100% [UA60BT] lançamento JP",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/icg-1.php"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "EPCOT International Festival of the Arts 2027 (15/jan–1/mar): Collection Quests, promo Figment e Visual Guide da Lorcana",
+      "game": "lorcana",
+      "kind": "other",
+      "relatedIds": [
+        "lor-hyperia-city-bb"
+      ],
+      "url": "https://disneylorcana.com/en/news/2026/11/the-disney-lorcana-tcg-returns-to-the-epcot-international-festival-of-the-arts-in-2027/"
+    },
+    {
+      "date": "2027-01-16",
+      "event": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising- estreia nos cinemas EUA e UK",
+      "game": "union-arena",
+      "kind": "movie",
+      "relatedIds": [
+        "ua-ue29bt"
+      ],
+      "url": "https://wiki.puella-magi.net/Puella_Magi_Madoka_Magica_the_Movie_-Walpurgisnacht:_Rising-"
+    },
+    {
+      "date": "2027-01-18",
+      "event": "SAKAMOTO DAYS Season 2 estreia (18/jan às 24h JST; Netflix)",
+      "game": "union-arena",
+      "kind": "anime",
+      "relatedIds": [
+        "ua-ue19bt"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Sakamoto_Days"
+    },
+    {
+      "date": "2027-01-22",
+      "event": "GURREN LAGANN [UE26BT] lançamento EN (US$4.99/pack, 16 packs/box)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue26bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/ttg-1.php"
+    },
+    {
+      "date": "2027-01-23",
+      "event": "Hunter x Hunter: The Stage 4 Part 1 (Galaxy Theatre, Tóquio; 23/jan–7/fev, depois Kyoto a partir de 13/fev)",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-ue02bt"
+      ],
+      "url": "https://www.cbr.com/hunter-x-hunter-the-stage-4-cast-interview/"
+    },
+    {
+      "date": "2027-01-29",
+      "event": "魔法科高校の劣等生 [UA61BT] lançamento JP",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/mkr-1.php"
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Disney Lorcana: Into the Inkdark — pré-lançamento nas game stores (Set 15)",
+      "game": "lorcana",
+      "kind": "release",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Umamusume: Pretty Derby Starter Deck [UE27ST] lançamento EN + pré-lançamento do Booster [UE27BT]",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue27st",
+        "ua-ue27bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/upd-1.php"
+    },
+    {
+      "date": "2027-02-12",
+      "event": "Disney Lorcana: Into the Inkdark — lançamento mundial (boosters, Trove, starters, Collector Boosters)",
+      "game": "lorcana",
+      "kind": "release",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/product/into-the-inkdark/"
+    },
+    {
+      "date": "2027-02-12",
+      "event": "Umamusume: Pretty Derby Booster [UE27BT] lançamento EN",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue27bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/upd-1.php"
+    },
+    {
+      "date": "2027-02-12",
+      "event": "『ジョジョの奇妙な冒険』シリーズ [UA62BT / UA62ST] lançamento JP",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-jp-ua62bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/jba-1.php"
+    },
+    {
+      "date": "2027-02-19",
+      "event": "Disney Lorcana Challenge — Milwaukee, WI (19–21/fev)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-02-23",
+      "event": "Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle — Deluxe Edition Blu-ray (América do Norte)",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-uex05bt",
+        "ua-ue05bt"
+      ],
+      "url": "https://www.cbr.com/demon-slayer-infinity-castle-blu-ray-release-february-2027/"
+    },
+    {
+      "date": "2027-02-26",
+      "event": "君のことが大大大大大好きな100人の彼女 Vol.2 [EX19BT] lançamento JP",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue21bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/ex_rly.php"
+    },
+    {
+      "date": "2027-02-26",
+      "event": "Disney Lorcana Challenge — Singapura (26–28/fev)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://lorcana.fandom.com/wiki/Disney_Lorcana_2026-2027_Competitive_Season"
+    },
+    {
+      "date": "2027-02-27",
+      "event": "Bleach Fes. (Japão, 27–28/fev) — evento da franquia pós-fim do anime",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-uex08bt",
+        "ua-ue01dc"
+      ],
+      "url": "https://www.comicshoplocator.com/anime/bleach/"
+    },
+    {
+      "date": "2027-03-05",
+      "event": "Disney Lorcana Challenge — Turim, Itália (5–7/mar) e Melbourne, Austrália (5–7/mar)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-03-05",
+      "event": "Gatto (Pixar) estreia nos cinemas EUA",
+      "game": "lorcana",
+      "kind": "movie",
+      "relatedIds": [],
+      "url": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Pictures_films"
+    },
+    {
+      "date": "2027-03-12",
+      "event": "涼宮ハルヒの憂鬱 [UA63BT] lançamento JP",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/shs-1.php"
+    },
+    {
+      "date": "2027-03-12",
+      "event": "Disney Lorcana Challenge — Shenzhen, China (12–14/mar)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+    },
+    {
+      "date": "2027-03-19",
+      "event": "D.Gray-man [UE28BT] lançamento EN (eventos de lançamento 19–25/mar)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue28bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/dgm-1.php"
+    },
+    {
+      "date": "2027-03-20",
+      "event": "Lorcana Challenge Championship Qualifier — Zürich (20–21/mar)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-03-27",
+      "event": "Disney Lorcana Challenge — Chiba/Makuhari Messe, Japão",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+    },
+    {
+      "date": "2027-04-03",
+      "event": "KAGURABACHI — estreia do anime (abril/2027; dia 3 citado por fontes secundárias, Crunchyroll confirma apenas o mês)",
+      "game": "union-arena",
+      "kind": "anime",
+      "relatedIds": [
+        "ua-ue16bt"
+      ],
+      "url": "https://www.crunchyroll.com/news/latest/2026/4/27/kagurabachi-tv-anime-announced-april-2027-premiere-trailer-visual"
+    },
+    {
+      "date": "2027-04-09",
+      "event": "Disney Lorcana Challenge — Las Vegas, NV (9–11/abr)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-into-the-inkdark-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-04-23",
+      "event": "「青春ブタ野郎」シリーズ booster JP (código ainda não confirmado na lista oficial)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [],
+      "url": "https://www.unionarena-tcg.com/jp/products/boosters/sbs-1.php"
+    },
+    {
+      "date": "2027-04-30",
+      "event": "Puella Magi Madoka Magica [UE29BT] lançamento EN (eventos 30/abr–6/mai)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue29bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/mmm-1.php"
+    },
+    {
+      "date": "2027-05-07",
+      "event": "Disney Lorcana Challenge — Lyon, França (7–9/mai; Cosmic Quest legal em Core)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-cosmic-quest-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-05-14",
+      "event": "Disney Lorcana Challenge — Xangai, China (14–16/mai)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-cosmic-quest-bb"
+      ],
+      "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+    },
+    {
+      "date": "2027-05-21",
+      "event": "Mushoku Tensei: Jobless Reincarnation [UE30BT] lançamento EN (eventos 14–20/mai)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue30bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/mst-1.php"
+    },
+    {
+      "date": "2027-05-28",
+      "event": "Disney Lorcana Challenge — Utrecht, Países Baixos (28–30/mai)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-cosmic-quest-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-06-11",
+      "event": "ARKNIGHTS Starter Deck [UE31ST] lançamento EN + pré-lançamento do Special Booster [UE31BT] (11–17/jun)",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue31st",
+        "ua-ue31bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/decks/ark-1.php"
+    },
+    {
+      "date": "2027-06-11",
+      "event": "Disney Lorcana Challenge — Taipei, Taiwan (11–13/jun)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+    },
+    {
+      "date": "2027-06-18",
+      "event": "ARKNIGHTS Special Booster [UE31BT] lançamento EN",
+      "game": "union-arena",
+      "kind": "release",
+      "relatedIds": [
+        "ua-ue31bt"
+      ],
+      "url": "https://www.unionarena-tcg.com/na/products/boosters/ark-1.php"
+    },
+    {
+      "date": "2027-06-18",
+      "event": "Disney Lorcana Challenge — Portland, OR (18–20/jun)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [
+        "lor-cosmic-quest-bb"
+      ],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-06-25",
+      "event": "Steel Ball Run JoJo's Bizarre Adventure — 4th–6th STAGE na Netflix (12 episódios semanais)",
+      "game": "union-arena",
+      "kind": "anime",
+      "relatedIds": [
+        "ua-jp-ua62bt"
+      ],
+      "url": "https://www.netflix.com/tudum/articles/steel-ball-run-jojos-bizarre-adventure-4th-6th-stage-release-date-news"
+    },
+    {
+      "date": "2027-07-01",
+      "event": "Disney Lorcana Challenge — Kyoto, Japão",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://collectacana.com/dates"
+    },
+    {
+      "date": "2027-07-02",
+      "event": "Disney Lorcana Challenge — Pequim, China (2–4/jul)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"
+    },
+    {
+      "date": "2027-07-16",
+      "event": "Disney Lorcana Challenge — Toronto, Canadá (16–18/jul)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-07-23",
+      "event": "Disney Lorcana Challenge — Düsseldorf, Alemanha (23–25/jul)",
+      "game": "lorcana",
+      "kind": "tournament",
+      "relatedIds": [],
+      "url": "https://disneylorcana.com/en/play/lorcana-challenge/"
+    },
+    {
+      "date": "2027-08-06",
+      "event": "The Bluey Movie estreia nos cinemas EUA (distribuição Disney)",
+      "game": "lorcana",
+      "kind": "movie",
+      "relatedIds": [],
+      "url": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Pictures_films"
+    },
+    {
+      "date": "2027-11-24",
+      "event": "Frozen 3 estreia nos cinemas EUA (Walt Disney Animation Studios)",
+      "game": "lorcana",
+      "kind": "movie",
+      "relatedIds": [],
+      "url": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Pictures_films"
+    }
+  ]
+};

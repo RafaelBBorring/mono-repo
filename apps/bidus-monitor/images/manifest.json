@@ -1,0 +1,1688 @@
+{
+  "updatedAt": "2026-12-16T13:12:37.887Z",
+  "items": [
+    {
+      "kind": "product",
+      "refId": "lor-curators-collection-heroines",
+      "name": "Disney Lorcana TCG: Curator's Collection: Heroines Edition",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/702474_in_1000x1000.jpg",
+      "localPath": "images/products/lor-curators-collection-heroines.jpg",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-jp-ua63bt",
+      "name": "UNION ARENA ブースターパック 涼宮ハルヒの憂鬱【UA63BT】 — Booster Box (16 packs × 8 cards)",
+      "sourceUrl": "https://unionarena-tcg.com/jp/images/products/boosters/shs-1/img_item01.png",
+      "localPath": "images/products/ua-jp-ua63bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-playmat-ap-kgr-1",
+      "name": "UNION ARENA Playmat & Action Point Cards Set KAGURABACHI",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/kgr-1/img_thumbnail.png",
+      "localPath": "images/products/ua-playmat-ap-kgr-1.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-playmat-ap-slg-1",
+      "name": "UNION ARENA Playmat & Action Point Cards Set SOLO LEVELING",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/other/playmat_apcard_set/slg-1/img_thumbnail.png",
+      "localPath": "images/products/ua-playmat-ap-slg-1.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue01dc",
+      "name": "UNION ARENA ADVANCED DECK BLEACH: Thousand-Year Blood War [UE01DC]",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/decks/dc-blc/img_thumbnail.png",
+      "localPath": "images/products/ua-ue01dc.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue01nc",
+      "name": "UNION ARENA NEW CARD SELECTION BLEACH: Thousand-Year Blood War [UE01NC]",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/other/new_card_selection/blc/img_thumbnail_blc.png",
+      "localPath": "images/products/ua-ue01nc.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue19bt",
+      "name": "UNION ARENA BOOSTER PACK SAKAMOTO DAYS [UE19BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666606_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue19bt.jpg",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue26bt",
+      "name": "UNION ARENA BOOSTER PACK GURREN LAGANN [UE26BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/ttg-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue26bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue27bt",
+      "name": "UNION ARENA BOOSTER PACK Umamusume: Pretty Derby [UE27BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/upd-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue27bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue27st",
+      "name": "UNION ARENA STARTER DECK Umamusume: Pretty Derby [UE27ST]",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/decks/upd-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue27st.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue28bt",
+      "name": "UNION ARENA BOOSTER PACK D.Gray-man [UE28BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/dgm-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue28bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue29bt",
+      "name": "UNION ARENA BOOSTER PACK Puella Magi Madoka Magica [UE29BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/mmm-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue29bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue30bt",
+      "name": "UNION ARENA BOOSTER PACK Mushoku Tensei Jobless Reincarnation [UE30BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/mst-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue30bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue31bt",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK ARKNIGHTS [UE31BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/boosters/ark-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue31bt.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue31st",
+      "name": "UNION ARENA STARTER DECK ARKNIGHTS [UE31ST]",
+      "sourceUrl": "https://www.unionarena-tcg.com/na/images/products/decks/ark-1/img_thumbnail.png",
+      "localPath": "images/products/ua-ue31st.png",
+      "status": "placeholder",
+      "note": "imagem genérica (logo/silhueta) do CDN — trocar pela foto oficial quando existir"
+    },
+    {
+      "kind": "product",
+      "refId": "lor-cosmic-quest-bb",
+      "name": "Disney Lorcana TCG: Cosmic Quest — Booster Box (anunciado)",
+      "sourceUrl": null,
+      "localPath": null,
+      "status": "missing",
+      "note": "sem URL de imagem na pesquisa"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-jp-ua62bt",
+      "name": "UNION ARENA ブースターパック 『ジョジョの奇妙な冒険』シリーズ [UA62BT] — Booster Box (16 packs × 8 cards)",
+      "sourceUrl": null,
+      "localPath": null,
+      "status": "missing",
+      "note": "sem URL de imagem na pesquisa"
+    },
+    {
+      "kind": "product",
+      "refId": "ua-jp-ua62st",
+      "name": "UNION ARENA STARTER DECK 『ジョジョの奇妙な冒険』シリーズ [UA62ST]",
+      "sourceUrl": null,
+      "localPath": null,
+      "status": "missing",
+      "note": "sem URL de imagem na pesquisa"
+    },
+    {
+      "kind": "product",
+      "refId": "lor-archazias-island-bb",
+      "name": "Disney Lorcana TCG: Archazia's Island — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607758_in_1000x1000.jpg",
+      "localPath": "images/products/lor-archazias-island-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-archazias-island-giftbox",
+      "name": "Disney Lorcana TCG: Archazia's Island Gift Box",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607765_in_1000x1000.jpg",
+      "localPath": "images/products/lor-archazias-island-giftbox.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-archazias-island-sd-belle-beast",
+      "name": "Disney Lorcana TCG: Archazia's Island Starter Deck (Ruby & Sapphire) — Belle & Beast",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607802_in_1000x1000.jpg",
+      "localPath": "images/products/lor-archazias-island-sd-belle-beast.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-archazias-island-sd-iago-jafar",
+      "name": "Disney Lorcana TCG: Archazia's Island Starter Deck (Amethyst & Steel) — Iago & Jafar",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607803_in_1000x1000.jpg",
+      "localPath": "images/products/lor-archazias-island-sd-iago-jafar.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-attack-of-the-vine-097",
+      "name": "Mushu - Stealthy Dragon",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704609_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-attack-of-the-vine-097.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-attack-of-the-vine-244",
+      "name": "Lilo & Stitch - Fun-Loving Friends",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/702666_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-attack-of-the-vine-244.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-attack-of-the-vine-245",
+      "name": "Belle & Beast - Certain as the Sun",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/702667_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-attack-of-the-vine-245.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-attack-of-the-vine-bb",
+      "name": "Disney Lorcana TCG: Attack of the Vine! — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690384_in_1000x1000.jpg",
+      "localPath": "images/products/lor-attack-of-the-vine-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-attack-of-the-vine-collection-starter-set-rapunzel",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Rapunzel Edition (Attack of the Vine!)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696136_in_1000x1000.jpg",
+      "localPath": "images/products/lor-attack-of-the-vine-collection-starter-set-rapunzel.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-attack-of-the-vine-trove",
+      "name": "Disney Lorcana TCG: Attack of the Vine! Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690388_in_1000x1000.jpg",
+      "localPath": "images/products/lor-attack-of-the-vine-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-azurite-sea-bb",
+      "name": "Disney Lorcana TCG: Azurite Sea — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578093_in_1000x1000.jpg",
+      "localPath": "images/products/lor-azurite-sea-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-azurite-sea-giftset-stitch",
+      "name": "Disney Lorcana TCG: Stitch Collector's Gift Set (Azurite Sea)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578122_in_1000x1000.jpg",
+      "localPath": "images/products/lor-azurite-sea-giftset-stitch.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-azurite-sea-sd-go-go-tomago-gadget-hackwrench",
+      "name": "Disney Lorcana TCG: Azurite Sea Starter Deck (Emerald & Sapphire) — Go Go Tomago & Gadget Hackwrench",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578124_in_1000x1000.jpg",
+      "localPath": "images/products/lor-azurite-sea-sd-go-go-tomago-gadget-hackwrench.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-azurite-sea-sd-jim-hawkins-tigger",
+      "name": "Disney Lorcana TCG: Azurite Sea Starter Deck (Amber & Ruby) — Jim Hawkins & Tigger",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/578123_in_1000x1000.jpg",
+      "localPath": "images/products/lor-azurite-sea-sd-jim-hawkins-tigger.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-curators-collection-beauty-and-the-beast",
+      "name": "Disney Lorcana TCG: Curator's Collection: Beauty and the Beast Edition",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712752_in_1000x1000.jpg",
+      "localPath": "images/products/lor-curators-collection-beauty-and-the-beast.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-d23-collection-2024",
+      "name": "Disney Lorcana TCG: D23 Collection 2024 (D23 Expo exclusive)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/559531_in_1000x1000.jpg",
+      "localPath": "images/products/lor-d23-collection-2024.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-d23-collection-2026",
+      "name": "Disney Lorcana TCG: DLC 2026 D23 Collector's Set",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/711071_in_1000x1000.jpg",
+      "localPath": "images/products/lor-d23-collection-2026.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-d23-promo-001",
+      "name": "Mickey Mouse - Brave Little Tailor",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/454233_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-d23-promo-001.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-disney100-collectors-edition",
+      "name": "Disney Lorcana TCG: Disney100 Collector's Edition (Rise of the Floodborn)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516281_in_1000x1000.jpg",
+      "localPath": "images/products/lor-disney100-collectors-edition.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-fabled-024",
+      "name": "Stitch - Carefree Surfer",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/649972_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-fabled-024.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-fabled-201",
+      "name": "Strength of a Raging Fire",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/647674_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-fabled-201.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-fabled-227",
+      "name": "Winnie the Pooh - Hunny Wizard",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/651107_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-fabled-227.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-fabled-241",
+      "name": "Minnie Mouse - Sweetheart Princess",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/651106_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-fabled-241.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-fabled-242",
+      "name": "Mickey Mouse - Brave Little Prince",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/647663_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-fabled-242.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-bb",
+      "name": "Disney Lorcana TCG: Fabled — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645298_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-collection-starter-set",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Fabled Edition",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/646033_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-collection-starter-set.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-giftbox-elsa",
+      "name": "Disney Lorcana TCG: Fabled Gift Box — Elsa",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645308_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-giftbox-elsa.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-sd-ariel-mulan",
+      "name": "Disney Lorcana TCG: Fabled Starter Deck (Amber & Sapphire) — Ariel & Mulan",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645306_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-sd-ariel-mulan.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-sd-powerline-max-goof",
+      "name": "Disney Lorcana TCG: Fabled Starter Deck (Emerald & Ruby) — Powerline & Max Goof",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645305_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-sd-powerline-max-goof.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-fabled-trove",
+      "name": "Disney Lorcana TCG: Fabled Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/645299_in_1000x1000.jpg",
+      "localPath": "images/products/lor-fabled-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-gateway",
+      "name": "Disney Lorcana: Gateway (learn-to-play, 2 players)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555143_in_1000x1000.jpg",
+      "localPath": "images/products/lor-gateway.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-hyperia-city-023",
+      "name": "Mickey Mouse - Best in Town",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722373_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-hyperia-city-023.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-hyperia-city-089",
+      "name": "Max Goof - Karaoke Star",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722439_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-hyperia-city-089.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-hyperia-city-241",
+      "name": "Mickey Mouse - Best in Town",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722591_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-hyperia-city-241.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-hyperia-city-242",
+      "name": "Cinderella - Unintentional Icon",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722592_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-hyperia-city-242.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-hyperia-city-bb",
+      "name": "Disney Lorcana TCG: Hyperia City — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706239_in_1000x1000.jpg",
+      "localPath": "images/products/lor-hyperia-city-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-hyperia-city-giftbox-beast",
+      "name": "Disney Lorcana TCG: Hyperia City Gift Box — Beast",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/719729_in_1000x1000.jpg",
+      "localPath": "images/products/lor-hyperia-city-giftbox-beast.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-hyperia-city-sd-2player",
+      "name": "Disney Lorcana TCG: Hyperia City 2-Player Starter Set (Madam Mim & Baymax)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717854_in_1000x1000.jpg",
+      "localPath": "images/products/lor-hyperia-city-sd-2player.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-hyperia-city-trove",
+      "name": "Disney Lorcana TCG: Hyperia City Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706243_in_1000x1000.jpg",
+      "localPath": "images/products/lor-hyperia-city-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-illuminers-quest-deep-trouble",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: Deep Trouble",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543862_in_1000x1000.jpg",
+      "localPath": "images/products/lor-illuminers-quest-deep-trouble.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-illuminers-quest-great-hunny-rescue",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: The Great Hunny Rescue",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/701135_in_1000x1000.jpg",
+      "localPath": "images/products/lor-illuminers-quest-great-hunny-rescue.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-illuminers-quest-palace-heist",
+      "name": "Disney Lorcana TCG: Illumineer's Quest: Palace Heist",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623065_in_1000x1000.jpg",
+      "localPath": "images/products/lor-illuminers-quest-palace-heist.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inkdark-bb",
+      "name": "Disney Lorcana TCG: Into the Inkdark — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723336_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inkdark-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inkdark-collector-booster-display",
+      "name": "Disney Lorcana TCG: Into the Inkdark Collector Booster Display (12 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723333_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inkdark-collector-booster-display.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inkdark-trove",
+      "name": "Disney Lorcana TCG: Into the Inkdark Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723343_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inkdark-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inklands-bb",
+      "name": "Disney Lorcana TCG: Into the Inklands — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531521_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inklands-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inklands-giftset",
+      "name": "Disney Lorcana TCG: Into the Inklands Gift Set",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531528_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inklands-giftset.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inklands-sd-moana-scrooge-mcduck",
+      "name": "Disney Lorcana TCG: Into the Inklands Starter Deck (Ruby & Sapphire) — Moana & Scrooge McDuck",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531527_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inklands-sd-moana-scrooge-mcduck.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-into-the-inklands-sd-pongo-peter-pan",
+      "name": "Disney Lorcana TCG: Into the Inklands Starter Deck (Amber & Emerald) — Pongo & Peter Pan",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/531526_in_1000x1000.jpg",
+      "localPath": "images/products/lor-into-the-inklands-sd-pongo-peter-pan.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-promo-elsa-ice-maker-foil",
+      "name": "Elsa - Ice Maker (Foil)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672472_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-promo-elsa-ice-maker-foil.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-promo-let-it-go-top-128",
+      "name": "Let It Go (Disney Lorcana Challenge Top 128)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/544501_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-promo-let-it-go-top-128.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-reign-of-jafar-bb",
+      "name": "Disney Lorcana TCG: Reign of Jafar — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623064_in_1000x1000.jpg",
+      "localPath": "images/products/lor-reign-of-jafar-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-reign-of-jafar-sd-bruno-tiana",
+      "name": "Disney Lorcana TCG: Reign of Jafar Starter Deck (Amber & Amethyst) — Bruno & Tiana",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623058_in_1000x1000.jpg",
+      "localPath": "images/products/lor-reign-of-jafar-sd-bruno-tiana.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-reign-of-jafar-sd-mulan-stitch",
+      "name": "Disney Lorcana TCG: Reign of Jafar Starter Deck (Ruby & Steel) — Mulan & Stitch",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623059_in_1000x1000.jpg",
+      "localPath": "images/products/lor-reign-of-jafar-sd-mulan-stitch.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-rise-of-the-floodborn-bb",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516276_in_1000x1000.jpg",
+      "localPath": "images/products/lor-rise-of-the-floodborn-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-rise-of-the-floodborn-sd-merlin-tiana",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn Starter Deck (Amethyst & Steel) — Merlin & Tiana",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516293_in_1000x1000.jpg",
+      "localPath": "images/products/lor-rise-of-the-floodborn-sd-merlin-tiana.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-rise-of-the-floodborn-sd-the-queen-gaston",
+      "name": "Disney Lorcana TCG: Rise of the Floodborn Starter Deck (Amber & Sapphire) — The Queen & Gaston",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516290_in_1000x1000.jpg",
+      "localPath": "images/products/lor-rise-of-the-floodborn-sd-the-queen-gaston.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-shimmering-skies-bb",
+      "name": "Disney Lorcana TCG: Shimmering Skies — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555130_in_1000x1000.jpg",
+      "localPath": "images/products/lor-shimmering-skies-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-shimmering-skies-sd-elsa-wreck-it-ralph",
+      "name": "Disney Lorcana TCG: Shimmering Skies Starter Deck (Amethyst & Ruby) — Elsa & Wreck-It Ralph",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555144_in_1000x1000.jpg",
+      "localPath": "images/products/lor-shimmering-skies-sd-elsa-wreck-it-ralph.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-shimmering-skies-sd-scar-kronk",
+      "name": "Disney Lorcana TCG: Shimmering Skies Starter Deck (Emerald & Steel) — Scar & Kronk",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/555145_in_1000x1000.jpg",
+      "localPath": "images/products/lor-shimmering-skies-sd-scar-kronk.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-bb",
+      "name": "Disney Lorcana TCG: The First Chapter — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/485256_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-giftset",
+      "name": "Disney Lorcana TCG: The First Chapter Gift Set (Mulan – Imperial Soldier & Hades – King of Olympus)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482407_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-giftset.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-sd-aurora-simba",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Sapphire & Steel) — Aurora & Simba",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482419_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-sd-aurora-simba.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-sd-cruella-de-vil-aladdin",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Emerald & Ruby) — Cruella De Vil & Aladdin",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482418_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-sd-cruella-de-vil-aladdin.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-sd-moana-mickey-mouse",
+      "name": "Disney Lorcana TCG: The First Chapter Starter Deck (Amber & Amethyst) — Moana & Mickey Mouse",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482417_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-sd-moana-mickey-mouse.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-the-first-chapter-trove",
+      "name": "Disney Lorcana TCG: The First Chapter Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/482411_in_1000x1000.jpg",
+      "localPath": "images/products/lor-the-first-chapter-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-ursulas-return-bb",
+      "name": "Disney Lorcana TCG: Ursula's Return — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543859_in_1000x1000.jpg",
+      "localPath": "images/products/lor-ursulas-return-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-ursulas-return-sd-anna-hercules",
+      "name": "Disney Lorcana TCG: Ursula's Return Starter Deck (Sapphire & Steel) — Anna & Hercules",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543864_in_1000x1000.jpg",
+      "localPath": "images/products/lor-ursulas-return-sd-anna-hercules.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-ursulas-return-sd-mirabel-bruno",
+      "name": "Disney Lorcana TCG: Ursula's Return Starter Deck (Amber & Amethyst) — Mirabel & Bruno",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543863_in_1000x1000.jpg",
+      "localPath": "images/products/lor-ursulas-return-sd-mirabel-bruno.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-019",
+      "name": "Mowgli - Man Cub",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/659761_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-019.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-029",
+      "name": "The Horseman Strikes!",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660036_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-029.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-055",
+      "name": "Demona - Scourge of the Wyvern Clan",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/657887_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-055.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-056",
+      "name": "Hades - Looking for a Deal",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/658329_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-056.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-060",
+      "name": "Cheshire Cat - Inexplicable",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/659412_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-060.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-156",
+      "name": "Judy Hopps - Uncovering Clues",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653916_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-156.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-241",
+      "name": "Ariel - Ethereal Voice",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/657885_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-241.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-whispers-in-the-well-242",
+      "name": "Hades - Looking for a Deal",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/657889_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-whispers-in-the-well-242.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-whispers-in-the-well-bb",
+      "name": "Disney Lorcana TCG: Whispers in the Well — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652703_in_1000x1000.jpg",
+      "localPath": "images/products/lor-whispers-in-the-well-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-whispers-in-the-well-sd-judy-hopps-robin-hood",
+      "name": "Disney Lorcana TCG: Whispers in the Well Starter Deck (Sapphire & Steel) — Judy Hopps & Robin Hood",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652706_in_1000x1000.jpg",
+      "localPath": "images/products/lor-whispers-in-the-well-sd-judy-hopps-robin-hood.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-whispers-in-the-well-sd-simba-megara",
+      "name": "Disney Lorcana TCG: Whispers in the Well Starter Deck (Amber & Emerald) — Simba & Megara",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652707_in_1000x1000.jpg",
+      "localPath": "images/products/lor-whispers-in-the-well-sd-simba-megara.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-whispers-in-the-well-trove",
+      "name": "Disney Lorcana TCG: Whispers in the Well Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652709_in_1000x1000.jpg",
+      "localPath": "images/products/lor-whispers-in-the-well-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-wilds-unknown-086",
+      "name": "Elinor - Renowned Diplomat",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692042_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-wilds-unknown-086.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-wilds-unknown-241",
+      "name": "Buzz Lightyear - Jungle Ranger",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690216_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-wilds-unknown-241.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-wilds-unknown-242",
+      "name": "Merida - Formidable Archer",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/690217_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-wilds-unknown-242.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-wilds-unknown-bb",
+      "name": "Disney Lorcana TCG: Wilds Unknown — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/678165_in_1000x1000.jpg",
+      "localPath": "images/products/lor-wilds-unknown-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-wilds-unknown-sd-2player",
+      "name": "Disney Lorcana TCG: Wilds Unknown 2-Player Starter Set (Elastigirl & Buzz Lightyear)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682038_in_1000x1000.jpg",
+      "localPath": "images/products/lor-wilds-unknown-sd-2player.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-wilds-unknown-trove",
+      "name": "Disney Lorcana TCG: Wilds Unknown Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/678168_in_1000x1000.jpg",
+      "localPath": "images/products/lor-wilds-unknown-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-013",
+      "name": "Grandmother Willow - Ancient Advisor",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/676188_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-013.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-022",
+      "name": "Pocahontas - Peacekeeper",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673297_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-022.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-028",
+      "name": "Raging Storm",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/676192_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-028.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-029",
+      "name": "Akood et Emuti",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/674689_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-029.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-032",
+      "name": "Ohana Means Family",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673067_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-032.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-155",
+      "name": "Moana - Curious Explorer",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673299_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-155.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-191",
+      "name": "Angel - Experiment 624",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673311_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-191.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-241",
+      "name": "Pocahontas - Peacekeeper",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673298_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-241.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "lor-winterspell-242",
+      "name": "Moana - Curious Explorer",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/673300_in_1000x1000.jpg",
+      "localPath": "images/singles/lor-winterspell-242.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-winterspell-bb",
+      "name": "Disney Lorcana TCG: Winterspell — Booster Box (24 packs × 12 cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664819_in_1000x1000.jpg",
+      "localPath": "images/products/lor-winterspell-bb.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-winterspell-collection-starter-set-stitch",
+      "name": "Disney Lorcana TCG: Collection Starter Set — Stitch Edition (Winterspell)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668330_in_1000x1000.jpg",
+      "localPath": "images/products/lor-winterspell-collection-starter-set-stitch.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-winterspell-giftbox-scrooge",
+      "name": "Disney Lorcana TCG: Winterspell Gift Box — Scrooge McDuck",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668328_in_1000x1000.jpg",
+      "localPath": "images/products/lor-winterspell-giftbox-scrooge.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "lor-winterspell-trove",
+      "name": "Disney Lorcana TCG: Winterspell Illumineer's Trove (8 booster packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664826_in_1000x1000.jpg",
+      "localPath": "images/products/lor-winterspell-trove.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-jp-ua19bt",
+      "name": "UNION ARENA BOOSTER PACK HAIKYU!! [UA19BT] — Booster Box (16 packs × 8 cards)",
+      "sourceUrl": "https://unionarena-tcg.com/en/images/products/boosters/hiq-1/img_item01.png",
+      "localPath": "images/products/ua-jp-ua19bt.png",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue01bt",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War [UE01BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552230_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue01bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01bt-041",
+      "name": "Ichigo Kurosaki (041)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/580893_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01bt-041.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01bt-041-sr3",
+      "name": "Ichigo Kurosaki (041) (SR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/580896_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01bt-041-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01bt-047",
+      "name": "Renji Abarai (047)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/580902_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01bt-047.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01dc-082",
+      "name": "Ichigo Kurosaki (082)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/725640_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01dc-082.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01dc-082-sr2",
+      "name": "Ichigo Kurosaki (082) (SR**)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/725642_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01dc-082-sr2.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue01dc-083",
+      "name": "Rukia Kuchiki (083)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/725643_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue01dc-083.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue01st",
+      "name": "UNION ARENA STARTER DECK BLEACH: Thousand-Year Blood War [UE01ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552233_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue01st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue02bt",
+      "name": "UNION ARENA BOOSTER PACK HUNTER X HUNTER [UE02BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552227_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue02bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue02st",
+      "name": "UNION ARENA STARTER DECK HUNTER X HUNTER [UE02ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552232_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue02st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue03bt",
+      "name": "UNION ARENA BOOSTER PACK Jujutsu Kaisen [UE03BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552477_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue03bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue04bt",
+      "name": "UNION ARENA BOOSTER PACK CODE GEASS Lelouch of the Rebellion [UE04BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/585094_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue04bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue05bt",
+      "name": "UNION ARENA BOOSTER PACK Demon Slayer: Kimetsu no Yaiba [UE05BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/603544_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue05bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue05bt-008-sr3",
+      "name": "Tanjiro Kamado (008) (SR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610282_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue05bt-008-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue05st",
+      "name": "UNION ARENA STARTER DECK Demon Slayer: Kimetsu no Yaiba [UE05ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/603436_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue05st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue06bt",
+      "name": "UNION ARENA BOOSTER PACK ONE PUNCH MAN [UE06BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/604236_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue06bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue07bt",
+      "name": "UNION ARENA BOOSTER PACK Sword Art Online [UE07BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/620565_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue07bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue07st",
+      "name": "UNION ARENA STARTER DECK Sword Art Online [UE07ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/605127_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue07st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue08bt",
+      "name": "UNION ARENA BOOSTER PACK Black Clover [UE08BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607857_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue08bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue09bt",
+      "name": "UNION ARENA BOOSTER PACK FULLMETAL ALCHEMIST [UE09BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625108_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue09bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue09st",
+      "name": "UNION ARENA STARTER DECK FULLMETAL ALCHEMIST [UE09ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625110_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue09st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue10bt",
+      "name": "UNION ARENA BOOSTER PACK Attack on Titan [UE10BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625102_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue10bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue10st",
+      "name": "UNION ARENA STARTER DECK Attack on Titan [UE10ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625104_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue10st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue11bt",
+      "name": "UNION ARENA BOOSTER PACK Rurouni Kenshin [UE11BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/626502_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue11bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue11st",
+      "name": "UNION ARENA STARTER DECK Rurouni Kenshin [UE11ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625872_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue11st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue12bt",
+      "name": "UNION ARENA BOOSTER PACK Kaiju No. 8 [UE12BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625081_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue12bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue13bt",
+      "name": "UNION ARENA BOOSTER PACK Yu Yu Hakusho: Ghost Files [UE13BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/635348_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue13bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue14bt",
+      "name": "UNION ARENA BOOSTER PACK GODDESS OF VICTORY: NIKKE [UE14BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/638096_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue14bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue15bt",
+      "name": "UNION ARENA BOOSTER PACK Evangelion: New Theatrical Edition [UE15BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660052_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue15bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue15bt-005",
+      "name": "Rei Ayanami (005)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672836_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue15bt-005.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue15bt-079",
+      "name": "Evangelion Test Type-01 Pseudo DMS Phase",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672984_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue15bt-079.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue15bt-079-sr3",
+      "name": "Evangelion Test Type-01 Pseudo DMS Phase (SR***) (Serialized)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684545_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue15bt-079-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue15st",
+      "name": "UNION ARENA STARTER DECK Evangelion: New Theatrical Edition [UE15ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660055_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue15st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue16bt",
+      "name": "UNION ARENA BOOSTER PACK KAGURABACHI [UE16BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660060_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue16bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue16bt-060-sr2",
+      "name": "Chihiro Rokuhira (060) (SR**)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/674632_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue16bt-060-sr2.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue17bt",
+      "name": "UNION ARENA BOOSTER PACK SOLO LEVELING [UE17BT] — Booster Box (16 packs; TCGplayer lista 1ª e 2ª edição)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660067_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue17bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue17bt-021",
+      "name": "Sung Jinwoo (021)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682805_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue17bt-021.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue17bt-022",
+      "name": "Sung Jinwoo (022)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682807_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue17bt-022.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue17bt-022-sr3",
+      "name": "Sung Jinwoo (022) (SR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682806_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue17bt-022-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue17bt-058",
+      "name": "Cha Hae-in (058)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/682848_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue17bt-058.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue18bt",
+      "name": "UNION ARENA BOOSTER PACK Tokyo Ghoul series [UE18BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660072_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue18bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue18st",
+      "name": "UNION ARENA STARTER DECK Tokyo Ghoul [UE18ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660075_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue18st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue19bt-026",
+      "name": "Taro Sakamoto (026)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/679236_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue19bt-026.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue20bt",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK That Time I Got Reincarnated as a Slime [UE20BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666597_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue20bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue21bt",
+      "name": "UNION ARENA BOOSTER PACK The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You [UE21BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/694936_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue21bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue22bt",
+      "name": "UNION ARENA BOOSTER PACK CHAINSAW MAN [UE22BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685552_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue22bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue22bt-024",
+      "name": "Makima (024)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706478_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue22bt-024.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue22bt-024-sr3",
+      "name": "Makima (024) (SR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706480_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue22bt-024-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue22bt-031",
+      "name": "Reze (031)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706489_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue22bt-031.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-ue22bt-031-sr3",
+      "name": "Reze (031) (SR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706491_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-ue22bt-031-sr3.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue23bt",
+      "name": "UNION ARENA BOOSTER PACK INUYASHA [UE23BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692504_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue23bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue24bt",
+      "name": "UNION ARENA BOOSTER PACK Re:ZERO -Starting Life in Another World- [UE24BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696138_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue24bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue24st",
+      "name": "UNION ARENA STARTER DECK Re:ZERO -Starting Life in Another World- [UE24ST]",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696143_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue24st.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-ue25bt",
+      "name": "UNION ARENA SPECIAL BOOSTER PACK My Hero Academia [UE25BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714370_in_1000x1000.jpg",
+      "localPath": "images/products/ua-ue25bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-uepr-kgr-1-015",
+      "name": "Chihiro Rokuhira (Regionals 26-27)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693405_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-uepr-kgr-1-015.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex01bt",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War Vol.2 [UEX01BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607851_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex01bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex02bt",
+      "name": "UNION ARENA BOOSTER PACK JUJUTSU KAISEN Vol.2 [UEX02BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/607882_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex02bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex03bt",
+      "name": "UNION ARENA BOOSTER PACK CODE GEASS Lelouch of the Rebellion Vol.2 [UEX03BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/646794_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex03bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex04bt",
+      "name": "UNION ARENA BOOSTER PACK HUNTER X HUNTER Vol.2 [UEX04BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624229_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex04bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex05bt",
+      "name": "UNION ARENA BOOSTER PACK Demon Slayer: Kimetsu no Yaiba Vol.2 [UEX05BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/642799_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex05bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex06bt",
+      "name": "UNION ARENA BOOSTER PACK Sword Art Online Vol.2 [UEX06BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/660047_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex06bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex07bt",
+      "name": "UNION ARENA BOOSTER PACK Attack on Titan Vol.2 [UEX07BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696147_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex07bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-uex08bt",
+      "name": "UNION ARENA BOOSTER PACK BLEACH: Thousand-Year Blood War Vol.3 [UEX08BT] — Booster Box (16 packs)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/708750_in_1000x1000.jpg",
+      "localPath": "images/products/ua-uex08bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-uex08bt-004",
+      "name": "Uryu Ishida",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/727763_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-uex08bt-004.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-uex08bt-022",
+      "name": "Orihime Inoue (022)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/727788_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-uex08bt-022.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-uex08bt-050",
+      "name": "Renji Abarai (050)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/727828_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-uex08bt-050.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "product",
+      "refId": "ua-up01bt",
+      "name": "UNION ARENA PRECIOUS BOOSTER PACK GODDESS OF VICTORY: NIKKE [UP01BT] — Precious Booster Box (10 packs × 4 foil cards)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704492_in_1000x1000.jpg",
+      "localPath": "images/products/ua-up01bt.jpg",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "kind": "single",
+      "refId": "ua-up01bt-015-sr3",
+      "name": "Cinderella (015) (PcSR***)",
+      "sourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723064_in_1000x1000.jpg",
+      "localPath": "images/singles/ua-up01bt-015-sr3.jpg",
+      "status": "ok",
+      "note": null
+    }
+  ]
+}
