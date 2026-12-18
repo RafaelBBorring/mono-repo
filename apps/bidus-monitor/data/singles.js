@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.singles = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:26:49-03:00",
+  "updatedAt": "2026-12-18T20:22:53-03:00",
   "items": [
     {
       "id": "lor-whispers-in-the-well-055",
@@ -1268,13 +1268,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/722592",
           "price": 959.74,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-16 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$725,00 + frete; 7 anúncios em estoque na comparação)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via Lorcana.cards/tcgrate em 2026-12-18 (TCGplayer market US$959,74, atualizado em 17/12; -0,7% em 7 dias e -13,9% em 30 dias segundo o tcgrate); há anúncios a partir de US$600,00"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 959.74,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 959.74,
           "bestBR": null
         }
@@ -1300,16 +1305,21 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/651107",
-          "price": 1643,
+          "price": 1642.98,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-16 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$999,00 + frete; 2 anúncios em estoque na comparação)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via tcgrate/MyTCGValue em 2026-12-18 (TCGplayer market US$1.642,98; +0,6% em 7 dias, +7,4% em 30 dias); TCGplayer em estoque segundo o Lorcana Compare (In stock as of 2026-12-17): menor anúncio US$999,00 + frete"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
           "bestUS": 1643,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
+          "bestUS": 1642.98,
           "bestBR": null
         }
       ],
@@ -1336,13 +1346,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672472",
           "price": 3979,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-16 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$6500,00 + frete; 1 anúncio em estoque na comparação)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via TCGVibes/PriceCharting em 2026-12-18 (TCGplayer market US$3.979,00, sem alteração em 30 dias); estoque mantido: agregadores mostram 1 anúncio a partir de US$7.000 (tcgrate, 25/11)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 3979,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 3979,
           "bestBR": null
         }
@@ -1370,13 +1385,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/544501",
           "price": 1975,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-16 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1699,00 + frete; 2 anúncios em estoque na comparação)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via TCGIndex em 2026-12-18 (\"Live TCGplayer market price\" US$1.975,00; +31,6% em 7 dias, +35,6% em 30 dias); snippet da própria TCGplayer em busca em 2026-12-18: 6 un. em 5 vendedores, a partir de US$1.699,00"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 1975,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 1975,
           "bestBR": null
         }
@@ -1404,13 +1424,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/454233",
           "price": 1950,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-16 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$2400,00 + frete; 1 anúncio em estoque na comparação)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via snippet da própria TCGplayer em busca em 2026-12-18 (Market Price US$1.950,00; 4 un. em 4 vendedores, a partir de US$1.200,00; +47,4% em 7 dias segundo o tcgrate)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 1950,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 1950,
           "bestBR": null
         }
@@ -1438,16 +1463,21 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682807",
-          "price": 13.34,
+          "price": 13.57,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
           "bestUS": 13.34,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
+          "bestUS": 13.57,
           "bestBR": null
         }
       ],
@@ -1474,13 +1504,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/682806",
           "price": 4598.55,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 4598.55,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 4598.55,
           "bestBR": null
         }
@@ -1508,15 +1543,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682848",
-          "price": 1.45,
+          "price": 1.63,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1544,15 +1584,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682805",
-          "price": 3.37,
+          "price": 3.36,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1580,15 +1625,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727788",
-          "price": 12.21,
+          "price": 11.76,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1618,13 +1668,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/580902",
           "price": 24.19,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1654,13 +1709,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/679236",
           "price": 18.31,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 18.31,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 18.31,
           "bestBR": null
         }
@@ -1690,13 +1750,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672836",
           "price": 12.62,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1726,13 +1791,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672984",
           "price": 6.93,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1760,13 +1830,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/684545",
           "price": 3400,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 3400,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 3400,
           "bestBR": null
         }
@@ -1796,13 +1871,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/580893",
           "price": 4.4,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1830,13 +1910,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/580896",
           "price": 2000,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 2000,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 2000,
           "bestBR": null
         }
@@ -1865,15 +1950,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/725640",
-          "price": 1.55,
+          "price": 1.45,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1901,13 +1991,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/725642",
           "price": 574.89,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 574.89,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 574.89,
           "bestBR": null
         }
@@ -1936,15 +2031,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/725643",
-          "price": 2.02,
+          "price": 1.78,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -1972,15 +2072,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727763",
-          "price": 11.59,
+          "price": 11.02,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -2008,15 +2113,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727828",
-          "price": 7.64,
+          "price": 6.95,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -2044,15 +2154,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/706478",
-          "price": 0.51,
+          "price": 0.5,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -2080,13 +2195,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/706480",
           "price": 2637.57,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 2637.57,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 2637.57,
           "bestBR": null
         }
@@ -2114,15 +2234,20 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/706489",
-          "price": 5.75,
+          "price": 5.79,
           "inStock": null,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior (sem informação))"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": null,
           "bestBR": null
         }
@@ -2150,13 +2275,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/706491",
           "price": 2225,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 2225,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 2225,
           "bestBR": null
         }
@@ -2183,15 +2313,20 @@ window.__BIDUS__.singles = {
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/723064",
           "price": 6499,
-          "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via TCGIndex em 2026-12-16 (\"Live TCGplayer market price\"; 7 dias 0,0%; estoque não informado pelo agregador — mantido o anterior)"
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não verificado em 2026-12-18: FoilKraken sem cotação para esta carta nesta rodada e TCGplayer bloqueada; em 2026-12-16 constava US$6.499 em estoque"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
           "bestUS": 6499,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
+          "bestUS": null,
           "bestBR": null
         }
       ],
@@ -2218,13 +2353,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/693405",
           "price": 2250,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 2250,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 2250,
           "bestBR": null
         }
@@ -2251,15 +2391,20 @@ window.__BIDUS__.singles = {
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/610282",
           "price": 2200,
-          "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price via TCGIndex em 2026-12-16 (\"Live TCGplayer market price\"; 7 dias 0,0%; estoque não informado pelo agregador — mantido o anterior)"
+          "inStock": null,
+          "checkedAt": null,
+          "note": "não verificado em 2026-12-18: FoilKraken sem cotação para esta carta nesta rodada e TCGplayer bloqueada; em 2026-12-16 constava US$2.200 em estoque"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
           "bestUS": 2200,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
+          "bestUS": null,
           "bestBR": null
         }
       ],
@@ -2286,13 +2431,18 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/674632",
           "price": 2198.75,
           "inStock": true,
-          "checkedAt": "2026-12-16T20:27:00-03:00",
-          "note": "market price da TCGplayer via FoilKraken em 2026-12-16 (cotação diária; agregador não informa estoque — mantido o anterior)"
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price da TCGplayer via FoilKraken em 2026-12-18 (cotação diária; agregador não informa estoque — mantido o anterior)"
         }
       ],
       "history": [
         {
           "date": "2026-12-16",
+          "bestUS": 2198.75,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-18",
           "bestUS": 2198.75,
           "bestBR": null
         }
