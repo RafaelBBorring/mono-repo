@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.singles = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:22:53-03:00",
+  "updatedAt": "2026-12-18T20:23:59-03:00",
   "items": [
     {
       "id": "lor-whispers-in-the-well-055",
@@ -2313,9 +2313,9 @@ window.__BIDUS__.singles = {
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/723064",
           "price": 6499,
-          "inStock": null,
-          "checkedAt": null,
-          "note": "não verificado em 2026-12-18: FoilKraken sem cotação para esta carta nesta rodada e TCGplayer bloqueada; em 2026-12-16 constava US$6.499 em estoque"
+          "inStock": true,
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via TCGIndex em 2026-12-18 (US$6.499,00, sem variação em 30 dias; a página da própria TCGplayer mostra 'Market Price: -' e informa que ainda reúne dados de preço); snippet da própria TCGplayer em busca em 2026-12-18: 4 un. em 4 vendedores"
         }
       ],
       "history": [
@@ -2326,7 +2326,7 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-18",
-          "bestUS": null,
+          "bestUS": 6499,
           "bestBR": null
         }
       ],
@@ -2391,9 +2391,9 @@ window.__BIDUS__.singles = {
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/610282",
           "price": 2200,
-          "inStock": null,
-          "checkedAt": null,
-          "note": "não verificado em 2026-12-18: FoilKraken sem cotação para esta carta nesta rodada e TCGplayer bloqueada; em 2026-12-16 constava US$2.200 em estoque"
+          "inStock": false,
+          "checkedAt": "2026-12-18T20:22:53-03:00",
+          "note": "market price via snippet da própria TCGplayer em busca em 2026-12-18 (Market Price US$2.200,00; TCGIndex: 0,0% em 7 e 30 dias); TCGplayer sem anúncios no momento ('This item has no current listings'; Current Quantity: 0)"
         }
       ],
       "history": [
