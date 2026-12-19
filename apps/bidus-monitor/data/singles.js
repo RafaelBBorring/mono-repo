@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.singles = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:23:59-03:00",
+  "updatedAt": "2026-12-19T20:46:00-03:00",
   "items": [
     {
       "id": "lor-whispers-in-the-well-055",
@@ -26,10 +26,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/657887",
-          "price": 26.44,
+          "price": 27.15,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$24,00 + frete; 14 lojas em estoque nos EUA; 7 dias -5.4%, 30 dias -20.3%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 657887 confirmado na página; 7 dias -3,2%, 30 dias -19,9%; versão Normal (não-foil) na mesma página: US$15,95; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -41,6 +41,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 26.44,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 27.15,
           "bestBR": null
         }
       ],
@@ -71,10 +76,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/658329",
-          "price": 24.71,
+          "price": 24.14,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$22,00 + frete; 13 lojas em estoque nos EUA; 7 dias +1.7%, 30 dias +7.5%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 658329 confirmado na página; 7 dias +3,1%, 30 dias +5,0%; versão Normal (não-foil) na mesma página: US$20,25; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -86,6 +91,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 24.71,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 24.14,
           "bestBR": null
         }
       ],
@@ -114,10 +124,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673311",
-          "price": 29.95,
+          "price": 28.51,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$22,48 + frete; 14 lojas em estoque nos EUA; 7 dias -7.1%, 30 dias -24.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 673311 confirmado na página; 7 dias -16,7%, 30 dias -18,8%; versão Normal (não-foil) na mesma página: US$18,38; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -129,6 +139,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 29.95,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 28.51,
           "bestBR": null
         }
       ],
@@ -157,10 +172,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/692042",
-          "price": 7.89,
+          "price": 8.46,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$7,00 + frete; 12 lojas em estoque nos EUA; 7 dias +4.9%, 30 dias +3.1%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 692042 confirmado na página; 7 dias +2,2%, 30 dias +3,4%; versão Normal (não-foil) na mesma página: US$7,07; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -172,6 +187,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 7.89,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 8.46,
           "bestBR": null
         }
       ],
@@ -202,10 +222,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/659412",
-          "price": 4.39,
+          "price": 12.57,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$2,50 + frete; 23 lojas em estoque nos EUA; 7 dias -1.8%, 30 dias +9.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 659412 confirmado na página; 7 dias -1,9%, 30 dias -8,5%; versão Normal (não-foil) na mesma página: US$4,06; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -217,6 +237,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 4.39,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 12.57,
           "bestBR": null
         }
       ],
@@ -247,10 +272,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/647674",
-          "price": 4.02,
+          "price": 4.18,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$2,99 + frete; 9 lojas em estoque nos EUA; 7 dias -0.2%, 30 dias -8.6%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 647674 confirmado na página; 7 dias -6,9%, 30 dias -16,2%; versão Normal (não-foil) na mesma página: US$2,42; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -262,6 +287,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 4.02,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 4.18,
           "bestBR": null
         }
       ],
@@ -288,10 +318,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/704609",
-          "price": 2.98,
+          "price": 4.28,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$2,40 + frete; 10 lojas em estoque nos EUA; 7 dias -8.6%, 30 dias -46.3%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 704609 confirmado na página; 7 dias -18,9%, 30 dias -27,0%; versão Normal (não-foil) na mesma página: US$1,60; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -303,6 +333,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 2.98,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 4.28,
           "bestBR": null
         }
       ],
@@ -333,10 +368,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/660036",
-          "price": 2.11,
+          "price": 3.33,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1,50 + frete; 16 lojas em estoque nos EUA; 7 dias +2.9%, 30 dias -4.1%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 660036 confirmado na página; 7 dias +0,0%, 30 dias +6,4%; versão Normal (não-foil) na mesma página: US$2,11; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -348,6 +383,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 2.11,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 3.33,
           "bestBR": null
         }
       ],
@@ -376,10 +416,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/676188",
-          "price": 2.06,
+          "price": 2.67,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1,74 + frete; 12 lojas em estoque nos EUA; 7 dias -14.5%, 30 dias -19.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 676188 confirmado na página; 7 dias -1,8%, 30 dias -7,3%; versão Normal (não-foil) na mesma página: US$1,37; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -391,6 +431,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 2.06,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 2.67,
           "bestBR": null
         }
       ],
@@ -417,10 +462,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673067",
-          "price": 10.82,
+          "price": 13.02,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$9,00 + frete; 12 lojas em estoque nos EUA; 7 dias -6.2%, 30 dias -38.3%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 673067 confirmado na página; 7 dias -3,2%, 30 dias -32,8%; versão Normal (não-foil) na mesma página: US$7,17; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -432,6 +477,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 10.82,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 13.02,
           "bestBR": null
         }
       ],
@@ -458,10 +508,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/649972",
-          "price": 9.87,
+          "price": 12.84,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$8,15 + frete; 11 lojas em estoque nos EUA; 7 dias -3.1%, 30 dias -36.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 649972 confirmado na página; 7 dias -6,2%, 30 dias -17,2%; versão Normal (não-foil) na mesma página: US$5,82; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -473,6 +523,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 9.87,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 12.84,
           "bestBR": null
         }
       ],
@@ -501,10 +556,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/659761",
-          "price": 5.62,
+          "price": 5.15,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$3,50 + frete; 15 lojas em estoque nos EUA; 7 dias +12.4%, 30 dias +80.1%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 659761 confirmado na página; 7 dias +18,1%, 30 dias +59,9%; versão Normal (não-foil) na mesma página: US$4,21; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -516,6 +571,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 5.62,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 5.15,
           "bestBR": null
         }
       ],
@@ -543,10 +603,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/722439",
-          "price": 3.97,
+          "price": 12.05,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$3,47 + frete; 11 lojas em estoque nos EUA; 7 dias -21.5%, 30 dias -39.3%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 722439 confirmado na página; 7 dias -5,6%, 30 dias -23,4%; versão Normal (não-foil) na mesma página: US$4,25; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -558,6 +618,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 3.97,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 12.05,
           "bestBR": null
         }
       ],
@@ -585,10 +650,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/653916",
-          "price": 7.01,
+          "price": 6.02,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$6,74 + frete; 12 lojas em estoque nos EUA; 7 dias -9.9%, 30 dias +0.4%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 653916 confirmado na página; 7 dias -6,7%, 30 dias +31,2%; versão Normal (não-foil) na mesma página: US$4,47; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -600,6 +665,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 7.01,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 6.02,
           "bestBR": null
         }
       ],
@@ -627,10 +697,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/674689",
-          "price": 5.27,
+          "price": 5.51,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$3,85 + frete; 17 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias -23.6%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 674689 confirmado na página; 7 dias -1,8%, 30 dias -4,7%; versão Normal (não-foil) na mesma página: US$2,51; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -642,6 +712,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 5.27,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 5.51,
           "bestBR": null
         }
       ],
@@ -671,10 +746,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/676192",
-          "price": 4.07,
+          "price": 5.8,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$3,46 + frete; 12 lojas em estoque nos EUA; 7 dias -18.1%, 30 dias -42.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 676192 confirmado na página; 7 dias -2,2%, 30 dias -16,5%; versão Normal (não-foil) na mesma página: US$2,12; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -686,6 +761,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 4.07,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 5.8,
           "bestBR": null
         }
       ],
@@ -715,10 +795,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/722373",
-          "price": 6.61,
+          "price": 6.85,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$6,25 + frete; 12 lojas em estoque nos EUA; 7 dias -12.8%, 30 dias -13.7%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 722373 confirmado na página; 7 dias +4,9%, 30 dias +5,2%; versão Normal (não-foil) na mesma página: US$4,08; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -730,6 +810,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 6.61,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 6.85,
           "bestBR": null
         }
       ],
@@ -757,10 +842,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673297",
-          "price": 19.31,
+          "price": 19.39,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$15,00 + frete; 12 lojas em estoque nos EUA; 7 dias -0.1%, 30 dias -2.2%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 673297 confirmado na página; 7 dias +2,1%, 30 dias -1,9%; versão Normal (não-foil) na mesma página: US$14,85; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -772,6 +857,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 19.31,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 19.39,
           "bestBR": null
         }
       ],
@@ -798,10 +888,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673299",
-          "price": 6.05,
+          "price": 14.84,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$4,49 + frete; 12 lojas em estoque nos EUA; 7 dias -4.4%, 30 dias -8.6%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (preço principal \"Market Price\" da página da carta, id TCGplayer 673299 confirmado na página; 7 dias -5,9%, 30 dias -8,4%; versão Normal (não-foil) na mesma página: US$6,09; estoque não informado pelo agregador — mantido o anterior; a série anterior vinha do Lorcana Compare, que deixou de publicar cartas em 19/12)"
         }
       ],
       "history": [
@@ -813,6 +903,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 6.05,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 14.84,
           "bestBR": null
         }
       ],
@@ -839,8 +934,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/647663",
           "price": 4000,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$7.000,00 + frete; 0 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias +3.2%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 647663 confirmado na página; 7 dias +0,0%, 30 dias -4,0%; 7 dias atrás US$4.000; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$6.499,15; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -851,6 +946,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 4000,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 4000,
           "bestBR": null
         }
@@ -878,8 +978,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/651106",
           "price": 3236,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$3.400,00 + frete; 0 lojas em estoque nos EUA; 7 dias +2.9%, 30 dias +4.9%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 651106 confirmado na página; 7 dias +0,0%, 30 dias +4,9%; 7 dias atrás US$3.236; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$3.000; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -890,6 +990,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 3236,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 3236,
           "bestBR": null
         }
@@ -915,10 +1020,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/690216",
-          "price": 2946,
+          "price": 1833,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1.476,00 + frete; 3 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias -18.0%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 690216 confirmado na página; 7 dias -32,4%, 30 dias -49,0%; 7 dias atrás US$2.711; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$1.573,40; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -930,6 +1035,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 2946,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 1833,
           "bestBR": null
         }
       ],
@@ -954,10 +1064,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/722591",
-          "price": 1901,
+          "price": 1898,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1.790,00 + frete; 1 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias +1.6%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 722591 confirmado na página; 7 dias -2,5%, 30 dias +1,6%; 7 dias atrás US$1.946; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$1.790,58; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -969,6 +1079,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 1901,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 1898,
           "bestBR": null
         }
       ],
@@ -993,10 +1108,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/702667",
-          "price": 1585,
+          "price": 1440,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1.080,00 + frete; 3 lojas em estoque nos EUA; 7 dias -1.4%, 30 dias -8.1%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 702667 confirmado na página; 7 dias -1,1%, 30 dias -9,4%; 7 dias atrás US$1.456; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$1.046,26; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1008,6 +1123,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 1585,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 1440,
           "bestBR": null
         }
       ],
@@ -1034,8 +1154,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/657885",
           "price": 1441,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$1.369,00 + frete; 1 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias -3.6%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 657885 confirmado na página; 7 dias +0,0%, 30 dias -3,6%; 7 dias atrás US$1.441; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$1.304,60; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1046,6 +1166,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 1441,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 1441,
           "bestBR": null
         }
@@ -1071,10 +1196,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/702666",
-          "price": 1352,
+          "price": 1126,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$795,00 + frete; 4 lojas em estoque nos EUA; 7 dias -0.1%, 30 dias -9.7%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 702666 confirmado na página; 7 dias -1,7%, 30 dias -14,6%; 7 dias atrás US$1.146; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$844,19; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1086,6 +1211,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 1352,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 1126,
           "bestBR": null
         }
       ],
@@ -1112,8 +1242,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/673300",
           "price": 1151,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$841,65 + frete; 1 lojas em estoque nos EUA; 7 dias -8.3%, 30 dias -7.8%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 673300 confirmado na página; 7 dias -8,2%, 30 dias -7,8%; 7 dias atrás US$1.254; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$924,02; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1124,6 +1254,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 1151,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 1151,
           "bestBR": null
         }
@@ -1149,10 +1284,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/690217",
-          "price": 1104,
+          "price": 902.32,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$614,99 + frete; 4 lojas em estoque nos EUA; 7 dias -12.2%, 30 dias -28.9%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 690217 confirmado na página; 7 dias -28,3%, 30 dias -41,9%; 7 dias atrás US$1.258; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$659,19; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1164,6 +1299,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-17",
           "bestUS": 1104,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
+          "bestUS": 902.32,
           "bestBR": null
         }
       ],
@@ -1190,8 +1330,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/673298",
           "price": 1021,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$882,18 + frete; 4 lojas em estoque nos EUA; 7 dias -6.5%, 30 dias -4.7%; valor arredondado pelo agregador)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 673298 confirmado na página; 7 dias -6,5%, 30 dias -4,7%; 7 dias atrás US$1.092; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$947,31; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1202,6 +1342,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 1021,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 1021,
           "bestBR": null
         }
@@ -1229,8 +1374,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/657889",
           "price": 997.24,
           "inStock": true,
-          "checkedAt": "2026-12-17T10:26:49-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-17 (preços conferidos em 2026-12-16; TCGplayer em estoque: menor anúncio US$800,00 + frete; 0 lojas em estoque nos EUA; 7 dias 0.0%, 30 dias -4.8%)"
+          "checkedAt": "2026-12-19T20:46:00-03:00",
+          "note": "market price via TCGIndex em 2026-12-19 (registro diário \"Today\" da página da carta, id TCGplayer 657889 confirmado na página; 7 dias +4,8%, 30 dias -4,8%; 7 dias atrás US$951,57; preço agregado do TCGIndex (vendas verificadas) para a mesma carta: US$885; estoque não informado pelo agregador — mantido o anterior)"
         }
       ],
       "history": [
@@ -1241,6 +1386,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-17",
+          "bestUS": 997.24,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-19",
           "bestUS": 997.24,
           "bestBR": null
         }
