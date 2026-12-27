@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.singles = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:23:25-03:00",
+  "updatedAt": "2026-12-27T08:20:17-03:00",
   "items": [
     {
       "id": "lor-whispers-in-the-well-055",
@@ -26,10 +26,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/657887",
-          "price": 28.53,
+          "price": 27.26,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 28,53; Cold Foil US$ 43,49; menor anúncio US$ 43,49 (Cold Foil); 7 dias -2.8%, 30 dias -4.9%; lojas em estoque na comparação: 2)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 27,26; Cold Foil US$ 43,49; menor anúncio US$ 43,49 (Cold Foil); 7 dias -2.8%, 30 dias -4.9%; lojas em estoque na comparação: 2; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -72,6 +72,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 28.53,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 27.26,
+          "bestBR": null
         }
       ],
       "notes": "Versão Enchanted (#227) à parte. A versão cold foil custa algumas vezes o preço da normal (TheCardTable)."
@@ -101,10 +106,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/658329",
-          "price": 24.5,
+          "price": 24.47,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 24,50; Cold Foil US$ 28,54; menor anúncio US$ 28,54 (Cold Foil); 7 dias -1.9%, 30 dias -9.0%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 24,47; Cold Foil US$ 28,54; menor anúncio US$ 28,54 (Cold Foil); 7 dias -1.9%, 30 dias -9.0%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -147,6 +152,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 24.5,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 24.47,
+          "bestBR": null
         }
       ],
       "notes": "Versão Iconic (#242) à parte, cotada a ~US$ 997."
@@ -176,8 +186,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/673311",
           "price": 24.01,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 24,01; Cold Foil US$ 43,75; menor anúncio US$ 43,75 (Cold Foil); 7 dias 0.0%, 30 dias -7.9%; lojas em estoque na comparação: 2)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 24,01; Cold Foil US$ 43,75; menor anúncio US$ 43,75 (Cold Foil); 7 dias 0.0%, 30 dias -7.9%; lojas em estoque na comparação: 2; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -220,6 +230,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 24.01,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 24.01,
+          "bestBR": null
         }
       ],
       "notes": "Versão Enchanted (#238) cotada a ~US$ 267,83."
@@ -247,10 +262,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/692042",
-          "price": 7.95,
+          "price": 7.9,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 7,95; Cold Foil US$ 8,93; menor anúncio US$ 8,93 (Cold Foil); 7 dias -4.2%, 30 dias -23.0%; lojas em estoque na comparação: 2)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 7,90; Cold Foil US$ 8,93; menor anúncio US$ 8,93 (Cold Foil); 7 dias -4.2%, 30 dias -19.6%; lojas em estoque na comparação: 2; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -293,6 +308,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 7.95,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 7.9,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -322,10 +342,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/659412",
-          "price": 3.59,
+          "price": 3.84,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 3,59; Holofoil US$ 12,41; menor anúncio US$ 12,41 (Holofoil); 7 dias -0.8%, 30 dias -9.2%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 3,84; Holofoil US$ 12,41; menor anúncio US$ 12,41 (Holofoil); 7 dias -0.8%, 30 dias -9.2%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -368,6 +388,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 3.59,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 3.84,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -397,10 +422,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/647674",
-          "price": 3.9,
+          "price": 3.89,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 3,90; Cold Foil US$ 6,12; menor anúncio US$ 6,12 (Cold Foil); 7 dias -7.4%, 30 dias -17.6%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 3,89; Cold Foil US$ 6,12; menor anúncio US$ 6,12 (Cold Foil); 7 dias -7.4%, 30 dias -17.6%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -443,6 +468,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 3.9,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 3.89,
+          "bestBR": null
         }
       ],
       "notes": "Versão original (Rise of the Floodborn #201): ~US$ 3,46."
@@ -468,10 +498,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/704609",
-          "price": 2.91,
+          "price": 2.87,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 2,91; Cold Foil US$ 7,66; menor anúncio US$ 7,66 (Cold Foil); 7 dias -3.4%, 30 dias -15.1%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 2,87; Cold Foil US$ 7,66; menor anúncio US$ 7,66 (Cold Foil); 7 dias -3.4%, 30 dias -12.1%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -514,6 +544,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 2.91,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 2.87,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -543,10 +578,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/660036",
-          "price": 2.09,
+          "price": 2.08,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 2,09; Cold Foil US$ 3,25; menor anúncio US$ 3,25 (Cold Foil); 7 dias -2.4%, 30 dias +0.3%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 2,08; Cold Foil US$ 3,25; menor anúncio US$ 3,25 (Cold Foil); 7 dias -2.4%, 30 dias +0.3%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -589,6 +624,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 2.09,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 2.08,
+          "bestBR": null
         }
       ],
       "notes": "Versão Epic (#207): ~US$ 9,89."
@@ -616,10 +656,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/676188",
-          "price": 2.25,
+          "price": 2.19,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 2,25; Cold Foil US$ 4,35; menor anúncio US$ 4,35 (Cold Foil); 7 dias -2.0%, 30 dias -9.0%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 2,19; Cold Foil US$ 4,35; menor anúncio US$ 4,35 (Cold Foil); 7 dias -2.0%, 30 dias -9.0%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -662,6 +702,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 2.25,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 2.19,
+          "bestBR": null
         }
       ],
       "notes": "Versão Epic (#206): ~US$ 14,53."
@@ -687,10 +732,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673067",
-          "price": 10.56,
+          "price": 10.57,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 10,56; Cold Foil US$ 19,84; menor anúncio US$ 19,84 (Cold Foil); 7 dias 0.0%, 30 dias -11.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 10,57; Cold Foil US$ 19,84; menor anúncio US$ 19,84 (Cold Foil); 7 dias 0.0%, 30 dias -11.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -733,6 +778,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 10.56,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 10.57,
+          "bestBR": null
         }
       ],
       "notes": "Versão Enchanted (#224): ~US$ 321,36."
@@ -760,8 +810,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/649972",
           "price": 9.19,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 9,19; Cold Foil US$ 22,60; menor anúncio US$ 22,60 (Cold Foil); 7 dias -0.7%, 30 dias -8.4%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 9,19; Cold Foil US$ 22,60; menor anúncio US$ 22,60 (Cold Foil); 7 dias -0.7%, 30 dias -5.0%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -804,6 +854,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 9.19,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 9.19,
+          "bestBR": null
         }
       ],
       "notes": "Versão original (The First Chapter #21): ~US$ 8,23, mesmo efeito."
@@ -831,10 +886,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/659761",
-          "price": 5.31,
+          "price": 5,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 5,31; Cold Foil US$ 6,89; menor anúncio US$ 6,89 (Cold Foil); 7 dias +4.7%, 30 dias +15.2%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 5,00; Cold Foil US$ 6,89; menor anúncio US$ 6,89 (Cold Foil); 7 dias +4.7%, 30 dias +15.2%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -877,6 +932,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 5.31,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 5,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -903,10 +963,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/722439",
-          "price": 3.57,
+          "price": 3.7,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 3,57; Cold Foil US$ 11,48; menor anúncio US$ 11,48 (Cold Foil); 7 dias -3.8%, 30 dias -20.2%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 3,70; Cold Foil US$ 11,45; menor anúncio US$ 11,45 (Cold Foil); 7 dias -4.0%, 30 dias -20.4%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -949,6 +1009,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 3.57,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 3.7,
+          "bestBR": null
         }
       ],
       "notes": "Versão Enchanted (#229): ~US$ 187,21."
@@ -975,10 +1040,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/653916",
-          "price": 6.04,
+          "price": 6.18,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 6,04; Cold Foil US$ 8,97; Holofoil US$ 8,55; menor anúncio US$ 8,97 (Cold Foil); 7 dias -0.7%, 30 dias -7.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 6,18; Cold Foil US$ 8,97; menor anúncio US$ 8,97 (Cold Foil); 7 dias -0.7%, 30 dias -7.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1021,6 +1086,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 6.04,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 6.18,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -1047,10 +1117,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/674689",
-          "price": 4.74,
+          "price": 4.32,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 4,74; Cold Foil US$ 10,50; menor anúncio US$ 10,50 (Cold Foil); 7 dias -0.8%, 30 dias -0.8%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 4,32; Cold Foil US$ 10,50; menor anúncio US$ 10,50 (Cold Foil); 7 dias -0.8%, 30 dias -0.8%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1093,6 +1163,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 4.74,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 4.32,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -1121,10 +1196,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/676192",
-          "price": 3.79,
+          "price": 3.72,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 3,79; Cold Foil US$ 10,62; menor anúncio US$ 10,62 (Cold Foil); 7 dias -0.9%, 30 dias +3.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 3,72; Cold Foil US$ 10,62; menor anúncio US$ 10,62 (Cold Foil); 7 dias -0.9%, 30 dias +3.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1167,6 +1242,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 3.79,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 3.72,
+          "bestBR": null
         }
       ],
       "notes": "Versão Enchanted (#225): ~US$ 217,89."
@@ -1195,10 +1275,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/722373",
-          "price": 6.65,
+          "price": 6.12,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 6,65; Cold Foil US$ 11,61; menor anúncio US$ 11,61 (Cold Foil); 7 dias +0.6%, 30 dias +4.0%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 6,12; Cold Foil US$ 11,61; menor anúncio US$ 11,61 (Cold Foil); 7 dias +0.6%, 30 dias +4.0%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1241,6 +1321,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 6.65,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 6.12,
+          "bestBR": null
         }
       ],
       "notes": "Versão Iconic (#241) à parte, cotada a ~US$ 1.900,99."
@@ -1267,10 +1352,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673297",
-          "price": 19.89,
+          "price": 19.24,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 19,89; Cold Foil US$ 21,55; menor anúncio US$ 21,55 (Cold Foil); 7 dias -8.0%, 30 dias -39.4%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 19,24; Cold Foil US$ 21,55; menor anúncio US$ 21,55 (Cold Foil); 7 dias -8.0%, 30 dias -39.4%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1313,6 +1398,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 19.89,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 19.24,
+          "bestBR": null
         }
       ],
       "notes": "Versão Iconic (#241) à parte, cotada a ~US$ 1.021,42."
@@ -1338,10 +1428,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/673299",
-          "price": 5.42,
+          "price": 5.26,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Normal (não-foil) US$ 5,42; Cold Foil US$ 15,04; menor anúncio US$ 15,04 (Cold Foil); 7 dias -1.9%, 30 dias -6.7%; lojas em estoque na comparação: 1)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Normal (não-foil) US$ 5,26; Cold Foil US$ 15,04; menor anúncio US$ 15,04 (Cold Foil); 7 dias -1.9%, 30 dias -6.7%; lojas em estoque na comparação: 1; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1384,6 +1474,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 5.42,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 5.26,
+          "bestBR": null
         }
       ],
       "notes": "Versão Iconic (#242) à parte, cotada a ~US$ 1.150,56."
@@ -1409,8 +1504,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/647663",
           "price": 2500,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 2500,00; menor anúncio US$ 2500,00 (Holofoil); 7 dias -37.5%, 30 dias -40.0%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 2,500.00; menor anúncio US$ 2,500.00 (Holofoil); 7 dias -37.5%, 30 dias -40.0%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1451,6 +1546,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-26",
+          "bestUS": 2500,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
           "bestUS": 2500,
           "bestBR": null
         }
@@ -1478,8 +1578,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/651106",
           "price": 3235.71,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 3235,71; menor anúncio US$ 3236,00 (Holofoil); 7 dias 0.0%, 30 dias +4.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 3,235.71; menor anúncio US$ 3,236.00 (Holofoil); 7 dias 0.0%, 30 dias +4.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1522,6 +1622,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 3235.71,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 3235.71,
+          "bestBR": null
         }
       ],
       "notes": "Versão Super Rare (#5): ~US$ 0,82. PSA 10 ~US$ 4.625."
@@ -1547,8 +1652,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/690216",
           "price": 1765.3,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1765,30; menor anúncio US$ 1765,00 (Holofoil); 7 dias -12.1%, 30 dias -50.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,765.30; menor anúncio US$ 1,765.00 (Holofoil); 7 dias -12.1%, 30 dias -50.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1591,6 +1696,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1765.3,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1765.3,
+          "bestBR": null
         }
       ],
       "notes": "Versão Legendary (#91): ~US$ 0,60."
@@ -1616,8 +1726,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/722591",
           "price": 1839.38,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1839,38; menor anúncio US$ 1839,00 (Holofoil); 7 dias -1.7%, 30 dias -1.7%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,839.38; menor anúncio US$ 1,839.00 (Holofoil); 7 dias -1.7%, 30 dias -1.7%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1660,6 +1770,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1839.38,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1839.38,
+          "bestBR": null
         }
       ],
       "notes": "Versão Super Rare (#23) à parte. PSA 10 ~US$ 2.348."
@@ -1685,8 +1800,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/702667",
           "price": 1572.68,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1572,68; menor anúncio US$ 1573,00 (Holofoil); 7 dias -2.2%, 30 dias -8.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,572.68; menor anúncio US$ 1,573.00 (Holofoil); 7 dias -2.2%, 30 dias -6.8%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1729,6 +1844,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1572.68,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1572.68,
+          "bestBR": null
         }
       ],
       "notes": "Versão Super Rare (#132): ~US$ 0,43."
@@ -1754,8 +1874,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/657885",
           "price": 1440.62,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1440,62; menor anúncio US$ 1441,00 (Holofoil); 7 dias 0.0%, 30 dias -9.0%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,440.62; menor anúncio US$ 1,441.00 (Holofoil); 7 dias 0.0%, 30 dias -9.0%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1798,6 +1918,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1440.62,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1440.62,
+          "bestBR": null
         }
       ],
       "notes": "Versão normal (Rare #17): ~US$ 1,41. PSA 10 ~US$ 2.144."
@@ -1823,8 +1948,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/702666",
           "price": 1320.06,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1320,06; menor anúncio US$ 1320,00 (Holofoil); 7 dias 0.0%, 30 dias -11.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,320.06; menor anúncio US$ 1,320.00 (Holofoil); 7 dias 0.0%, 30 dias -11.9%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1867,6 +1992,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1320.06,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1320.06,
+          "bestBR": null
         }
       ],
       "notes": "Versão Super Rare (#31): ~US$ 1,03. PSA 10 ~US$ 1.483."
@@ -1892,8 +2022,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/673300",
           "price": 1150.56,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 1150,56; menor anúncio US$ 1151,00 (Holofoil); 7 dias 0.0%, 30 dias -7.8%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 1,150.56; menor anúncio US$ 1,151.00 (Holofoil); 7 dias 0.0%, 30 dias -10.6%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -1936,6 +2066,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 1150.56,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 1150.56,
+          "bestBR": null
         }
       ],
       "notes": "Versão Legendary (#155) à parte. PSA 10 ~US$ 1.325."
@@ -1959,10 +2094,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/690217",
-          "price": 933.16,
+          "price": 919.32,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 933,16; menor anúncio US$ 933,16 (Holofoil); 7 dias -9.0%, 30 dias -39.9%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 919,32; menor anúncio US$ 919,32 (Holofoil); 7 dias -10.3%, 30 dias -40.8%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -2005,6 +2140,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 933.16,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 919.32,
+          "bestBR": null
         }
       ],
       "notes": "Versão Legendary (#191): ~US$ 1,36; 4x no deck Aço/Safira Ducktectives."
@@ -2030,8 +2170,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/673298",
           "price": 988.96,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 988,96; menor anúncio US$ 988,96 (Holofoil); 7 dias -3.2%, 30 dias -7.7%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 988,96; menor anúncio US$ 988,96 (Holofoil); 7 dias -3.2%, 30 dias -9.5%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -2074,6 +2214,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-26",
           "bestUS": 988.96,
           "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
+          "bestUS": 988.96,
+          "bestBR": null
         }
       ],
       "notes": "Versão Legendary (#22) à parte. PSA 10 ~US$ 1.258."
@@ -2099,8 +2244,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/657889",
           "price": 969.73,
           "inStock": true,
-          "checkedAt": "2026-12-26T08:32:15-03:00",
-          "note": "market price via tcgprices.app em 26/12/2026 (preços conferidos em 2026-12-26; TCGplayer market Holofoil US$ 969,73; menor anúncio US$ 969,73 (Holofoil); 7 dias -2.8%, 30 dias -7.4%; lojas em estoque na comparação: 0)"
+          "checkedAt": "2026-12-27T08:20:17-03:00",
+          "note": "market price via tcgprices.app em 27/12/2026 (preços conferidos em 2026-12-27; cotação de 2026-12-27); TCGplayer market Holofoil US$ 969,73; menor anúncio US$ 969,73 (Holofoil); 7 dias -2.8%, 30 dias -7.4%; lojas em estoque na comparação: 0; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -2141,6 +2286,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-26",
+          "bestUS": 969.73,
+          "bestBR": null
+        },
+        {
+          "date": "2026-12-27",
           "bestUS": 969.73,
           "bestBR": null
         }
