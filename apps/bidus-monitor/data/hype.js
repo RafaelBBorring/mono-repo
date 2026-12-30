@@ -1,12 +1,12 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.hype = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:23:00-03:00",
+  "updatedAt": "2026-12-30T20:23:30.304-03:00",
   "games": {
     "lorcana": {
       "hypeScore": 4,
-      "global": "Em dezembro/2026 Disney Lorcana está no auge competitivo e em transição de modelo de produto. Na D23 (ago/2026) a Ravensburger anunciou mais de 2,8 bilhões de cartas vendidas, sets planejados até 2029 e um jogo digital em desenvolvimento.\nA temporada 2025-26 fechou com o North America Championship (Anaheim, 136 jogadores, campeão Dillon LeDuc com Amber/Amethyst), o Europe Championship (Disneyland Paris, ~200 classificados após LCQ de ~1.000; campeão Wojciech Złomek com Amber/Emerald aggro) e o World Championship em Aulani (4-6/dez/2026, 38 jogadores, formatos Core, Infinity e Super Sealed), vencido por Jacob Frank (Áustria) com Amber/Emerald 'Songs Control', invicto no Core.\nO Lorcana Challenge London (13-15/nov) reuniu 1.633 jogadores em 18 rodadas (campeão Kurt Speiss com Amber/Sapphire Detectives). O Challenge de Tampa (18-20/dez), primeiro da Season of Villainy na América do Norte, reuniu 1.515 jogadores: o campeão Jared Shorter entrou no Top 8 como 6º seed (12-2-1); Amber/Emerald foi o par de tinta mais jogado no Main Event 2 (52,6% de win rate no Day 1, 8 classificados), Amber/Sapphire liderou o swiss do Main Event 1 e o vice do Main Event 2 (RHS_Justice) jogou Amber/Emerald Circle of Life com 19 músicas (fontes: posts da comunidade; o recap oficial e a lista do campeão não foram localizados em 23/dez).\nMeta Core (InkDecks, 15/dez/2026): Emerald/Steel Evasive 15,8%, Amber/Emerald Circle 14,4% e Amber/Sapphire Detectives 12,3% no Tier 1; Grandmother Willow – Ancient Advisor está em 100% dos decks, Malicious, Mean, and Scary em 95,1% e Max Goof – Karaoke Star (Hyperia City) em 74%.\nSet atual: Hyperia City (14, estreia de Coco e dos ink drops). Core legal = sets 9 a 14 (Fabled a Hyperia City). Banidos (lista oficial de 3/nov/2026, sem mudança em dezembro): My Adventure Book (Core), Hiram Flaversham – Toymaker (Infinity) e Bend to My Will (Format Coconut).\nSelado (Lorcana Compare e tcgprices.app, 23/dez/2026): Fabled (set 9, legal no Core e esgotado) é a grande procura: box a US$ 804 no market da TCGplayer, US$ 800 na loja mais barata em estoque e R$ 4.500 no marketplace MYP no Brasil. Hyperia City, o set mais novo, segue abaixo do MSRP (US$ 128 no market, US$ 119,99 em loja; MSRP US$ 143,76) e no Brasil a partir de R$ 729 (MYP) ou R$ 1.149,90 na CHQ. Whispers in the Well (US$ 220), Winterspell (US$ 225; Buy It Now a US$ 199,99) e Wilds Unknown (US$ 197) completam os boxes Core.\nInto the Inkdark (Set 15): a página oficial confirma pré-lançamento em 5/fev e lançamento em 12/fev/2027, com o primeiro Collector Booster (US$ 34,99 o pack; display de 12) e a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo, legais só em Infinity); as duas primeiras reveladas são Maleficent – Biding Her Time e The Evil Queen. O display está em pré-venda a US$ 1.254 na TCGplayer (−62,7% em 30 dias) e a box já tem pré-venda pelo MSRP (US$ 143,76 na Minted TCG; market US$ 187). Parte da comunidade vê uma 'corrida de raridade' indevida para um jogo familiar, e lojistas relatam queda de frequência após a criação dos tiers de loja Welcome/Standard/Legendary e cortes de alocação.\nCosmic Quest (Set 16) segue sem data exata ('Coming Q2 2027'): diner alienígena, recife celeste e estação espacial, com Leroy, WALL-E e EVE confirmados; sem preços ou embalagens.",
-      "brasil": "O Brasil entrou no circuito oficial em 2026. A Copag é distribuidora exclusiva e operadora local (lançamento na CCXP25, dez/2025) e importa o jogo em inglês; o gerente de categoria TCG da Copag, Edgar Shinagawa, disse em ago/2026 que a procura 'tem superado as expectativas' e que a empresa trabalha para viabilizar uma versão em português no futuro.\nOrganized play oficial: dois Disney Lorcana Challenge no Clube Esperia (São Paulo) — abril (25-26, cerca de 440-450 jogadores, campeão Zan Syed/EUA com Amber/Emerald Dogs) e julho (4-5, 380-450 inscritos, campeão Chris Oyola/EUA) — e o primeiro DLC Championship Brazil (19/set, 34 classificados, 6 rodadas suíças + top 8), vencido por Frank Karsten com Emerald/Steel 'Ducktectives'.\nBruno Arruda (5º lugar, Amber/Amethyst 'Yurple') garantiu o primeiro 'Golden Mickey' do Brasil. Credencial de competidor R$ 150, visitante R$ 30, side events R$ 70-210, média de 900-1.000 visitantes por fim de semana e transmissão em português no Twitch/YouTube da Copag.\nPara a temporada 2026-27 (Season of Villainy) não há Challenge na América do Sul, e CCQs/Local Qualifiers existem só na América do Norte e Europa; o caminho local é Weekly Play, Prerelease e Set Championship em loja, mais o Circuito LigaLorcana, com final na LigaFest (12-13/dez, Frei Caneca, SP, entrada grátis, mais de R$ 250 mil em prêmios).\nPreços: booster R$ 28-45 e box R$ 900-1.000 (reportagem GZH, ago/2026). Em 23/dez/2026 o marketplace MYP listava box de Hyperia City a partir de R$ 729 (5 un.), Winterspell a R$ 1.190, Whispers in the Well a R$ 890, Wilds Unknown a R$ 1.180, Attack of the Vine! a R$ 999,90 e Fabled a R$ 4.500; lojas como CHQ (Hyperia City a R$ 1.149,90), MetaCards (R$ 1.299,90) e Canal40 (R$ 1.399,99) também têm box em estoque, e o Starter 2 jogadores de Hyperia City aparece a R$ 169,90 na CHQ e a R$ 169,99 em marketplace (Wilds Unknown).\nLojista de Porto Alegre (Ilusões Industriais) afirma que Lorcana já fatura mais que Yu-Gi-Oh! e Magic e 'só não é mais por falta do produto'.\nReclamações: falta de produto e cotas regionais desiguais (reclamação no Reclame Aqui, ago/2026, contra loja que estocaria caixas de Fabled enquanto outras 'mal recebem 4 caixas'), preços altos de revendedores (a Copag não fixa preço de revenda), ausência de edição em português e atraso de produto e de 'mileage' competitivo dos brasileiros frente a EUA e Europa.",
+      "global": "Em dezembro/2026 Disney Lorcana está no auge competitivo e em transição de modelo de produto. Na D23 (ago/2026) a Ravensburger anunciou mais de 2,8 bilhões de cartas vendidas, sets planejados até 2029 e um jogo digital em desenvolvimento.\nA temporada 2025-26 fechou com o North America Championship (Anaheim, 136 jogadores, campeão Dillon LeDuc com Amber/Amethyst), o Europe Championship (Disneyland Paris, ~200 classificados após LCQ de ~1.000; campeão Wojciech Złomek com Amber/Emerald aggro) e o World Championship em Aulani (4-6/dez/2026, 38 jogadores, formatos Core, Infinity e Super Sealed), vencido por Jacob Frank (Áustria) com Amber/Emerald 'Songs Control', invicto no Core.\nO Lorcana Challenge London (13-15/nov) reuniu 1.633 jogadores em 18 rodadas (campeão Kurt Speiss com Amber/Sapphire Detectives). O Challenge de Tampa (18-20/dez), primeiro da Season of Villainy na América do Norte, reuniu 1.515 jogadores: o campeão Jared Shorter entrou no Top 8 como 6º seed (12-2-1); Amber/Emerald foi o par de tinta mais jogado no Main Event 2 (52,6% de win rate no Day 1, 8 classificados), Amber/Sapphire liderou o swiss do Main Event 1 e o vice do Main Event 2 (RHS_Justice) jogou Amber/Emerald Circle of Life com 19 músicas (fontes: posts da comunidade; o recap oficial e a lista do campeão não foram localizados em 23/dez).\nMeta Core (InkDecks, 15/dez/2026): Emerald/Steel Evasive 15,8%, Amber/Emerald Circle 14,4% e Amber/Sapphire Detectives 12,3% no Tier 1; Grandmother Willow – Ancient Advisor está em 100% dos decks, Malicious, Mean, and Scary em 95,1% e Max Goof – Karaoke Star (Hyperia City) em 74%.\nSet atual: Hyperia City (14, estreia de Coco e dos ink drops). Core legal = sets 9 a 14 (Fabled a Hyperia City). Banidos (lista oficial de 3/nov/2026, sem mudança em dezembro): My Adventure Book (Core), Hiram Flaversham – Toymaker (Infinity) e Bend to My Will (Format Coconut).\nSelado (Lorcana Compare e tcgprices.app, 30/dez/2026): Fabled (set 9, legal no Core e esgotado) é a grande procura: box a US$ 805 no market da TCGplayer, US$ 800 na loja mais barata em estoque e R$ 4.500 no marketplace MYP no Brasil. Hyperia City, o set mais novo, segue abaixo do MSRP (US$ 127 no market, US$ 120 em loja; MSRP US$ 143,76) e no Brasil a partir de R$ 729 (MYP) ou R$ 1.149,90 na CHQ. Whispers in the Well (US$ 220), Winterspell (US$ 217; Buy It Now a US$ 220) e Wilds Unknown (US$ 190) completam os boxes Core.\nInto the Inkdark (Set 15): a página oficial confirma pré-lançamento em 5/fev e lançamento em 12/fev/2027, com o primeiro Collector Booster (US$ 34,99 o pack; display de 12) e a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo, legais só em Infinity); as duas primeiras reveladas são Maleficent – Biding Her Time e The Evil Queen. O display está em pré-venda a US$ 1.166 na TCGplayer (−12% em 30 dias; MSRP de US$ 419,88 o display de 12 packs, segundo lojas) e a box já tem pré-venda pelo MSRP (US$ 143,76 na Minted TCG; market US$ 177, −38% em 30 dias); o Trove aparece em pré-venda a US$ 79,99 (Collection Realm) e com market de US$ 92 na TCGplayer (30/dez). Challenge '26–'27 (página oficial): depois de Milwaukee (19–21/fev, Baird Center, dois main events), vêm Las Vegas (9–11/abr), Portland (18–20/jun) e Toronto (16–18/jul/2027), com divisão juvenil (8–12 e 13–17) e Local Qualifiers via Set Championship em loja; a rotação que tira os sets 9 a 12 do Core é esperada para meados de 2027 (fonte secundária). Parte da comunidade vê uma 'corrida de raridade' indevida para um jogo familiar, e lojistas relatam queda de frequência após a criação dos tiers de loja Welcome/Standard/Legendary e cortes de alocação.\nCosmic Quest (Set 16) segue sem data exata ('Coming Q2 2027'): diner alienígena, recife celeste e estação espacial, com Leroy, WALL-E e EVE confirmados; sem preços ou embalagens.",
+      "brasil": "O Brasil entrou no circuito oficial em 2026. A Copag é distribuidora exclusiva e operadora local (lançamento na CCXP25, dez/2025) e importa o jogo em inglês; o gerente de categoria TCG da Copag, Edgar Shinagawa, disse em ago/2026 que a procura 'tem superado as expectativas' e que a empresa trabalha para viabilizar uma versão em português no futuro.\nOrganized play oficial: dois Disney Lorcana Challenge no Clube Esperia (São Paulo) — abril (25-26, cerca de 440-450 jogadores, campeão Zan Syed/EUA com Amber/Emerald Dogs) e julho (4-5, 380-450 inscritos, campeão Chris Oyola/EUA) — e o primeiro DLC Championship Brazil (19/set, 34 classificados, 6 rodadas suíças + top 8), vencido por Frank Karsten com Emerald/Steel 'Ducktectives'.\nBruno Arruda (5º lugar, Amber/Amethyst 'Yurple') garantiu o primeiro 'Golden Mickey' do Brasil. Credencial de competidor R$ 150, visitante R$ 30, side events R$ 70-210, média de 900-1.000 visitantes por fim de semana e transmissão em português no Twitch/YouTube da Copag.\nPara a temporada 2026-27 (Season of Villainy) não há Challenge na América do Sul, e CCQs/Local Qualifiers existem só na América do Norte e Europa; o caminho local é Weekly Play, Prerelease e Set Championship em loja, mais o Circuito LigaLorcana, com final na LigaFest (12-13/dez, Frei Caneca, SP, entrada grátis, mais de R$ 250 mil em prêmios).\nPreços: booster R$ 28-45 e box R$ 900-1.000 (reportagem GZH, ago/2026). Em 30/dez/2026 o marketplace MYP listava box de Hyperia City a partir de R$ 729 (1 un. na oferta mais barata), Winterspell a R$ 1.190, Whispers in the Well a R$ 890, Wilds Unknown a R$ 1.180, Attack of the Vine! a R$ 999,90 e Fabled a R$ 4.500; lojas como CHQ (Hyperia City a R$ 1.149,90), MetaCards (R$ 1.299,90) e Canal40 (R$ 1.399,99, 6 un.) também têm box em estoque, e o Starter 2 jogadores de Hyperia City aparece a R$ 219,90 no MYP e a R$ 249,90 na CHQ. O Collection Starter Set de Fabled apareceu na MetaCards a R$ 1.199,90 (30/dez) e a Epic One (lorcana.com.br) trocou de plataforma e está sem produtos à venda.\nLojista de Porto Alegre (Ilusões Industriais) afirma que Lorcana já fatura mais que Yu-Gi-Oh! e Magic e 'só não é mais por falta do produto'.\nReclamações: falta de produto e cotas regionais desiguais (reclamação no Reclame Aqui, ago/2026, contra loja que estocaria caixas de Fabled enquanto outras 'mal recebem 4 caixas'), preços altos de revendedores (a Copag não fixa preço de revenda), ausência de edição em português e atraso de produto e de 'mileage' competitivo dos brasileiros frente a EUA e Europa.",
       "sources": [
         {
           "label": "Disney Lorcana (oficial) — 2026 World Championship Recap (7/dez/2026)",
@@ -147,12 +147,28 @@ window.__BIDUS__.hype = {
         {
           "label": "Facebook (comunidade Lorcana) — campeão do DLC Tampa",
           "url": "https://www.facebook.com/groups/312903997941983/posts/1223308510234856/"
+        },
+        {
+          "label": "Disney Lorcana (oficial) — Lorcana Challenge '26–'27 (calendário, formato, divisão juvenil, Local Qualifiers)",
+          "url": "https://disneylorcana.com/en-US/play/lorcana-challenge"
+        },
+        {
+          "label": "Pastimes — Disney Lorcana Challenge Milwaukee 2027 (Baird Center, dois main events)",
+          "url": "https://pastimesevents.com/dlcmke27"
+        },
+        {
+          "label": "Lorcana Player — Into the Inkdark Collector Booster (MSRP US$ 34,99/pack; fonte secundária)",
+          "url": "https://lorcanaplayer.com/product/into-the-inkdark-collector-booster-box"
+        },
+        {
+          "label": "Tap Draw Roll — Lorcana rotation: sets 9–12 saem do Core em meados de 2027 (fonte secundária)",
+          "url": "https://tapdrawroll.com/lorcana-rotation-ban-list"
         }
       ]
     },
     "union-arena": {
       "hypeScore": 3,
-      "global": "Em dezembro/2026 Union Arena (Bandai) cresce em preço de selado e em structured play, mas convive com problemas crônicos de distribuição e uma base de jogadores locais ainda pequena.\nForam 19 sets em inglês lançados em 2026 (último: My Hero Academia Special Booster UE25BT, 11/dez, com release event de 11 a 17/dez e um Rare Battle 3on3 dedicado adicionado ao site oficial em 18/dez) e o calendário EN vai até jul/2027: Gurren Lagann UE26BT (pré-lançamento 15/jan, lançamento 22/jan), Umamusume Starter Deck (5/fev) e booster (12/fev), D.Gray-man (19/mar), Madoka Magica (30/abr), Mushoku Tensei (21/mai), Arknights (11 e 18/jun) e o recém-anunciado One Punch Man Vol.2 UEX09BT (16/jul/2027, adicionado ao site oficial em 18/dez/2026, ainda sem card list). MSRP: US$ 4,99 por pack de 12 cartas; box de 16 packs = US$ 79,84.\nMercado secundário (TCGplayer via tcgprices.app, 23/dez/2026): Kagurabachi é o box mais caro (US$ 491,76 de market; menor anúncio US$ 571,90 e loja a US$ 550), seguido por Demon Slayer (US$ 322,05; menor anúncio US$ 370), Black Clover (US$ 263,94), Solo Leveling 1ª edição (US$ 225,33), Jujutsu Kaisen Vol.2 (US$ 191,55; loja a US$ 169,99), Bleach Vol.2 (US$ 188,67) e Vol.1 (US$ 186,47). Em 15/out/2026, 27 dos 30 boxes em inglês estavam acima do MSRP e os 15 boxes com um ano de vida subiram em média 2,2x (Jujutsu Kaisen Vol.2 de US$ 31,66 para US$ 165,53).\nPorém o mercado esfriou em parte: o box de MHA, lançado em 11/dez, já está abaixo do MSRP (US$ 73,05 de market, 14 lojas em estoque, menor anúncio US$ 69,76 — queda de 74% em 30 dias desde o presale), a 2ª edição de Solo Leveling caiu para US$ 118,48 (−35% em 30 dias; menor anúncio US$ 99,93, 5 lojas em estoque) e o display de Bleach Vol.3 está a US$ 115,64 (MSRP US$ 79,84). Chainsaw Man (US$ 143,58) e Sakamoto Days seguem abaixo da semana de lançamento.\nMeta (Regionais 26-27 da Bandai; página 'Top-Placing Decks' atualizada em 18/dez/2026, 7 eventos, 28 top-4): Solo Leveling Purple venceu 5 dos 7 e tem 7 dos 28 lugares; Evangelion Yellow 6, Sakamoto Days Yellow 5, Kagurabachi 4, Rurouni Kenshin 3. Restrições na América do Norte (página oficial, última atualização em 19/out/2026, sem mudança em dezembro): Monarch's Domain em 2 cópias desde 1º/nov/2026, Asuka Shikinami Langley (EVA-1-051) e Spear of Gaius (EVA-1-063) em 1 cópia; na Asia-EN (1º/out/2026) Kuroiro Suisei e Roxy estão em 1 e EVA-1-105 Evangelion Unit-00 em 2. A Bandai diz revisar a lista a cada ~6 meses, sem data para a próxima; criadores como ProDMJoey chamaram o limite de Monarch's Domain de 'tapinha'.\nAnime (Jump Festa 2027, 19–20/dez/2026): Jujutsu Kaisen Season 4 (Culling Game Part 2) ganhou janela — outubro de 2027 no Japão, com primeiro trailer; Chainsaw Man Season 2 (Assassins Arc) foi confirmada para o verão de 2027 na TV japonesa (terceiro teaser da MAPPA em 20/dez); Demon Slayer: Infinity Castle Part 2 seguiu sem data. No winter 2027, as estreias das franquias com set são One-Punch Man Season 3 Part 2 (9/jan) e Sakamoto Days Season 2 (18/jan).\nOrganized play: Regionais Wave 1 (abr-jul) e Wave 2 (ago-dez), North America Finals em Orlando (7-8/jan/2027), primeiro campeonato nacional na Bandai Card Games Fest em Las Vegas, Store Tournament 2027 Vol.1 (1/jan–31/mar, com Gurren Lagann como brinde) e, na Ásia, o Championship 26-27 com UniAri Festival em Aichi (16/jan), Japan Final (28/fev) e Grand Final em 12/mar/2027, além da BANDAI CARD GAMES Fest em Kuala Lumpur, Singapura, Bangkok, Manila e Jacarta.\nCartas de quatro dígitos (FoilKraken e tcgprices.app, 23/dez/2026): Sung Jinwoo SR*** US$ 4.598,55; Evangelion Test Type-01 serializada US$ 3.400; Makima SR*** US$ 2.637,57; Reze SR*** US$ 2.225; Ichigo Kurosaki SR*** US$ 2.000; Chihiro Rokuhira Regionals US$ 1.999,99 — todas repousam em pouquíssimas vendas, enquanto o Sung Jinwoo SR comum está a US$ 14,70.\nQueixas recorrentes no r/Union_Arena_TCG: alocações baixas, scalpers e bots ('zero inventory anywhere physical'), lojas sem produto para release events, quase nenhum reprint (só Solo Leveling teve 2ª edição), Reino Unido sem licença de distribuição e threads periódicas 'is the game dying'. Elogios: regras simples, partidas rápidas, decks competitivos baratos (Shadow Army ~US$ 130; maioria das cartas abaixo de US$ 1) e o apelo dos IPs de anime.",
+      "global": "Em dezembro/2026 Union Arena (Bandai) cresce em preço de selado e em structured play, mas convive com problemas crônicos de distribuição e uma base de jogadores locais ainda pequena.\nForam 19 sets em inglês lançados em 2026 (último: My Hero Academia Special Booster UE25BT, 11/dez, com release event de 11 a 17/dez e um Rare Battle 3on3 dedicado adicionado ao site oficial em 18/dez) e o calendário EN vai até jul/2027: Gurren Lagann UE26BT (pré-lançamento 15/jan, lançamento 22/jan), Umamusume Starter Deck (5/fev) e booster (12/fev), D.Gray-man (19/mar), Madoka Magica (30/abr), Mushoku Tensei (21/mai), Arknights (11 e 18/jun) e o recém-anunciado One Punch Man Vol.2 UEX09BT (16/jul/2027, adicionado ao site oficial em 18/dez/2026, ainda sem card list). MSRP: US$ 4,99 por pack de 12 cartas; box de 16 packs = US$ 79,84.\nMercado secundário (TCGplayer via tcgprices.app, 30/dez/2026): Kagurabachi é o box mais caro (US$ 491,76 de market; menor anúncio US$ 571,79 e loja a US$ 550), seguido por Demon Slayer (US$ 329,93; menor anúncio US$ 379,99), Black Clover (US$ 279,82), Solo Leveling 1ª edição (US$ 221,74), Jujutsu Kaisen Vol.2 (US$ 188,48; loja a US$ 176,76), Bleach Vol.2 (US$ 187,07) e Vol.1 (US$ 185,27). Em 15/out/2026, 27 dos 30 boxes em inglês estavam acima do MSRP e os 15 boxes com um ano de vida subiram em média 2,2x (Jujutsu Kaisen Vol.2 de US$ 31,66 para US$ 165,53).\nPorém o mercado esfriou em parte: o box de MHA, lançado em 11/dez, já está abaixo do MSRP (US$ 72,82 de market, 10 lojas em estoque, menor anúncio US$ 69,76 — queda de 72% em 30 dias desde o presale), a 2ª edição de Solo Leveling caiu para US$ 111,23 (−42% em 30 dias; menor anúncio US$ 119,90, 2 lojas em estoque) e o display de Bleach Vol.3 está a US$ 113,03 (MSRP US$ 79,84). Chainsaw Man (US$ 142,96) e Sakamoto Days seguem abaixo da semana de lançamento.\nMeta (Regionais 26-27 da Bandai; página 'Top-Placing Decks' atualizada em 18/dez/2026, 7 eventos, 28 top-4): Solo Leveling Purple venceu 5 dos 7 e tem 7 dos 28 lugares; Evangelion Yellow 6, Sakamoto Days Yellow 5, Kagurabachi 4, Rurouni Kenshin 3. Restrições na América do Norte (página oficial, última atualização em 19/out/2026, sem mudança em dezembro): Monarch's Domain em 2 cópias desde 1º/nov/2026, Asuka Shikinami Langley (EVA-1-051) e Spear of Gaius (EVA-1-063) em 1 cópia; na Asia-EN (1º/out/2026) Kuroiro Suisei e Roxy estão em 1 e EVA-1-105 Evangelion Unit-00 em 2. A Bandai diz revisar a lista a cada ~6 meses, sem data para a próxima; criadores como ProDMJoey chamaram o limite de Monarch's Domain de 'tapinha'.\nAnime (Jump Festa 2027, 19–20/dez/2026): Jujutsu Kaisen Season 4 (Culling Game Part 2) ganhou janela — outubro de 2027 no Japão, com primeiro trailer; Chainsaw Man Season 2 (Assassins Arc) foi confirmada para o verão de 2027 na TV japonesa (terceiro teaser da MAPPA em 20/dez); Demon Slayer: Infinity Castle Part 2 seguiu sem data. No winter 2027, as estreias das franquias com set são One-Punch Man Season 3 Part 2 (9/jan) e Sakamoto Days Season 2 (18/jan).\nOrganized play: Regionais Wave 1 (abr-jul) e Wave 2 (ago-dez), North America Finals em Orlando (7-8/jan/2027, no Orange County Convention Center, dentro do BANDAI CARD GAMES Fest 26-27 de 7–10/jan; só convidados), primeiro campeonato nacional na Bandai Card Games Fest em Las Vegas, Store Tournament 2027 Vol.1 (1/jan–31/mar, com Gurren Lagann como brinde) e, na Ásia, o Championship 26-27 com UniAri Festival em Aichi (16/jan), Japan Final (28/fev) e Grand Final em 12/mar/2027, além da BANDAI CARD GAMES Fest em Kuala Lumpur, Singapura, Bangkok, Manila e Jacarta.\nCartas de quatro dígitos (tcgprices.app, 30/dez/2026): Sung Jinwoo SR*** US$ 4.598,55; Evangelion Test Type-01 serializada US$ 3.400; Makima SR*** US$ 2.637,57; Reze SR*** US$ 2.225; Ichigo Kurosaki SR*** US$ 2.000; Chihiro Rokuhira Regionals US$ 1.999,99 — todas repousam em pouquíssimas vendas, enquanto o Sung Jinwoo SR comum caiu para US$ 11,75 (−31% em 30 dias). No Japão, fonte secundária (dayonetcg.com) lista 9 cartas restritas e nenhuma banida — não confirmado na página oficial JP.\nQueixas recorrentes no r/Union_Arena_TCG: alocações baixas, scalpers e bots ('zero inventory anywhere physical'), lojas sem produto para release events, quase nenhum reprint (só Solo Leveling teve 2ª edição), Reino Unido sem licença de distribuição e threads periódicas 'is the game dying'. Elogios: regras simples, partidas rápidas, decks competitivos baratos (Shadow Army ~US$ 130; maioria das cartas abaixo de US$ 1) e o apelo dos IPs de anime.",
       "brasil": "Union Arena não tem distribuição oficial no Brasil: a página oficial da Bandai sobre uso de cartas por região lista a versão em inglês apenas para EUA e Canadá e a japonesa para Japão e países asiáticos; o Brasil não aparece, e não existe edição em português (idiomas oficiais: japonês, inglês e chinês simplificado).\nO produto chega por importação independente: Mercado Livre (box UA28BT japonês com 16 packs a R$ 92,81 pela loja oficial nocnoc USA), Amazon.com.br (One Punch Man Booster Box em até 10x de R$ 107,44, cerca de R$ 1.074), Carrefour e Collectors Emporium (box Attack on Titan Vol.2 a R$ 1.021, esgotado).\nO marketplace brasileiro MYP Cards tem vendedores em SP, PR, CE e GO, com cartas promo de R$ 20-40 e decks prontos de R$ 200 (SAO Starter) a R$ 2.500 (Red Kenshin) — indício de uma cena de jogo caseiro pequena, com alguns decks competitivos montados.\nO site brasileiro TCGPreço indexa 7.610 cartas em 83 coleções (Índice Union Arena 943,8) e mostra o interesse colecionador concentrado em Kagurabachi (coleção UE16BT avaliada em R$ 208 mil em referência; Chihiro Rokuhira serializada R$ 162 mil), Solo Leveling (Sung Jinwoo SR*** R$ 26,6 mil), Jujutsu Kaisen (Sukuna SR*** R$ 57,8 mil) e My Hero Academia (Izuku Midoriya SR*** R$ 17,3 mil); o próprio site avisa que são valores de referência, não preço de loja brasileira.\nA Akagami se anunciou em jan/2025 como a primeira loja do Brasil a trazer Union Arena; há unboxings brasileiros no YouTube ('Sword Art Online no Union Arena TCG! (Vale a pena?)', 'Unboxing e overview direto do Japão') e um guia brasileiro (Otaku Shelf) sobre escolher japonês ou inglês, reforçando que a compra é guiada por coleção de personagens, não por torneio.\nNão há torneios oficiais da Bandai no Brasil: o Championship 26-27 usa configuração regional 'Region 2' na Ásia e circuito próprio na América do Norte; o MYP Cards cobre esse calendário em português.\nSentimento: maioria indiferente/cética; nicho animado de colecionadores de anime (Kagurabachi, Solo Leveling, Jujutsu Kaisen e Chainsaw Man são fortes no Brasil); compra mais para colecionar do que para jogar; preço percebido como alto por causa de importação e câmbio.",
       "sources": [
         {
@@ -322,6 +338,14 @@ window.__BIDUS__.hype = {
         {
           "label": "Garema — Union Arena meta e calendário competitivo JP (UniAri Festival, Japan Final)",
           "url": "https://garema.jp/news/union-arena-meta-environment/"
+        },
+        {
+          "label": "Wikipedia — 2027 in anime (Jujutsu Kaisen S4 out/2027; Sakamoto Days S2 19/jan)",
+          "url": "https://en.wikipedia.org/wiki/2027_in_anime"
+        },
+        {
+          "label": "DayoNet TCG — Union Arena ban/restriction list JP (fonte secundária)",
+          "url": "https://dayonetcg.com/union-arena/ban-list"
         }
       ]
     }
@@ -386,7 +410,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-into-the-inkdark-collector-booster-display",
-      "why": "Primeiro Collector Booster de Lorcana (pré-release 5/fev/2027, lançamento 12/fev/2027): 12 cartas foil a US$ 34,99 o pack, display de 12 a US$ 420, só em inglês e limitado a lojas Ravensburger Play Hub, loja Ravensburger e Disney. Traz a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo, legais só em Infinity). Display em pré-venda a US$ 1.254 na TCGplayer (−62,7% em 30 dias); threads no Reddit discutem se Hyperia City virou 'placeholder' enquanto colecionadores guardam dinheiro para este produto.",
+      "why": "Primeiro Collector Booster de Lorcana (pré-release 5/fev/2027, lançamento 12/fev/2027): 12 cartas foil a US$ 34,99 o pack, display de 12 a US$ 420, só em inglês e limitado a lojas Ravensburger Play Hub, loja Ravensburger e Disney. Traz a raridade serializada Illustrious (6 cartas × 23 cópias = 138 no mundo, legais só em Infinity). Display em pré-venda a US$ 1.166 na TCGplayer (−12% em 30 dias; MSRP US$ 419,88 segundo lojas); threads no Reddit discutem se Hyperia City virou 'placeholder' enquanto colecionadores guardam dinheiro para este produto.",
       "score": 5,
       "sources": [
         {
@@ -418,7 +442,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue16bt",
-      "why": "Box mais caro de Union Arena: US$ 491,76 (pack US$ 31,58) e maior valor de set do jogo segundo TCGIndex (US$ 8.477 no set, R$ 208 mil em referência no TCGPreço BR). Chihiro Rokuhira SR** a US$ 1.266 (22 vendas no ano) e a versão Regionals 26-27 a US$ 2.250; 4 lugares de top-4 nos Regionais (deck Red Kagurabachi). Procurado para colecionar e para jogar.",
+      "why": "Box mais caro de Union Arena: US$ 491,76 (pack US$ 31,58) e maior valor de set do jogo segundo TCGIndex (US$ 8.477 no set, R$ 208 mil em referência no TCGPreço BR). Chihiro Rokuhira SR** a US$ 2.198,75 e a versão Regionals 26-27 a US$ 1.999,99; 4 lugares de top-4 nos Regionais (deck Red Kagurabachi). Procurado para colecionar e para jogar.",
       "score": 5,
       "sources": [
         {
@@ -446,7 +470,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue17bt",
-      "why": "Deck Purple Shadow Army venceu 5 dos 7 Regionais 26-27 e tem 7 dos 28 top-4; Sung Jinwoo SR (SLG-1-022) é a carta mais negociada do jogo (US$ 28,15; 2.541 vendas no ano) e a SR*** chega a US$ 2.500. Box 1ª edição a US$ 225,33 e 2ª edição a US$ 118,48 (−35% em 30 dias; menor anúncio US$ 99,93) — único set com 2ª edição (sem serializadas). Monarch's Domain limitada a 2 desde 1º/nov/2026. Queixas de scalpers e alocações mínimas ('release event com 5 jogadores').",
+      "why": "Deck Purple Shadow Army venceu 5 dos 7 Regionais 26-27 e tem 7 dos 28 top-4; Sung Jinwoo SR (SLG-1-022) é a carta mais negociada do jogo (US$ 11,75 em 30/dez, −31% em 30 dias) e a SR*** está a US$ 4.598,55. Box 1ª edição a US$ 221,74 e 2ª edição a US$ 111,23 (−42% em 30 dias; menor anúncio US$ 119,90) — único set com 2ª edição (sem serializadas). Monarch's Domain limitada a 2 desde 1º/nov/2026. Queixas de scalpers e alocações mínimas ('release event com 5 jogadores').",
       "score": 5,
       "sources": [
         {
@@ -478,7 +502,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue05bt",
-      "why": "Box a US$ 322,05 (0% em 30 dias; menor anúncio US$ 370) e o case mais caro do jogo (US$ 3.500). O Jump Festa (20/dez/2026) não trouxe data para Infinity Castle Part 2, o gatilho aguardado. Tanjiro Kamado SR*** a US$ 2.200 (8 vendas). Set antigo (jan/2025), sem reprint, com apelo de colecionador do maior IP de anime — compra dominantemente para colecionar.",
+      "why": "Box a US$ 329,93 (+8,6% em 30 dias; menor anúncio US$ 379,99) e o case mais caro do jogo (US$ 3.500). O Jump Festa (20/dez/2026) não trouxe data para Infinity Castle Part 2, o gatilho aguardado. Tanjiro Kamado SR*** a US$ 2.200 (8 vendas). Set antigo (jan/2025), sem reprint, com apelo de colecionador do maior IP de anime — compra dominantemente para colecionar.",
       "score": 4,
       "sources": [
         {
@@ -542,7 +566,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-winterspell-bb",
-      "why": "Boxes Core legais e já escassos: US$ 225 e US$ 197 (Winterspell com Buy It Now a US$ 199,99). Na Polônia, os boxes já custavam 70% e 84% acima do dia de lançamento em out/2026. Winterspell abastece o deck nº 1 (Emerald/Steel Evasive: Hades – Looking for a Deal 86%, Demona – Scourge of the Wyvern Clan 70%, Cheshire Cat – Inexplicable 69%); Wilds Unknown tem o Best Buddies Bundle da Costco (US$ 68,88; R$ 1.701 importado em loja BR).",
+      "why": "Boxes Core legais e já escassos: US$ 217 e US$ 190 (Winterspell com Buy It Now a US$ 220; −4% e −13% em 30 dias, respectivamente). Na Polônia, os boxes já custavam 70% e 84% acima do dia de lançamento em out/2026. Winterspell abastece o deck nº 1 (Emerald/Steel Evasive: Hades – Looking for a Deal 86%, Demona – Scourge of the Wyvern Clan 70%, Cheshire Cat – Inexplicable 69%); Wilds Unknown tem o Best Buddies Bundle da Costco (US$ 68,88; R$ 1.701 importado em loja BR).",
       "score": 4,
       "sources": [
         {
@@ -570,7 +594,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-hyperia-city-sd-2player",
-      "why": "Produto de entrada do set atual: R$ 169,90 na CHQ (e R$ 169,99 no marketplace MYP para o de Wilds Unknown) e US$ 16,03 de market nos EUA (MSRP US$ 29,99); case caiu 18% em 30 dias no TCGIndex, sinal de boa disponibilidade. Procurado por iniciantes e pelo público familiar que os eventos brasileiros (Learn to Play, espaço de troca) atraíram.",
+      "why": "Produto de entrada do set atual: R$ 219,90 no marketplace MYP (R$ 249,90 na CHQ; o de Wilds Unknown a R$ 169,99 no MYP) e US$ 15,08 de market nos EUA (MSRP US$ 29,99; −17% em 30 dias), sinal de boa disponibilidade. Procurado por iniciantes e pelo público familiar que os eventos brasileiros (Learn to Play, espaço de troca) atraíram.",
       "score": 4,
       "sources": [
         {
@@ -598,7 +622,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-the-first-chapter-bb",
-      "why": "Set 1 (2023), fora do Core mas legal em Infinity e item de coleção: box a US$ 417,77 (Buy It Now a US$ 378,65) e case US$ 2.385. No Brasil, a box aparece a R$ 4.499,90 (1 un.) no marketplace MYP.",
+      "why": "Set 1 (2023), fora do Core mas legal em Infinity e item de coleção: box a US$ 407,27 (Buy It Now a US$ 399,99) e case US$ 2.385. No Brasil, a box aparece a R$ 4.499,90 (1 un.) no marketplace MYP.",
       "score": 4,
       "sources": [
         {
@@ -618,7 +642,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue22bt",
-      "why": "Maior valor de set por cartas no TCGIndex (US$ 10.644): Makima SR*** US$ 2.637,57 e Reze SR*** US$ 2.225; box a US$ 143,58, abaixo do preço da semana de lançamento (US$ 180,52) — a febre de lançamento (jul/2026) arrefeceu, mas a Season 2 do anime (Assassins Arc, a história da Reze) foi confirmada para o verão de 2027 na Jump Festa (20/dez/2026): janela de compra antes da onda, com demanda de colecionador das SR***.",
+      "why": "Maior valor de set por cartas no TCGIndex (US$ 10.644): Makima SR*** US$ 2.637,57 e Reze SR*** US$ 2.225; box a US$ 142,96 (−4% em 30 dias), abaixo do preço da semana de lançamento (US$ 180,52) — a febre de lançamento (jul/2026) arrefeceu, mas a Season 2 do anime (Assassins Arc, a história da Reze) foi confirmada para o verão de 2027 na Jump Festa (20/dez/2026): janela de compra antes da onda, com demanda de colecionador das SR***.",
       "score": 5,
       "sources": [
         {
@@ -646,7 +670,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue15bt",
-      "why": "6 top-4 e 1 vitória nos Regionais 26-27 (Yellow Evangelion, 2º decks mais consistente); box a US$ 150,47 e starter deck a US$ 12,91 — porta de entrada competitiva. A Evangelion Test Type-01 serializada é a carta mais cara do jogo (US$ 3.400, 1 venda).",
+      "why": "6 top-4 e 1 vitória nos Regionais 26-27 (Yellow Evangelion, 2º decks mais consistente); box a US$ 154,52 e starter deck a US$ 12,91 — porta de entrada competitiva. A Evangelion Test Type-01 serializada é a carta mais cara do jogo (US$ 3.400, 1 venda).",
       "score": 4,
       "sources": [
         {
@@ -670,7 +694,7 @@ window.__BIDUS__.hype = {
       "kind": "set",
       "refType": "product",
       "refId": "ua-ue25bt",
-      "why": "Lançado em 11/dez/2026 com release event até 17/dez; primeiro produto de MHA na América do Norte, junta Vol.1 + Vol.2 japoneses em um box (193 tipos + 15 AP, 4 cores) ao preço normal (US$ 79,84 de MSRP; em 23/dez o market é US$ 73,05, com 14 lojas em estoque e menor anúncio US$ 69,76 — caiu 74% em 30 dias desde o presale). Izuku Midoriya SR*** já é a 14ª carta mais cara na referência BR (R$ 17,3 mil). Demanda de lançamento em curso.",
+      "why": "Lançado em 11/dez/2026 com release event até 17/dez; primeiro produto de MHA na América do Norte, junta Vol.1 + Vol.2 japoneses em um box (193 tipos + 15 AP, 4 cores) ao preço normal (US$ 79,84 de MSRP; em 30/dez o market é US$ 72,82, com 10 lojas em estoque e menor anúncio US$ 69,76 — caiu 72% em 30 dias desde o presale). Izuku Midoriya SR*** já é a 14ª carta mais cara na referência BR (R$ 17,3 mil). Demanda de lançamento em curso.",
       "score": 4,
       "sources": [
         {
@@ -698,7 +722,7 @@ window.__BIDUS__.hype = {
       "kind": "franchise",
       "refType": "product",
       "refId": "ua-uex02bt",
-      "why": "Box Vol.2 subiu de US$ 31,66 para US$ 165,53 em um ano (5,2x) e o case está a US$ 1.998; Purple Todo venceu 1 Regional. Sukuna SR*** (Vol.2) e Yuji Itadori serializada aparecem com R$ 57,8 mil e R$ 43,4 mil na referência BR — IP muito forte entre colecionadores brasileiros. A Season 4 (Culling Game Part 2) foi confirmada para outubro de 2027 no Japão na Jump Festa (19/dez/2026). Em 23/dez o box Vol.2 está a US$ 191,55 de market (US$ 169,99 em loja).",
+      "why": "Box Vol.2 subiu de US$ 31,66 para US$ 165,53 em um ano (5,2x) e o case está a US$ 1.998; Purple Todo venceu 1 Regional. Sukuna SR*** (Vol.2) e Yuji Itadori serializada aparecem com R$ 57,8 mil e R$ 43,4 mil na referência BR — IP muito forte entre colecionadores brasileiros. A Season 4 (Culling Game Part 2) foi confirmada para outubro de 2027 no Japão na Jump Festa (19/dez/2026). Em 30/dez o box Vol.2 está a US$ 188,48 de market (US$ 176,76 em loja).",
       "score": 5,
       "sources": [
         {
@@ -726,7 +750,7 @@ window.__BIDUS__.hype = {
       "kind": "franchise",
       "refType": "product",
       "refId": "ua-uex08bt",
-      "why": "Vol.3 (13/nov/2026) e o Advanced Deck (6/nov) são os lançamentos mais recentes antes de MHA; display do Vol.3 a US$ 114,39 (+7% em 30 dias). O box original tem case a US$ 2.387 (+22,3% em 30 dias) e o Vol.2 +13% — franquia com demanda sustentada em todas as edições e 1 top-4 regional (Green Bleach).",
+      "why": "Vol.3 (13/nov/2026) e o Advanced Deck (6/nov) são os lançamentos mais recentes antes de MHA; display do Vol.3 a US$ 113,03 (+1% em 30 dias). O box original tem case a US$ 2.387 (+22,3% em 30 dias) e o Vol.2 +13% — franquia com demanda sustentada em todas as edições e 1 top-4 regional (Green Bleach).",
       "score": 4,
       "sources": [
         {
@@ -750,7 +774,7 @@ window.__BIDUS__.hype = {
       "kind": "franchise",
       "refType": "product",
       "refId": "ua-uex04bt",
-      "why": "Case do box original subiu 64,8% em 30 dias (US$ 2.000) e o display de starter deck +35,3% — um dos movimentos de preço mais fortes do jogo em dez/2026, provavelmente por escassez (sem reprint) e pelo apelo do anime; box a US$ 163,29, Vol.2 a US$ 103,64 (+14,9%).",
+      "why": "Case do box original subiu 64,8% em 30 dias (US$ 2.000) e o display de starter deck +35,3% — um dos movimentos de preço mais fortes do jogo em dez/2026, provavelmente por escassez (sem reprint) e pelo apelo do anime; box a US$ 162,79, Vol.2 a US$ 103,22 (+13,2%).",
       "score": 3,
       "sources": [
         {
@@ -810,7 +834,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-d23-collection-2026",
-      "why": "Produtos de colecionador fora dos boxes: D23 Collection 2024 a US$ 410,39 (Buy It Now a US$ 389), Curator's Collection Heroines Edition a US$ 318,66 (R$ 3.000 no MYP), Beauty and the Beast Edition a US$ 205,53 (Buy It Now a US$ 179,99) e D23 Collection 2026 a US$ 131,58. A Beauty and the Beast Edition chega em out/2027 como próxima edição temática.",
+      "why": "Produtos de colecionador fora dos boxes: D23 Collection 2024 a US$ 407,78 (Buy It Now a US$ 404,99), Curator's Collection Heroines Edition a US$ 319,38 (R$ 3.000 no MYP), Beauty and the Beast Edition a US$ 206,19 (Buy It Now a US$ 179,99) e D23 Collection 2026 a US$ 130,84 (Utopia R$ 2.199 no Brasil). A Beauty and the Beast Edition chega em out/2027 como próxima edição temática.",
       "score": 3,
       "sources": [
         {
@@ -830,7 +854,7 @@ window.__BIDUS__.hype = {
       "kind": "product",
       "refType": "product",
       "refId": "lor-into-the-inkdark-bb",
-      "why": "Pré-lançamento 5/fev e lançamento 12/fev/2027. É o primeiro Collector Booster da Lorcana: 12 cartas all-foil e a raridade serializada Illustrious (6 cartas por set, só 23 cópias cada, 138 no mundo). Pré-venda já aparece no TCGplayer; distribuição restrita a Play Hub, loja Ravensburger e pontos Disney.",
+      "why": "Pré-lançamento 5/fev e lançamento 12/fev/2027. É o primeiro Collector Booster da Lorcana: 12 cartas all-foil e a raridade serializada Illustrious (6 cartas por set, só 23 cópias cada, 138 no mundo). Pré-venda: display a US$ 1.166, box pelo MSRP (US$ 143,76) e Trove a US$ 79,99 em loja (30/dez); distribuição restrita a Play Hub, loja Ravensburger e pontos Disney.",
       "score": 5,
       "sources": [
         {
@@ -953,7 +977,7 @@ window.__BIDUS__.hype = {
     {
       "date": "2027-01-07",
       "dateLabel": "7–8/jan/2027",
-      "event": "UNION ARENA Championship 26-27 North America Finals (Orange County Convention Center, Orlando)",
+      "event": "UNION ARENA Championship 26-27 North America Finals (Orange County Convention Center, Orlando; dentro do BCG Fest 26-27)",
       "game": "union-arena",
       "relatedIds": [
         "ua-ue17bt",
@@ -966,7 +990,7 @@ window.__BIDUS__.hype = {
         "ua-ue02bt"
       ],
       "impact": "high",
-      "why": "Encerra a temporada competitiva EN. Solo Leveling, Evangelion, Sakamoto Days e Kagurabachi devem dominar; side events Rare Battle (AoT Vol.2/Bleach Vol.3) e ONE BATTLE CUP (HxH/Bleach) puxam essas coleções. Resultado define o que comprar antes de Gurren Lagann.",
+      "why": "Encerra a temporada competitiva EN, dentro do BANDAI CARD GAMES Fest (7–10/jan; finais 7–8/jan, só convidados). Solo Leveling, Evangelion, Sakamoto Days e Kagurabachi devem dominar; side events Rare Battle (AoT Vol.2/Bleach Vol.3) e ONE BATTLE CUP (HxH/Bleach) puxam essas coleções. Resultado define o que comprar antes de Gurren Lagann (22/jan).",
       "sources": [
         {
           "label": "Bandai — Championship 26-27 North America Finals",
@@ -1098,7 +1122,7 @@ window.__BIDUS__.hype = {
         "lor-into-the-inkdark-bb"
       ],
       "impact": "high",
-      "why": "Uma semana depois do lançamento: os decks vilões de Into the Inkdark aparecem pela primeira vez em alto nível. Soma a DLC Singapore (26–28/fev) no mesmo mês.",
+      "why": "Uma semana depois do lançamento: os decks vilões de Into the Inkdark aparecem pela primeira vez em alto nível. Baird Center, organização Pastimes, dois main events (sex–dom ou sáb–dom). Soma a DLC Singapore (26–28/fev) no mesmo mês.",
       "sources": [
         {
           "label": "Disney Lorcana (oficial) — Lorcana Challenge 26-27",
@@ -1172,6 +1196,25 @@ window.__BIDUS__.hype = {
         {
           "label": "Site oficial — Kagurabachi anime",
           "url": "https://anime.kagurabachi.jp/en/news/official-site-open/"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-09",
+      "dateLabel": "Las Vegas 9–11/abr · Portland 18–20/jun · Toronto 16–18/jul/2027",
+      "event": "Disney Lorcana Challenge — Las Vegas, Portland e Toronto (3ª, 4ª e 5ª etapas da América do Norte; Core Constructed antes da rotação)",
+      "game": "lorcana",
+      "relatedIds": [
+        "lor-hyperia-city-bb",
+        "lor-attack-of-the-vine-bb",
+        "lor-whispers-in-the-well-bb"
+      ],
+      "impact": "medium",
+      "why": "Depois de Milwaukee, a Season of Villainy segue com três Challenges nos EUA/Canadá (prêmio principal: Hades – Dark Usurper serializado) e divisão juvenil em todas as etapas. São os últimos grandes eventos de Core antes da rotação esperada para meados de 2027, o que segura a procura por singles e boxes dos sets 9 a 14.",
+      "sources": [
+        {
+          "label": "Disney Lorcana (oficial) — Lorcana Challenge '26–'27",
+          "url": "https://disneylorcana.com/en-US/play/lorcana-challenge"
         }
       ]
     },
@@ -1464,6 +1507,16 @@ window.__BIDUS__.hype = {
   ],
   "calendar": [
     {
+      "date": "2026-11-01",
+      "event": "UNION ARENA (EN): Monarch's Domain [UE17BT/SLG-1-035] restrita a 2 cópias por deck (Asuka Shikinami Langley e Spear of Gaius seguem a 1; nenhuma carta banida) — página oficial About Banned/Restricted Cards",
+      "game": "union-arena",
+      "kind": "other",
+      "relatedIds": [
+        "ua-ue17bt"
+      ],
+      "url": "https://unionarena-tcg.com/na/rules/limited.php"
+    },
+    {
       "date": "2026-12-18",
       "event": "Disney Lorcana Challenge — Tampa, FL (18–20/dez), Season of Villainy — realizado: 1.515 jogadores, campeão Jared Shorter; Amber/Emerald o par mais jogado (fontes comunitárias)",
       "game": "lorcana",
@@ -1522,7 +1575,7 @@ window.__BIDUS__.hype = {
     },
     {
       "date": "2027-01-07",
-      "event": "UNION ARENA Championship 26-27 North America Finals (7–8/jan, Orange County Convention Center, Orlando)",
+      "event": "UNION ARENA Championship 26-27 North America Finals (7–8/jan, Orange County Convention Center, Orlando; dentro do BANDAI CARD GAMES Fest 26-27, 7–10/jan; só convidados)",
       "game": "union-arena",
       "kind": "tournament",
       "relatedIds": [
@@ -1691,7 +1744,7 @@ window.__BIDUS__.hype = {
     },
     {
       "date": "2027-02-19",
-      "event": "Disney Lorcana Challenge — Milwaukee, WI (19–21/fev)",
+      "event": "Disney Lorcana Challenge — Milwaukee, WI (19–21/fev, Baird Center; organização Pastimes; dois main events: sex–dom ou sáb–dom)",
       "game": "lorcana",
       "kind": "tournament",
       "relatedIds": [

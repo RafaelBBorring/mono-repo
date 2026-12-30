@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.highlights = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:23:00-03:00",
+  "updatedAt": "2026-12-30T20:23:30.304-03:00",
   "groups": [
     {
       "id": "selados",
@@ -41,7 +41,7 @@ window.__BIDUS__.highlights = {
         {
           "refType": "product",
           "refId": "ua-ue17bt",
-          "reason": "Set do deck campeão (5 de 7 Regionais) e da carta mais negociada do jogo, Sung Jinwoo. 2ª edição caiu para US$ 118 (−35% em 30 dias): porta de entrada para jogar.",
+          "reason": "Set do deck campeão (5 de 7 Regionais) e da carta mais negociada do jogo, Sung Jinwoo. 2ª edição caiu para US$ 111 (−42% em 30 dias): porta de entrada para jogar.",
           "tags": [
             "meta",
             "colecionador",
@@ -57,7 +57,7 @@ window.__BIDUS__.highlights = {
         {
           "refType": "product",
           "refId": "ua-ue22bt",
-          "reason": "Season 2 do anime (arco da Reze) confirmada para o verão de 2027 e a box está abaixo do preço de lançamento (US$ 144): janela de compra antes da onda.",
+          "reason": "Season 2 do anime (arco da Reze) confirmada para o verão de 2027 e a box está abaixo do preço de lançamento (US$ 143): janela de compra antes da onda.",
           "tags": [
             "obra-em-alta",
             "oportunidade"
@@ -87,11 +87,10 @@ window.__BIDUS__.highlights = {
         {
           "refType": "product",
           "refId": "lor-winterspell-bb",
-          "reason": "Box Core já escassa (+48% em um ano) e, nos EUA, com Buy It Now a US$ 200 (−12% abaixo do market). Abastece o deck nº 1 do formato; no Brasil está em R$ 1.190.",
+          "reason": "Box Core já escassa (+48% em um ano) e com o market caindo nos EUA (US$ 217, −4% em 30 dias; Buy It Now a US$ 220). Abastece o deck nº 1 do formato; no Brasil está em R$ 1.190.",
           "tags": [
             "meta",
-            "escassez",
-            "oportunidade"
+            "escassez"
           ],
           "markets": [
             "BR",
@@ -152,7 +151,7 @@ window.__BIDUS__.highlights = {
         {
           "refType": "single",
           "refId": "ua-ue17bt-022",
-          "reason": "Motor do deck campeão Solo Leveling e a carta mais negociada de Union Arena (2.541 vendas no ano). US$ 15.",
+          "reason": "Motor do deck campeão Solo Leveling e a carta mais negociada de Union Arena (2.541 vendas no ano). US$ 12 (−31% em 30 dias).",
           "tags": [
             "meta"
           ],
@@ -202,7 +201,7 @@ window.__BIDUS__.highlights = {
         {
           "refType": "product",
           "refId": "lor-into-the-inkdark-collector-booster-display",
-          "reason": "1º Collector Booster de Lorcana, com a raridade serializada Illustrious (23 cópias por carta): o produto de colecionador mais aguardado do 1º semestre. Display em pré-venda a US$ 1.254 (−63% em 30 dias).",
+          "reason": "1º Collector Booster de Lorcana, com a raridade serializada Illustrious (23 cópias por carta): o produto de colecionador mais aguardado do 1º semestre. Display em pré-venda a US$ 1.166 (−12% em 30 dias; MSRP US$ 419,88 segundo lojas).",
           "tags": [
             "colecionador",
             "obra-em-alta"
@@ -247,7 +246,7 @@ window.__BIDUS__.highlights = {
         {
           "refType": "product",
           "refId": "ua-uex02bt",
-          "reason": "Data da 4ª temporada (Culling Game) confirmada na Jump Festa: outubro de 2027. A box Vol.2 já subiu 5× em um ano e está a US$ 169,99 em loja.",
+          "reason": "Data da 4ª temporada (Culling Game) confirmada na Jump Festa: outubro de 2027. A box Vol.2 já subiu 5× em um ano e está a US$ 176,76 em loja.",
           "tags": [
             "obra-em-alta",
             "meta"
