@@ -1,7 +1,7 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.singles = {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:13:36-03:00",
+  "updatedAt": "2027-01-01T20:03:20.809-03:00",
   "items": [
     {
       "id": "lor-whispers-in-the-well-055",
@@ -3068,8 +3068,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/722592",
           "price": 887.92,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Holofoil US$ 887.92; menor anúncio US$ 887.92 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Holofoil US$ 887.92; menor anúncio US$ 887.92 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3137,6 +3137,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 887.92,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 887.92,
+          "bestBR": null
         }
       ],
       "notes": "Versão Super Rare (#157): ~US$ 1,01. PSA 10 ~US$ 1.789."
@@ -3162,8 +3167,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/651107",
           "price": 1296.37,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Holofoil US$ 1296.37; menor anúncio US$ 1296.00 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Holofoil US$ 1296.37; menor anúncio US$ 1296 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3231,6 +3236,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 1296.37,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1296.37,
+          "bestBR": null
         }
       ],
       "notes": "Versão comum (#41): ~US$ 0,11. PSA 10 ~US$ 3.638."
@@ -3256,8 +3266,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672472",
           "price": 3447.5,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Holofoil US$ 3447.50; menor anúncio US$ 3448.00 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Holofoil US$ 3447.5; menor anúncio US$ 3448 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3325,6 +3335,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 3447.5,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 3447.5,
+          "bestBR": null
         }
       ],
       "notes": "Versão não-foil do mesmo tema (promo #6, outra série): ~US$ 110. Número de promo conforme TheCardTable/TCGIndex (\"#2\")."
@@ -3350,8 +3365,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/544501",
           "price": 1975,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Holofoil US$ 1975.00; menor anúncio US$ 1975.00 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Holofoil US$ 1975; menor anúncio US$ 1975 (Holofoil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3417,6 +3432,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 1975,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 1975,
           "bestBR": null
         }
@@ -3444,8 +3464,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/454233",
           "price": 1950,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Normal US$ 1950.00; menor anúncio US$ 1950.00 (Normal); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Normal US$ 1950; menor anúncio US$ 1950 (Normal); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3513,6 +3533,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 1950,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1950,
+          "bestBR": null
         }
       ],
       "notes": "Versão Legendary normal (The First Chapter #115): ~US$ 10,52."
@@ -3538,10 +3563,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682807",
-          "price": 11.72,
+          "price": 11.67,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 11.72; menor anúncio US$ 11.72 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 11.67; menor anúncio US$ 11.67 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3609,6 +3634,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 11.72,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 11.67,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 2 estrelas (SR**): ~US$ 1.481; paralelo 3 estrelas (SR***) à parte, cotado a ~US$ 4.598."
@@ -3634,8 +3664,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/682806",
           "price": 4598.55,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 4598.55; menor anúncio US$ 4599.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 4598.55; menor anúncio US$ 4599 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3703,6 +3733,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 4598.55,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 4598.55,
+          "bestBR": null
         }
       ],
       "notes": "Versão normal (SR) à parte."
@@ -3728,10 +3763,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682848",
-          "price": 1.74,
+          "price": 1.71,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 1.74; menor anúncio US$ 1.74 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 1.71; menor anúncio US$ 1.71 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3799,6 +3834,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 1.74,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1.71,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 3 estrelas: ~US$ 1.099,94 (poucas vendas); paralelo 2 estrelas: ~US$ 363,43 (poucas vendas); promo \"Cha Hae-in (Regionals 26-27)\": ~US$ 1.125."
@@ -3826,8 +3866,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/682805",
           "price": 3.01,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 3.01; menor anúncio US$ 3.01 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 3.01; menor anúncio US$ 3.01 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3895,6 +3935,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 3.01,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 3.01,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 2 estrelas: ~US$ 688,40."
@@ -3920,10 +3965,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727788",
-          "price": 10.17,
+          "price": 10.34,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 10.17; menor anúncio US$ 10.17 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 10.34; menor anúncio US$ 10.34 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -3991,6 +4036,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 10.17,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 10.34,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 40,24; paralelo 2 estrelas: ~US$ 549,90 (carta mais cara do set segundo o FoilKraken)."
@@ -4018,8 +4068,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/580902",
           "price": 22.62,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 22.62; menor anúncio US$ 22.62 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 22.62; menor anúncio US$ 22.62 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4087,6 +4137,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 22.62,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 22.62,
+          "bestBR": null
         }
       ],
       "notes": "Existe paralelo 1 estrela (SR*), preço não verificado."
@@ -4112,10 +4167,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/679236",
-          "price": 18.79,
+          "price": 18.75,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 18.79; menor anúncio US$ 18.79 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 18.75; menor anúncio US$ 18.75 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4183,6 +4238,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 18.79,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 18.75,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 2 estrelas: ~US$ 304,34; paralelo 3 estrelas: ~US$ 725; promo \"Taro Sakamoto (Regionals 26-27)\": ~US$ 718,75."
@@ -4210,8 +4270,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672836",
           "price": 12.23,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 12.23; menor anúncio US$ 12.23 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 12.23; menor anúncio US$ 12.23 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4279,6 +4339,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 12.23,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 12.23,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 2 estrelas: ~US$ 517,24 (poucas vendas; menor anúncio US$ 999,88)."
@@ -4306,8 +4371,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/672984",
           "price": 7.41,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 7.41; menor anúncio US$ 7.41 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 7.41; menor anúncio US$ 7.41 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4375,6 +4440,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 7.41,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 7.41,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 25,21; 2 estrelas: ~US$ 168,09; 3 estrelas: ~US$ 421,25 (poucas vendas); 3 estrelas serializado à parte, cotado a ~US$ 3.400."
@@ -4400,8 +4470,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/684545",
           "price": 3400,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 3400.00; menor anúncio US$ 3400.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 3400; menor anúncio US$ 3400 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4467,6 +4537,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 3400,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 3400,
           "bestBR": null
         }
@@ -4494,10 +4569,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/580893",
-          "price": 4.22,
+          "price": 3.98,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 4.22; menor anúncio US$ 4.22 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 3.98; menor anúncio US$ 3.98 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4564,6 +4639,11 @@ window.__BIDUS__.singles = {
         {
           "date": "2026-12-31",
           "bestUS": 4.22,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 3.98,
           "bestBR": null
         }
       ],
@@ -4590,8 +4670,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/580896",
           "price": 2000,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 2000.00; menor anúncio US$ 2000.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 2000; menor anúncio US$ 2000 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4657,6 +4737,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 2000,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 2000,
           "bestBR": null
         }
@@ -4687,8 +4772,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/725640",
           "price": 1.25,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 1.25; menor anúncio US$ 1.25 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 1.25; menor anúncio US$ 1.25 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4756,6 +4841,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 1.25,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1.25,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 86,41; paralelo 2 estrelas à parte, cotado a ~US$ 574,89."
@@ -4781,8 +4871,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/725642",
           "price": 563.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 563.95; menor anúncio US$ 563.95 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 563.95; menor anúncio US$ 563.95 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4850,6 +4940,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 563.95,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 563.95,
+          "bestBR": null
         }
       ],
       "notes": "Versão normal (SR) à parte."
@@ -4876,10 +4971,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/725643",
-          "price": 1.68,
+          "price": 1.72,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 1.68; menor anúncio US$ 1.68 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 1.72; menor anúncio US$ 1.72 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -4947,6 +5042,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 1.68,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1.72,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 100,53; paralelo 2 estrelas: ~US$ 557,17 (menor anúncio US$ 579,99)."
@@ -4972,10 +5072,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727763",
-          "price": 8.94,
+          "price": 8.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 8.94; menor anúncio US$ 8.94 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 8.95; menor anúncio US$ 8.95 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5043,6 +5143,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 8.94,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 8.95,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 22,17; 2 estrelas: ~US$ 213,42; box topper dourado: ~US$ 84,58; 3 estrelas sem preço formado."
@@ -5068,10 +5173,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/727828",
-          "price": 3.98,
+          "price": 4.06,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 3.98; menor anúncio US$ 3.98 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 4.06; menor anúncio US$ 4.06 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5139,6 +5244,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 3.98,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 4.06,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 23,26; box topper gold foil: ~US$ 236,65."
@@ -5164,10 +5274,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/706478",
-          "price": 0.59,
+          "price": 0.58,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 0.59; menor anúncio US$ 0.59 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 0.58; menor anúncio US$ 0.58 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5235,6 +5345,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 0.59,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 0.58,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 10,13; box topper prata: ~US$ 203,25; paralelo 2 estrelas da Makima (023): ~US$ 684,47; paralelo 3 estrelas à parte, cotado a ~US$ 2.637."
@@ -5260,8 +5375,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/706480",
           "price": 2637.57,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 2637.57; menor anúncio US$ 2638.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 2637.57; menor anúncio US$ 2638 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5329,6 +5444,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 2637.57,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 2637.57,
+          "bestBR": null
         }
       ],
       "notes": "Versão normal (SR) à parte."
@@ -5354,10 +5474,10 @@ window.__BIDUS__.singles = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/706489",
-          "price": 5.97,
+          "price": 6.05,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 5.97; menor anúncio US$ 5.97 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 6.05; menor anúncio US$ 6.05 (Foil); 1 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5425,6 +5545,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": 5.97,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 6.05,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 1 estrela: ~US$ 23,12; box topper prata: ~US$ 386,33; Reze (030) paralelo 2 estrelas: ~US$ 1.050,25; paralelo 3 estrelas da Reze (031) à parte, cotado a ~US$ 2.225."
@@ -5450,8 +5575,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/706491",
           "price": 2225,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 2225.00; menor anúncio US$ 2225.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 2225; menor anúncio US$ 2225 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5517,6 +5642,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 2225,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 2225,
           "bestBR": null
         }
@@ -5545,7 +5675,7 @@ window.__BIDUS__.singles = {
           "price": 6499,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: página do agregador sem market; cotação anterior mantida"
+          "note": "não verificado em 01/01/2027: página do agregador sem market (não relida nesta rodada); cotação anterior mantida"
         }
       ],
       "history": [
@@ -5611,6 +5741,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
@@ -5638,8 +5773,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/693405",
           "price": 1999.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 1999.99; menor anúncio US$ 2000.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 1999.99; menor anúncio US$ 2000 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5705,6 +5840,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 1999.99,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 1999.99,
           "bestBR": null
         }
@@ -5733,7 +5873,7 @@ window.__BIDUS__.singles = {
           "price": 2200,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: página do agregador sem market; cotação anterior mantida"
+          "note": "não verificado em 01/01/2027: página do agregador sem market (não relida nesta rodada); cotação anterior mantida"
         }
       ],
       "history": [
@@ -5801,6 +5941,11 @@ window.__BIDUS__.singles = {
           "date": "2026-12-31",
           "bestUS": null,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": null,
+          "bestBR": null
         }
       ],
       "notes": "Paralelo 2 estrelas: ~US$ 413,73."
@@ -5826,8 +5971,8 @@ window.__BIDUS__.singles = {
           "url": "https://www.tcgplayer.com/product/674632",
           "price": 2198.75,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market price via tcgprices.app em 2026-12-31 (cotação de 2026-12-31); TCGplayer market Foil US$ 2198.75; menor anúncio US$ 2199.00 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T20:03:20.809-03:00",
+          "note": "market price via tcgprices.app em 01/01/2027 (cotação de 2027-01-01); TCGplayer market Foil US$ 2198.75; menor anúncio US$ 2199 (Foil); 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
         }
       ],
       "history": [
@@ -5893,6 +6038,11 @@ window.__BIDUS__.singles = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 2198.75,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 2198.75,
           "bestBR": null
         }
