@@ -1,10 +1,10 @@
 window.__BIDUS__ = window.__BIDUS__ || {};
 window.__BIDUS__.products = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:21:40-03:00",
+  "updatedAt": "2027-01-01T08:13:36-03:00",
   "fx": {
     "usdBrl": 5.6768,
-    "updatedAt": "2026-12-31T20:21:40-03:00"
+    "updatedAt": "2027-01-01T08:13:36-03:00"
   },
   "items": [
     {
@@ -34,8 +34,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/552230",
           "price": 184.71,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 189.99; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 189.99; 0 lojas em estoque; 7 dias -0.6%, 30 dias +1.4%"
         },
         {
           "store": "eBay",
@@ -44,8 +44,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/198860407420",
           "price": 178.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 198860407420; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 198860407420; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -128,6 +128,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 178.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 178.99,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -159,8 +164,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/552227",
           "price": 162.79,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 162.79; menor anúncio US$ 183.99; 7 dias -0.4%, 30 dias -2.4%; 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 183.99; 0 lojas em estoque; 7 dias -0.4%, 30 dias -2.0%"
         },
         {
           "store": "eBay",
@@ -169,8 +174,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/920289893675",
           "price": 179.99,
           "inStock": false,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "sem Buy It Now correspondido no agregador em 2026-12-30 (o anúncio anterior não aparece mais); preço anterior mantido"
+          "checkedAt": null,
+          "note": "sem Buy It Now correspondido pelo tcgprices em 01/01/2027 (só busca na página); preço anterior mantido"
         }
       ],
       "history": [
@@ -213,6 +218,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 162.79,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 162.79,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -244,8 +254,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/552477",
           "price": 137.5,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 117.95; 4 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 117.95; 3 lojas em estoque; 7 dias -2.1%, 30 dias -5.7%"
         },
         {
           "store": "Skybox Collectibles",
@@ -254,8 +264,8 @@ window.__BIDUS__.products = {
           "url": "https://skyboxct.com/products/bandai-union-arena-jujutsu-kaisen-booster-box-pre-order?variant=42064238379068",
           "price": 134,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via tcgprices em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01): em estoque [tabela]"
         }
       ],
       "history": [
@@ -338,6 +348,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 134,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 134,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -369,8 +384,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/585094",
           "price": 83.29,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 83.29; menor anúncio US$ 75.38; 7 dias -0.1%, 30 dias 1.4%; 3 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 75.38; 3 lojas em estoque; 7 dias -0.1%, 30 dias +3.4%"
         },
         {
           "store": "TCG Hobby",
@@ -379,8 +394,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcghobby.com/products/union-arena-tcg-code-geass-lelouch-of-the-rebellion-booster-box?variant=44942672691501",
           "price": 79,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via tabela do tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01): em estoque [tabela]"
         },
         {
           "store": "eBay",
@@ -389,8 +404,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/405455482225",
           "price": 107.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "Buy It Now do eBay (anúncio 405455482225) via tcgprices.app em 2026-12-30; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 405455482225; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -433,6 +448,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 79,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 79,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -464,8 +484,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/603544",
           "price": 329.93,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 379.99; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 379.99; 0 lojas em estoque; 7 dias +2.4%, 30 dias +7.2%"
         },
         {
           "store": "eBay",
@@ -474,8 +494,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/287563387954",
           "price": 409.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 287563387954; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 287563387954; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -558,6 +578,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 329.93,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 329.93,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -587,10 +612,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/604236",
-          "price": 127.9,
+          "price": 126.52,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 127.9; menor anúncio US$ 114.99; 7 dias -3.1%, 30 dias 11.5%; 2 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 114.99; 2 lojas em estoque; 7 dias -4.2%, 30 dias +6.5%"
         },
         {
           "store": "Constellation Collective Sacramento",
@@ -599,8 +624,8 @@ window.__BIDUS__.products = {
           "url": "https://constellationcollectivesac.com/products/ue06bt-one-punch-man-booster-box?variant=45656374476979",
           "price": 119.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via tabela do tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01): em estoque [tabela]"
         }
       ],
       "history": [
@@ -643,6 +668,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 119.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 119.99,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -672,10 +702,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/620565",
-          "price": 159.58,
+          "price": 160.67,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 159.58; menor anúncio US$ 164.45; 7 dias 0%, 30 dias 3.5%; 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 164.45; 0 lojas em estoque; 7 dias +0.7%, 30 dias +4.2%"
         }
       ],
       "history": [
@@ -718,6 +748,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 159.58,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 160.67,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -749,8 +784,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/607857",
           "price": 279.82,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 299.00; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 299; 0 lojas em estoque; 7 dias +6.0%, 30 dias +8.6%"
         }
       ],
       "history": [
@@ -833,6 +868,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 279.82,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 279.82,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -864,8 +904,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/607851",
           "price": 187.07,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 149.00; 1 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 149; 0 lojas em estoque; 7 dias -0.8%, 30 dias -3.2%"
         }
       ],
       "history": [
@@ -948,6 +988,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 187.07,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 187.07,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -979,8 +1024,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/607882",
           "price": 188.48,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 158.00; 4 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 158; 2 lojas em estoque; 7 dias -1.0%, 30 dias +1.3%"
         },
         {
           "store": "LegendsSportsGames",
@@ -989,8 +1034,8 @@ window.__BIDUS__.products = {
           "url": "https://legendsfanshop.com/products/union-arena-jjk-vol2-booster-box?variant=52256512966912",
           "price": 169.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via tcgprices em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01): em estoque [tabela]"
         }
       ],
       "history": [
@@ -1073,6 +1118,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 169.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 169.99,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -1102,10 +1152,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/625108",
-          "price": 97.3,
+          "price": 97.22,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 97.3; menor anúncio US$ 57.99; 7 dias 0.2%, 30 dias 0.5%; 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 57.99; 0 lojas em estoque; 7 dias +0.1%, 30 dias +0.3%"
         }
       ],
       "history": [
@@ -1148,6 +1198,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 97.3,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 97.22,
+          "bestBR": null
         }
       ],
       "notes": null
@@ -1179,8 +1234,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/625102",
           "price": 97.12,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via tcgprices.app em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 97.12; menor anúncio US$ 100; 7 dias 5.5%, 30 dias -6.5%; 0 lojas em estoque na comparação; TCGplayer com anúncios (Lowest listing)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 100; 0 lojas em estoque; 7 dias +4.4%, 30 dias -1.9%"
         }
       ],
       "history": [
@@ -1221,6 +1276,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-30",
+          "bestUS": 97.12,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 97.12,
           "bestBR": null
         }
@@ -2009,8 +2069,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/660060",
           "price": 491.76,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 571.79; 2 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 571.79; 1 lojas em estoque; 7 dias 0.0%, 30 dias 0.0%"
         },
         {
           "store": "88 Cardhouse",
@@ -2020,7 +2080,7 @@ window.__BIDUS__.products = {
           "price": 134.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Tako Games & Collectibles",
@@ -2030,7 +2090,7 @@ window.__BIDUS__.products = {
           "price": 79.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Amazon US",
@@ -2040,7 +2100,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -2049,8 +2109,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/920307123237",
           "price": 600,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 920307123237; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 920307123237; confira o título; item sem frete)"
         },
         {
           "store": "Mercado Livre",
@@ -2060,7 +2120,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Devastation Store Miami",
@@ -2069,8 +2129,8 @@ window.__BIDUS__.products = {
           "url": "https://us.storedevastation.com/products/kagurabachi-booster-box-ue16bt?variant=49199420080299",
           "price": 550,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via tcgprices em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01): em estoque [tabela]"
         }
       ],
       "history": [
@@ -2153,6 +2213,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 491.76,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 491.76,
+          "bestBR": null
         }
       ],
       "notes": "Menor listagem vista em dez/2026: US$572 (acima do market de US$491,76, parado desde 30/11). Market baseado em poucas vendas — um único anúncio move o preço."
@@ -2184,8 +2249,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/660067",
           "price": 221.74,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 215.00; 2 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 215; 0 lojas em estoque; 7 dias -1.2%, 30 dias -6.7%"
         },
         {
           "store": "TCGplayer",
@@ -2194,8 +2259,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/709842",
           "price": 113.39,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 119.90; 3 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 119.9; 2 lojas em estoque; 7 dias +7.4%, 30 dias -39.8%"
         },
         {
           "store": "MGH Collectibles",
@@ -2204,8 +2269,8 @@ window.__BIDUS__.products = {
           "url": "https://www.mghcollectibles.com/product-page/union-arena-solo-leveling-booster-box",
           "price": 269.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (Only 1 left)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (Wix: JSON-LD InStock; Only 1 left in stock)"
         },
         {
           "store": "KanZenGames",
@@ -2215,7 +2280,7 @@ window.__BIDUS__.products = {
           "price": 249.95,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Amazon US",
@@ -2225,7 +2290,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -2234,8 +2299,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/407449386183",
           "price": 160,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 407449386183; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 407449386183; confira o título; item sem frete)"
         },
         {
           "store": "Mercado Livre",
@@ -2245,7 +2310,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         }
       ],
       "history": [
@@ -2326,6 +2391,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 113.39,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 113.39,
           "bestBR": null
         }
@@ -2669,8 +2739,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/685552",
           "price": 143.37,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 141.53; 3 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 141.53; 2 lojas em estoque; 7 dias +0.2%, 30 dias -2.7%"
         },
         {
           "store": "GameNerdz",
@@ -2679,8 +2749,8 @@ window.__BIDUS__.products = {
           "url": "https://www.gamenerdz.com/union-arena-tcg-chainsaw-man-ue22bt-booster-box",
           "price": 199.97,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (BigCommerce: InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (BigCommerce: InStock; 5 disponíveis)"
         },
         {
           "store": "ToyWiz",
@@ -2689,8 +2759,8 @@ window.__BIDUS__.products = {
           "url": "https://toywiz.com/union-arena-tcg-chainsaw-man-series-1-booster-box-ue22bt-16-packs",
           "price": 249.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (IN STOCK; BCData instock; 2 disponíveis)"
         },
         {
           "store": "Double Infinity Gaming",
@@ -2700,7 +2770,7 @@ window.__BIDUS__.products = {
           "price": 139.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Skybox Collectibles",
@@ -2709,8 +2779,8 @@ window.__BIDUS__.products = {
           "url": "https://skyboxct.com/products/bandai-union-arena-chainsaw-man-booster-box-ue22bt",
           "price": 153,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do tcgprices em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do tcgprices em 01/01/2027 (preços conferidos em 2027-01-01) [posição 8 de 2 vivas]"
         },
         {
           "store": "Best Buy",
@@ -2720,7 +2790,7 @@ window.__BIDUS__.products = {
           "price": 214.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -2730,7 +2800,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -2739,8 +2809,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/267756146434",
           "price": 169.97,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 267756146434; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 267756146434; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -2750,7 +2820,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: a URL é a listagem de cartas do set no MYP (sem box à venda)"
+          "note": "não verificado em 01/01/2027: a URL é a listagem de cartas do set no MYP (sem box à venda)"
         },
         {
           "store": "Mercado Livre",
@@ -2760,7 +2830,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         }
       ],
       "history": [
@@ -2841,6 +2911,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 143.37,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 143.37,
           "bestBR": null
         }
@@ -3274,8 +3349,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/708750",
           "price": 113.98,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 100.00; 3 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 100; 1 lojas em estoque; 7 dias +0.3%, 30 dias +0.4%"
         },
         {
           "store": "CardsHQ",
@@ -3285,7 +3360,7 @@ window.__BIDUS__.products = {
           "price": 114.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Black Panther Sports Cards",
@@ -3294,8 +3369,8 @@ window.__BIDUS__.products = {
           "url": "https://www.blackpanthersportscards.com/product/union-arena-tcg-bleach-thousand-year-blood-war-vol-3-booster-box-uex08bt/",
           "price": 119.98,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (20 in stock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (20 in stock)"
         },
         {
           "store": "Universe TCG (ES)",
@@ -3305,7 +3380,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Amazon US",
@@ -3315,7 +3390,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -3324,8 +3399,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/sch/i.html?_nkw=union+arena+bleach+thousand+year+blood+war+vol+3+booster+box&LH_BIN=1",
           "price": 107.24,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "sem Buy It Now correspondido pelo agregador em 31/12/2026 (só busca/\"último preço conhecido\" na página); preço anterior mantido"
+          "checkedAt": null,
+          "note": "sem Buy It Now correspondido pelo tcgprices em 01/01/2027 (só busca na página); preço anterior mantido"
         },
         {
           "store": "Mercado Livre",
@@ -3335,7 +3410,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "The Card Coop",
@@ -3345,7 +3420,7 @@ window.__BIDUS__.products = {
           "price": 109.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         }
       ],
       "history": [
@@ -3428,6 +3503,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 113.98,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 113.98,
+          "bestBR": null
         }
       ],
       "notes": "Pre-release 06/11/2026. 9 box toppers (3 gold foil: Ichigo, Renji, Uryu — Ichigo gold a US$283 no TCGplayer)."
@@ -3459,8 +3539,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/714370",
           "price": 71.07,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 69.99; 13 lojas em estoque; 1 lojas em pré-venda"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 69.99; 10 lojas em estoque; 1 lojas em pré-venda; pré-venda; 7 dias -1.7%, 30 dias -72.4%"
         },
         {
           "store": "Guardian Games",
@@ -3469,8 +3549,8 @@ window.__BIDUS__.products = {
           "url": "https://store.ggportland.com/union-arena-my-hero-academia-booster-box.html",
           "price": 69.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (Magento: In stock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (Magento: itemprop In stock)"
         },
         {
           "store": "CardsHQ",
@@ -3480,7 +3560,7 @@ window.__BIDUS__.products = {
           "price": 79.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Black Panther Sports Cards",
@@ -3489,8 +3569,8 @@ window.__BIDUS__.products = {
           "url": "https://www.blackpanthersportscards.com/product/union-arena-tcg-my-hero-academia-special-booster-box-ue25bt/",
           "price": 79.98,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (10 in stock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (10 in stock)"
         },
         {
           "store": "88 Cardhouse",
@@ -3500,7 +3580,7 @@ window.__BIDUS__.products = {
           "price": 79.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Amazon US",
@@ -3510,7 +3590,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -3519,8 +3599,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/940173660916",
           "price": 84.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo tcgprices em 31/12/2026 (anúncio 940173660916; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo tcgprices em 01/01/2027 (anúncio 940173660916; confira o título; item sem frete)"
         },
         {
           "store": "Mercado Livre",
@@ -3530,7 +3610,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         }
       ],
       "history": [
@@ -3611,6 +3691,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 69.95,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 69.95,
           "bestBR": null
         }
@@ -3730,7 +3815,7 @@ window.__BIDUS__.products = {
           "price": 119.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: sem página do item no agregador"
         },
         {
           "store": "ToyWiz",
@@ -3739,8 +3824,8 @@ window.__BIDUS__.products = {
           "url": "https://toywiz.com/union-arena-card-game-umamusume-pretty-derby-booster-box-ue27bt-16-packs/",
           "price": 169.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: pré-venda aberta (PreOrder)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: pré-venda aberta (PreOrder, ships February; BCData instock)"
         }
       ],
       "history": [
@@ -3821,6 +3906,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 169.99,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 169.99,
           "bestBR": null
         }
@@ -4994,8 +5084,8 @@ window.__BIDUS__.products = {
           "url": "https://toywiz.com/union-arena-card-game-umamusume-pretty-derby-starter-deck-ue27st/",
           "price": 24.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: pré-venda aberta (PreOrder)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: pré-venda aberta (PreOrder, ships February; BCData instock)"
         }
       ],
       "history": [
@@ -5076,6 +5166,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 24.99,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 24.99,
           "bestBR": null
         }
@@ -5174,7 +5269,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Apollo's Vault",
@@ -5184,7 +5279,7 @@ window.__BIDUS__.products = {
           "price": 24.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do tcgprices (anúncio removido?; preços conferidos em 2027-01-01)"
         },
         {
           "store": "Collector's Cache",
@@ -5193,8 +5288,8 @@ window.__BIDUS__.products = {
           "url": "https://www.collectorscache.com/catalog/union_arena-union_arena_decks_kits__box_sets/5431",
           "price": 29.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (página de categoria: Brand New 4 In Stock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (página de categoria: Advanced Deck Brand New 4 In Stock $29.99)"
         },
         {
           "store": "TCGplayer",
@@ -5203,8 +5298,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/708476",
           "price": 17.48,
           "inStock": true,
-          "note": "market da TCGplayer via tcgprices em 31/12/2026; menor anúncio US$ 17.00; 3 lojas em estoque",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "market da TCGplayer via tcgprices em 01/01/2027 (preços conferidos em 2027-01-01); menor anúncio US$ 17; 1 lojas em estoque; 7 dias +9.5%, 30 dias -26.3%",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -5285,6 +5380,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 17.48,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 17.48,
           "bestBR": null
         }
@@ -5510,8 +5610,8 @@ window.__BIDUS__.products = {
           "url": "https://nin-nin-game.com/en/union-arena/262959-union-arena-jojo-s-bizarre-adventure-booster-pack-ua62bt-16-packs-box-bandai-.html",
           "price": 10590,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: pré-venda encerrada (OutOfStock); preço base em ienes"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: pré-venda encerrada (OutOfStock; PRE-ORDER 2027/02/12); preço base em ienes"
         }
       ],
       "history": [
@@ -5592,6 +5692,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
@@ -5625,8 +5730,8 @@ window.__BIDUS__.products = {
           "url": "https://nin-nin-game.com/en/union-arena/264746-union-arena-jojo-s-bizarre-adventure-start-deck-ua62st-bandai-.html",
           "price": 1650,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: pré-venda encerrada (OutOfStock); preço base em ienes"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: pré-venda encerrada (OutOfStock; PRE-ORDER 2027/02/12); preço base em ienes"
         },
         {
           "store": "AmiAmi",
@@ -5636,7 +5741,7 @@ window.__BIDUS__.products = {
           "price": 1650,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         }
       ],
       "history": [
@@ -5717,6 +5822,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
@@ -5750,8 +5860,8 @@ window.__BIDUS__.products = {
           "url": "https://nin-nin-game.com/en/union-arena/269525-union-arena-1the-melancholy-of-haruhi-suzumiya-booster-pack-ua63bt-16-packs-box-bandai-.html",
           "price": 6160,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: pré-venda encerrada (OutOfStock); preço base em ienes"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: pré-venda encerrada (OutOfStock; PRE-ORDER 2027/03/12); preço base em ienes"
         }
       ],
       "history": [
@@ -5832,6 +5942,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
@@ -5940,8 +6055,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/485256",
           "price": 407.27,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 374.99; 5 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 374.99; 5 lojas em estoque; 7 dias -2.5%, 30 dias -1.2%"
         },
         {
           "store": "Mercado Livre",
@@ -5951,7 +6066,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -5960,8 +6075,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/366350708426",
           "price": 399.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 366350708426; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 366350708426; confira o título; item sem frete)"
         },
         {
           "store": "Canal40",
@@ -5970,8 +6085,8 @@ window.__BIDUS__.products = {
           "url": "https://www.canal40.com.br/produtos/booster-box-disney-lorcana-set-1-the-first-chapter-card-packs-ingles-tcg-display-ravensburger-copag/",
           "price": 899.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (nuvemshop:stock 0)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 0; Esgotado)"
         },
         {
           "store": "MYP Cards",
@@ -5980,8 +6095,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/364637/ing-caixa-de-booster-the-first-chapter",
           "price": 4499.9,
           "inStock": true,
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor mcasemiro; 1 un.)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor mcasemiro; 1 un.)",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -6062,6 +6177,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 399.99,
+          "bestBR": 4499.9
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 399.99,
           "bestBR": 4499.9
         }
@@ -6830,8 +6950,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/645298",
           "price": 805.06,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 819.95; 3 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 819.95; 3 lojas em estoque; 7 dias +0.1%, 30 dias 0.0%"
         },
         {
           "store": "COLLECTION REALM",
@@ -6840,8 +6960,8 @@ window.__BIDUS__.products = {
           "url": "https://thecollectionrealm.com/products/lorcana-fabled-booster-box?variant=51168507265311",
           "price": 799.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "MYP Cards",
@@ -6850,8 +6970,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/364903/ing-caixa-de-booster-fabled",
           "price": 4500,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor LanceTCG; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor LanceTCG; 1 un.; 2 ofertas)"
         },
         {
           "store": "Place Games",
@@ -6861,7 +6981,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 27/12/2026); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 27/12/2026); não relido em 01/01/2027"
         },
         {
           "store": "Mercado Livre",
@@ -6871,7 +6991,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "MYP Cards",
@@ -6880,8 +7000,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/492022/ing-caixa-de-booster-fabled",
           "price": 5999.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor ChicoDex; 3 un.; Unid. disponíveis 3)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor ChicoDex; 3 un.; Unid. disponíveis 3)"
         }
       ],
       "history": [
@@ -6964,6 +7084,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 799.99,
           "bestBR": 4500
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 799.99,
+          "bestBR": 4500
         }
       ],
       "notes": "Set 9. Base do Core Constructed (reprints). EAN 4050368986399 (Place Games). Venda geral: 2025-09-05."
@@ -6995,8 +7120,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/652703",
           "price": 219.68,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 219.68; 6 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 219.68; 6 lojas em estoque; 7 dias -0.2%, 30 dias -4.8%"
         },
         {
           "store": "GameNerdz",
@@ -7005,8 +7130,8 @@ window.__BIDUS__.products = {
           "url": "https://www.gamenerdz.com/disney-lorcana-tcg-whispers-in-the-well-booster-box-24",
           "price": 239.97,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (BigCommerce: InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (BigCommerce: InStock; 32 disponíveis)"
         },
         {
           "store": "Wilson Trading Card Co.",
@@ -7015,8 +7140,8 @@ window.__BIDUS__.products = {
           "url": "https://lorcanacompare.com/card/disney-lorcana-whispers-in-the-well-booster-box",
           "price": 219.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 38 de 6 vivas]"
         },
         {
           "store": "Epic One (lorcana.com.br)",
@@ -7026,7 +7151,7 @@ window.__BIDUS__.products = {
           "price": 1199.9,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 01/01/2027"
         },
         {
           "store": "Spellbox",
@@ -7035,8 +7160,8 @@ window.__BIDUS__.products = {
           "url": "https://spellbox.com.br/lorcana-marca/disney-lorcana-whispers-in-the-well-booster-box",
           "price": 828.42,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (JSON-LD OutOfStock; Esgotado)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD OutOfStock; Esgotado)"
         },
         {
           "store": "MYP Cards",
@@ -7045,8 +7170,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/315419/ing-caixa-de-booster-whispers-in-the-well",
           "price": 950,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor MistIce; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor MistIce; 1 un.; 2 ofertas)"
         },
         {
           "store": "Mercado Livre",
@@ -7056,7 +7181,7 @@ window.__BIDUS__.products = {
           "price": 1398,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -7066,7 +7191,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -7075,8 +7200,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/801100311185",
           "price": 229.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 801100311185; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 801100311185; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -7085,8 +7210,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/492772/booster-box-lorcana-whispers-in-the-well",
           "price": 890,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor LojaOSenhorDosTCGs; 2 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor LojaOSenhorDosTCGs; 2 un.)"
         }
       ],
       "history": [
@@ -7169,6 +7294,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 219.68,
           "bestBR": 890
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 219.68,
+          "bestBR": 890
         }
       ],
       "notes": "Set 10. Legal em Core Constructed. Venda geral: 2025-11-14."
@@ -7200,8 +7330,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/664819",
           "price": 216.76,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 205.01; 10 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 205.01; 10 lojas em estoque; 7 dias -3.6%, 30 dias -2.2%"
         },
         {
           "store": "GameNerdz",
@@ -7210,8 +7340,8 @@ window.__BIDUS__.products = {
           "url": "https://www.gamenerdz.com/disney-lorcana-tcg-winterspell-booster-box-24",
           "price": 249.97,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (BigCommerce: InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (BigCommerce: InStock; 23 disponíveis)"
         },
         {
           "store": "Many Realms",
@@ -7220,8 +7350,8 @@ window.__BIDUS__.products = {
           "url": "https://manyrealms.com/products/lorcana-winterspell-booster-box?variant=55957591818406",
           "price": 219.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "Place Games",
@@ -7231,7 +7361,7 @@ window.__BIDUS__.products = {
           "price": 899.88,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 27/12/2026); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 27/12/2026); não relido em 01/01/2027"
         },
         {
           "store": "MYP Cards",
@@ -7240,8 +7370,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/319860/booster-box-winterspell-disney-lorcana",
           "price": 1190,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor ZukaTCG; 2 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor ZukaTCG; 2 un.; 2 ofertas)"
         },
         {
           "store": "Epic One (lorcana.com.br)",
@@ -7251,7 +7381,7 @@ window.__BIDUS__.products = {
           "price": 1299.9,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 01/01/2027"
         },
         {
           "store": "Mercado Livre",
@@ -7261,7 +7391,7 @@ window.__BIDUS__.products = {
           "price": 1551,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -7271,7 +7401,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -7280,8 +7410,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/128275133829",
           "price": 220,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 128275133829; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 128275133829; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -7364,6 +7494,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 216.76,
           "bestBR": 1190
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 216.76,
+          "bestBR": 1190
         }
       ],
       "notes": "Set 11. Legal em Core Constructed. Venda geral: 2026-02-20."
@@ -7395,8 +7530,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/678165",
           "price": 189.56,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 167.08; 4 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 167.08; 4 lojas em estoque; 7 dias -3.2%, 30 dias -12.6%"
         },
         {
           "store": "GameNerdz",
@@ -7406,7 +7541,7 @@ window.__BIDUS__.products = {
           "price": 139.97,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 em 31/12/2026); preço anterior mantido"
+          "note": "anúncio removido da loja (404 em 31/12/2026); preço anterior mantido; não relido em 01/01/2027"
         },
         {
           "store": "Burbank Cards",
@@ -7415,8 +7550,8 @@ window.__BIDUS__.products = {
           "url": "https://burbankcards.com/products/disney-lorcana-wilds-unknown-booster-box?variant=51902416388413",
           "price": 209.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "Epic One (lorcana.com.br)",
@@ -7426,7 +7561,7 @@ window.__BIDUS__.products = {
           "price": 1399.9,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 01/01/2027"
         },
         {
           "store": "Mercado Livre",
@@ -7436,7 +7571,7 @@ window.__BIDUS__.products = {
           "price": 1799,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -7446,7 +7581,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -7455,8 +7590,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/940142915311",
           "price": 224.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 940142915311; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 940142915311; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -7465,8 +7600,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/363823/ing-caixa-de-booster-wilds-unknown",
           "price": 1180,
           "inStock": true,
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor MistIce; 1 un.)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor MistIce; 1 un.; 5 ofertas)",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -7549,6 +7684,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 189.56,
           "bestBR": 1180
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 189.56,
+          "bestBR": 1180
         }
       ],
       "notes": "Set 12. Legal em Core Constructed. Venda geral: 2026-05-15."
@@ -7580,8 +7720,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/690384",
           "price": 180.19,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 176.97; 16 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 176.97; 16 lojas em estoque; 7 dias +0.9%, 30 dias +2.0%"
         },
         {
           "store": "On-Board Gaming",
@@ -7590,8 +7730,8 @@ window.__BIDUS__.products = {
           "url": "https://on-boardgaming.com/products/disney-lorcana-attack-of-the-vine-booster-box?variant=52565158035767",
           "price": 159.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "Mercado Livre",
@@ -7601,7 +7741,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -7611,7 +7751,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -7620,8 +7760,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/128276655317",
           "price": 195,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 128276655317; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 128276655317; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -7630,8 +7770,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/489964/caixa-de-booster-attack-of-the-vine",
           "price": 1104.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor StormCardGames; 1 un.; Envia em 09/01 · Unid. disponíveis 1)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor StormCardGames; 1 un.; Envia em 09/01; promoção De R$ 1.299,99 por R$ 1.104,99)"
         },
         {
           "store": "MYP Cards",
@@ -7640,8 +7780,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/473014/booster-box-disney-lorcana-attack-of-the-vine",
           "price": 999.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor mcasemiro; 2 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor mcasemiro; 2 un.)"
         }
       ],
       "history": [
@@ -7724,6 +7864,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 159.99,
           "bestBR": 999.9
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 159.99,
+          "bestBR": 999.9
         }
       ],
       "notes": "Set 13. Legal em Core Constructed. Venda geral: 2026-07-24."
@@ -7755,8 +7900,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/706239",
           "price": 128.09,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 119.99; 45 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 119.99; 45 lojas em estoque; 7 dias -0.3%, 30 dias -0.1%"
         },
         {
           "store": "TCGplayer (menor anúncio)",
@@ -7765,8 +7910,8 @@ window.__BIDUS__.products = {
           "url": "https://lorcanacompare.com/card/disney-lorcana-hyperia-city-booster-box",
           "price": 119.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "menor anúncio da TCGplayer via Lorcana Compare em 31/12/2026; market US$ 128.09"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "menor anúncio da TCGplayer via Lorcana Compare em 01/01/2027; market US$ 128.09 (preços conferidos em 2026-12-31)"
         },
         {
           "store": "CoolStuffInc",
@@ -7776,7 +7921,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Miniature Market",
@@ -7786,7 +7931,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Amazon US",
@@ -7796,7 +7941,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -7805,8 +7950,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/407466829286",
           "price": 119.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 407466829286; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 407466829286; confira o título; item sem frete)"
         },
         {
           "store": "CHQ Jogos",
@@ -7815,8 +7960,8 @@ window.__BIDUS__.products = {
           "url": "https://www.chqjogos.com.br/card-games/disney-lorcana/lorcana-booster-box-hyperia-city",
           "price": 1149.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (preco_atual R$ 1149,90; availability InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (preco_atual R$ 1149,90; availability InStock)"
         },
         {
           "store": "MYP Cards",
@@ -7825,8 +7970,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/478973/ing-caixa-de-booster-hyperia-city",
           "price": 899.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor GoobaStore; 2 un.; Unid. disponíveis 2)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor GoobaStore; 2 un.; promoção De R$ 1.399,99 por R$ 899,99)"
         },
         {
           "store": "MYP Cards",
@@ -7835,8 +7980,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/490242/boosterbox-hyperia-city",
           "price": 1080,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor manabolt; 1 un.; Unid. disponíveis 1)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor manabolt; 1 un.)"
         },
         {
           "store": "MYP Cards",
@@ -7845,8 +7990,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/456511/disney-lorcana-hyperia-city-booster-box",
           "price": 890,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 1 un.; 2 ofertas)"
         },
         {
           "store": "MetaCards",
@@ -7855,8 +8000,8 @@ window.__BIDUS__.products = {
           "url": "https://metacards.com.br/product/ing-caixa-de-booster-lorcana-hyperia-city",
           "price": 1299.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (JSON-LD InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD InStock; Disponível)"
         },
         {
           "store": "Canal40",
@@ -7865,8 +8010,8 @@ window.__BIDUS__.products = {
           "url": "https://www.canal40.com.br/produtos/booster-box-set-14-hyperia-city-disney-lorcana-cards-ingles-display-ravensburger-copag-cartas-tcg-1vzkt",
           "price": 1399.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (nuvemshop:stock 6)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 6)"
         },
         {
           "store": "MoxLand",
@@ -7876,7 +8021,7 @@ window.__BIDUS__.products = {
           "price": 1199,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "Mercado Livre",
@@ -7886,7 +8031,7 @@ window.__BIDUS__.products = {
           "price": 999.9,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "MYP Cards",
@@ -7895,8 +8040,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/491348/booster-box-disney-lorcana-hyperia-city",
           "price": 729,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor Kakoi; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor Kakoi; 1 un.; 4 ofertas)"
         },
         {
           "store": "Games and Stuff",
@@ -7905,8 +8050,8 @@ window.__BIDUS__.products = {
           "url": "https://gamesandstuffonline.com/products/disney-lorcana-hyperia-city-booster-box?variant=51910861488374",
           "price": 119.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -7989,6 +8134,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 119.95,
           "bestBR": 729
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 119.95,
+          "bestBR": 729
         }
       ],
       "notes": "Set 14. Legal em Core Constructed. EAN 4050368900982 (Canal40). CHQ Jogos indica lançamento BR em 24/10/2026. Venda geral: 2026-10-23."
@@ -8020,8 +8170,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/723336",
           "price": 176.23,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 174.63; 6 lojas em estoque; 6 lojas em pré-venda; pré-venda"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 174.63; 0 lojas em estoque; 6 lojas em pré-venda; pré-venda; 7 dias -5.2%, 30 dias -38.4%"
         },
         {
           "store": "Minted TCG",
@@ -8030,8 +8180,8 @@ window.__BIDUS__.products = {
           "url": "https://mintedtcg.com/products/disney-lorcana-into-the-inkdark-booster-box-into-the-inkdark?variant=56501351580020",
           "price": 143.76,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (pré-venda aberta na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): pré-venda aberta [tabela]"
         },
         {
           "store": "The Castle Games",
@@ -8040,8 +8190,8 @@ window.__BIDUS__.products = {
           "url": "https://castlegameshoppe.com/products/lorcana-into-the-inkdark?variant=67781713068185",
           "price": 179.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (pré-venda aberta na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): pré-venda aberta [tabela]"
         },
         {
           "store": "Amazon US",
@@ -8051,7 +8201,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -8061,7 +8211,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: eBay bloqueia leitura automática; sem BIN no agregador"
+          "note": "sem Buy It Now correspondido pelo Lorcana Compare em 01/01/2027 (sem linha do eBay na página); preço anterior mantido"
         },
         {
           "store": "Mercado Livre",
@@ -8071,7 +8221,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         }
       ],
       "history": [
@@ -8152,6 +8302,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": 143.76,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 143.76,
           "bestBR": null
         }
@@ -8180,8 +8335,8 @@ window.__BIDUS__.products = {
           "url": "https://endocollects.co.uk/products/disney-lorcana-cosmic-quest-booster-box",
           "price": 114.5,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "snippet de busca em 31/12/2026 (listagem da loja: £ 114,50 · Sold Out; o TCGCompare ainda diz in stock em 26/12)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "snippet de busca em 01/01/2027 (listagem da loja: £ 114,50 · Sold Out)"
         },
         {
           "checkedAt": null,
@@ -8191,7 +8346,7 @@ window.__BIDUS__.products = {
           "url": "https://8thworldcollectables.com/products/disney-lorcana-cosmic-quest-booster-box-24-packs",
           "price": 148,
           "inStock": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a busca das 20h não trouxe snippet do produto (snippet das 08h: US$ 148 · Available to order)"
+          "note": "não verificado em 01/01/2027: Shopify bloqueia leitura automática (HTTP 429) e a busca das 08h não trouxe snippet do produto (snippet de 31/12 08h: US$ 148 · Available to order)"
         }
       ],
       "history": [
@@ -8272,6 +8427,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-31",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
@@ -9623,10 +9783,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/623058",
-          "price": 7.99,
+          "price": 8.13,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 7.99; menor anúncio US$ 6.49; 7 dias 0.0%, 30 dias -7.3%; 36 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 6.49; 37 lojas em estoque; 7 dias +1.8%, 30 dias -6.9%"
         }
       ],
       "history": [
@@ -9669,6 +9829,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 7.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 8.13,
+          "bestBR": null
         }
       ],
       "notes": "Deck 'A Harmonious Team' (Amber & Amethyst). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -9698,10 +9863,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/623059",
-          "price": 15.6,
+          "price": 15.58,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 15.60; menor anúncio US$ 13.99; 7 dias -0.5%, 30 dias -3.3%; 28 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 13.99; 29 lojas em estoque; 7 dias -0.6%, 30 dias -3.0%"
         },
         {
           "store": "Canal40",
@@ -9710,8 +9875,8 @@ window.__BIDUS__.products = {
           "url": "https://www.canal40.com.br/produtos/starter-deck-disney-lorcana-set-8-reign-of-jafar-mulan-stitch-cartas-baralho-ingles-tcg-jogo-card-5q68t/",
           "price": 199.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "lido direto da loja: twitter:data2 = 3 un. em estoque em 30/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 3)"
         },
         {
           "store": "Josh's Cards",
@@ -9720,8 +9885,8 @@ window.__BIDUS__.products = {
           "url": "https://lorcanacompare.com/card/disney-lorcana-reign-of-jafar-starter-deck-ruby-and-steel",
           "price": 13.95,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "LA Sports Cards",
@@ -9730,8 +9895,8 @@ window.__BIDUS__.products = {
           "url": "https://lasportscards.com/products/disney-lorcana-reign-of-jafar-ruby-steel-starter-deck?variant=43709810147418",
           "price": 10,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -9774,6 +9939,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 10,
           "bestBR": 199.99
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 10,
+          "bestBR": 199.99
         }
       ],
       "notes": "Deck 'Brave and Brazen' (Ruby & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -9805,8 +9975,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/645306",
           "price": 39.55,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 59.95; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 59.95; 0 lojas em estoque; 7 dias +0.1%, 30 dias +3.1%"
         },
         {
           "store": "MYP Cards",
@@ -9815,8 +9985,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/364490/ing-deck-inicial-fabled-ambar-e-safira",
           "price": 289,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 1 un.; 2 ofertas)"
         },
         {
           "store": "Epic One (lorcana.com.br)",
@@ -9826,7 +9996,7 @@ window.__BIDUS__.products = {
           "price": 159.9,
           "inStock": false,
           "checkedAt": null,
-          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 31/12/2026"
+          "note": "anúncio removido da loja (404 desde 30/12/2026, loja trocou de plataforma); não relido em 01/01/2027"
         }
       ],
       "history": [
@@ -9909,6 +10079,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 39.55,
           "bestBR": 289
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 39.55,
+          "bestBR": 289
         }
       ],
       "notes": "Deck 'Princess Power' (Amber & Sapphire). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -9940,8 +10115,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/645305",
           "price": 57.08,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 59.94; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 59.94; 0 lojas em estoque; 7 dias 0.0%, 30 dias +7.0%"
         },
         {
           "store": "MYP Cards",
@@ -9950,8 +10125,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/364489/ing-deck-inicial-fabled-esmeralda-e-rubi",
           "price": 329.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor SBCardShop; 2 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor SBCardShop; 2 un.)"
         }
       ],
       "history": [
@@ -10034,6 +10209,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 57.08,
           "bestBR": 329.99
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 57.08,
+          "bestBR": 329.99
         }
       ],
       "notes": "Deck 'Standout Headliners' (Emerald & Ruby). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -10065,8 +10245,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/652706",
           "price": 17.78,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 17.78; menor anúncio US$ 12.75; 7 dias 0.2%, 30 dias 5.3%; 23 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 12.75; 25 lojas em estoque; 7 dias 0.0%, 30 dias +4.3%"
         },
         {
           "store": "Spellbox",
@@ -10075,8 +10255,8 @@ window.__BIDUS__.products = {
           "url": "https://spellbox.com.br/lorcana-marca/disney-lorcana-whispers-in-the-well-deck-booster",
           "price": 249.99,
           "inStock": false,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "lido direto da loja: JSON-LD OutOfStock em 30/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD OutOfStock; Esgotado)"
         }
       ],
       "history": [
@@ -10119,6 +10299,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 17.78,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 17.78,
+          "bestBR": null
         }
       ],
       "notes": "Deck 'On the Case' (Sapphire & Steel). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -10150,8 +10335,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/652707",
           "price": 13.66,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 13.66; menor anúncio US$ 9.99; 7 dias 0.0%, 30 dias 5.1%; 26 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 9.99; 27 lojas em estoque; 7 dias 0.0%, 30 dias +4.6%"
         },
         {
           "store": "eBay",
@@ -10160,8 +10345,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/327420155351",
           "price": 17.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "Buy It Now do eBay (anúncio 327420155351) via Lorcana Compare em 30/12/2026; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 327420155351; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -10204,6 +10389,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 13.66,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 13.66,
+          "bestBR": null
         }
       ],
       "notes": "Deck 'Spectacular Specters' (Amber & Emerald). 60 cartas + 2 foil + 11 tokens + 1 booster."
@@ -10233,10 +10423,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/682038",
-          "price": 19.97,
+          "price": 19.91,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 19.97; menor anúncio US$ 19.97; 7 dias 1.6%, 30 dias 49.7%; 25 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 19.91; 25 lojas em estoque; 7 dias +0.1%, 30 dias +53.9%"
         },
         {
           "store": "Layton Gaming",
@@ -10245,8 +10435,8 @@ window.__BIDUS__.products = {
           "url": "https://laytongaming.com/products/disney-lorcana-2-player-starter-set-starter-deck?variant=54577763254644",
           "price": 9.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "MYP Cards",
@@ -10255,8 +10445,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/490246/kit-inicial-wilds-unknown-2-player-starter-set",
           "price": 240,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "anúncio do marketplace manabolt (MYP Cards), lido em 30/12/2026: 1 un."
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor manabolt; 1 un.)"
         },
         {
           "store": "MYP Cards",
@@ -10265,8 +10455,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/474575/disney-lorcana-wilds-unknown-two-player-starter-set",
           "price": 225,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "anúncio do marketplace LEALTCG (MYP Cards), lido em 30/12/2026: 1 un. na oferta mais barata; promoção De R$ 250,00 por R$ 225,00; Envia em 06/01; 2 ofertas; 2ª PimentinhaTGL | 1 un. | R$ 299,00"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor LEALTCG; 1 un.; promoção De R$ 250,00 por R$ 225,00; Envia em 06/01; 2 ofertas (2ª PimentinhaTGL 1 un. R$ 299,00))"
         },
         {
           "store": "MYP Cards",
@@ -10275,8 +10465,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/364895/ing-kit-inicial-wilds-unknown-2-player-starter-set",
           "price": 169.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "anúncio do marketplace MascateArcano (MYP Cards), lido em 30/12/2026: 3 un. na oferta mais barata; 2 ofertas; 2ª GoobaStore | 1 un. | R$ 299,99"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor MascateArcano; 3 un.; 2 ofertas (2ª GoobaStore 1 un. R$ 299,99))"
         },
         {
           "store": "Triad Group",
@@ -10285,8 +10475,8 @@ window.__BIDUS__.products = {
           "url": "https://triadgroup.shop/products/disney-lorcana-wilds-unknown-2-player-starter-set?variant=46507807047879",
           "price": 22.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -10329,6 +10519,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 9.99,
           "bestBR": 169.99
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 9.99,
+          "bestBR": 169.99
         }
       ],
       "notes": "2 decks de 60 cartas, 2 deck boxes, 13 tokens, 2 lore trackers. Sem booster."
@@ -10360,8 +10555,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/717854",
           "price": 14.6,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 13.65; 28 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 13.65; 28 lojas em estoque; 7 dias -8.7%, 30 dias -19.8%"
         },
         {
           "store": "CHQ Jogos",
@@ -10370,8 +10565,8 @@ window.__BIDUS__.products = {
           "url": "https://www.chqjogos.com.br/card-games/disney-lorcana/disney-lorcana-hyperia-city-2-player-starter-deck",
           "price": 249.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (preco_atual R$ 249,90; availability InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (preco_atual R$ 249,90; availability InStock)"
         },
         {
           "store": "Spellbox",
@@ -10380,8 +10575,8 @@ window.__BIDUS__.products = {
           "url": "https://spellbox.com.br/lorcana/disney-lorcana-hyperia-city-2-player-starter-set",
           "price": 249.9,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026: página diz 'Em estoque' mas o JSON-LD é InStoreOnly e o FAQ mantém 'compras pelo site temporariamente pausadas' (loja física)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027: página diz 'Em estoque' mas o JSON-LD é InStoreOnly e o site segue em implementação ('em breve você poderá comprar pelo nosso novo site') = venda online pausada (loja física)"
         },
         {
           "store": "Amazon US",
@@ -10391,7 +10586,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -10400,8 +10595,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/168921140825",
           "price": 15.95,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 168921140825; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 168921140825; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -10410,8 +10605,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/478974/ingkit-inicial-hyperia-city-2-player-starter-set",
           "price": 229.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor GoobaStore; 3 un.; Unid. disponíveis 3 · Unid. vendidas 1)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor GoobaStore; 3 un.; promoção De R$ 299,99 por R$ 229,99; Unid. vendidas 1)"
         },
         {
           "store": "MYP Cards",
@@ -10420,8 +10615,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/486336/kit-inicial-hyperia-city-2-player-starter-set",
           "price": 219.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 2 un.; Unid. disponíveis 2)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor EVOLUCARDS; 2 un.)"
         }
       ],
       "history": [
@@ -10504,6 +10699,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 14.6,
           "bestBR": 219.9
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 14.6,
+          "bestBR": 219.9
         }
       ],
       "notes": "Decks 'Madcap Whimsy' (Amethyst & Steel, Madam Mim) e 'Technically Terrific' (Emerald & Sapphire, Baymax). 17 tokens. Sem booster."
@@ -10533,10 +10733,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/555143",
-          "price": 14.06,
+          "price": 13.91,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 14.06; menor anúncio US$ 11.00; 7 dias 3.4%, 30 dias -0.5%; 0 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 11; 0 lojas em estoque; 7 dias +2.3%, 30 dias -1.6%"
         },
         {
           "store": "eBay",
@@ -10545,8 +10745,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/326827211533",
           "price": 16.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "Buy It Now do eBay (anúncio 326827211533) via Lorcana Compare em 30/12/2026; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 326827211533; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -10589,6 +10789,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 14.06,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 13.91,
+          "bestBR": null
         }
       ],
       "notes": "2 decks de 30 cartas que crescem para 60 com 4 reward packs; tabuleiro e 30 contadores."
@@ -10620,8 +10825,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/482411",
           "price": 417.4,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 401.64; 1 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 401.64; 1 lojas em estoque; 7 dias +1.9%, 30 dias +5.8%"
         },
         {
           "store": "Littleroot Games",
@@ -10630,8 +10835,8 @@ window.__BIDUS__.products = {
           "url": "https://dublin.littlerootgames.com/products/the-first-chapter-illumineers-trove?variant=42850281226417",
           "price": 385,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -10714,6 +10919,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 385,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 385,
+          "bestBR": null
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -10745,8 +10955,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/645299",
           "price": 284.93,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 290.00; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 290; 0 lojas em estoque; 7 dias +0.1%, 30 dias -0.6%"
         },
         {
           "store": "eBay",
@@ -10755,8 +10965,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/287787111183",
           "price": 265,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "sem Buy It Now correspondido pelo agregador em 31/12/2026 (só busca/\"último preço conhecido\" na página); preço anterior mantido"
+          "checkedAt": null,
+          "note": "sem Buy It Now correspondido pelo Lorcana Compare em 01/01/2027 (só \"último preço conhecido\" (Stale price) na página); preço anterior mantido"
         },
         {
           "store": "MetaCards",
@@ -10765,8 +10975,8 @@ window.__BIDUS__.products = {
           "url": "https://metacards.com.br/product/disney-lorcana-fabled-illumineer-s-trove-en",
           "price": 2999.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (JSON-LD InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD InStock; Disponível)"
         }
       ],
       "history": [
@@ -10849,6 +11059,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 284.93,
           "bestBR": 2999.9
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 284.93,
+          "bestBR": 2999.9
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -10880,8 +11095,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/652709",
           "price": 106.57,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 109.58; 2 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 109.58; 2 lojas em estoque; 7 dias +1.3%, 30 dias -2.7%"
         },
         {
           "store": "GameLandia",
@@ -10890,8 +11105,8 @@ window.__BIDUS__.products = {
           "url": "https://gamelandia.fun/products/disney-lorcana-whispers-in-the-well-illumineer-s-trove-whispers-in-the-well-652709",
           "price": 44.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 5 de 2 vivas]"
         }
       ],
       "history": [
@@ -10974,6 +11189,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 106.57,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 106.57,
+          "bestBR": null
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11005,8 +11225,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/664826",
           "price": 100.51,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 89.99; 3 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 89.99; 3 lojas em estoque; 7 dias +1.6%, 30 dias +7.9%"
         },
         {
           "store": "Taverna do Turno",
@@ -11015,8 +11235,8 @@ window.__BIDUS__.products = {
           "url": "https://tavernadoturno.com.br/produtos/illumineers-trove-winterspell-lorcana-ingles/",
           "price": 850,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (nuvemshop:stock 0)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 0; Esgotado)"
         }
       ],
       "history": [
@@ -11099,6 +11319,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 100.51,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 100.51,
+          "bestBR": null
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11130,8 +11355,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/678168",
           "price": 99.62,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 84.99; 2 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 84.99; 2 lojas em estoque; 7 dias -0.2%, 30 dias +0.2%"
         },
         {
           "store": "Guardian Cards & Comics",
@@ -11141,7 +11366,7 @@ window.__BIDUS__.products = {
           "price": 89.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja não aparece mais na lista do Lorcana Compare (anúncio removido?)"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "Loja da Lorcana",
@@ -11150,8 +11375,8 @@ window.__BIDUS__.products = {
           "url": "https://lojadalorcana.com.br/product/wilds-unknown-illumineers-trove",
           "price": 1200,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (Pix R$ 1200,00; no cartão R$ 1333,33; JSON-LD InStock; página diz 'Último disponível')"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (Pix R$ 1.200,00; no cartão R$ 1.333,33; JSON-LD InStock; página diz 'Último disponível')"
         }
       ],
       "history": [
@@ -11234,6 +11459,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 99.62,
           "bestBR": 1200
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 99.62,
+          "bestBR": 1200
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11263,10 +11493,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/690388",
-          "price": 91.91,
+          "price": 91.71,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 91.91; menor anúncio US$ 84.00; 7 dias 1.6%, 30 dias 10.7%; 10 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 84; 11 lojas em estoque; 7 dias +0.7%, 30 dias +10.4%"
         },
         {
           "store": "Devastation Store",
@@ -11275,8 +11505,8 @@ window.__BIDUS__.products = {
           "url": "https://us.storedevastation.com/products/disney-lorcana-attack-of-the-vine-illumineers-trove?variant=47534265729195",
           "price": 80,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "eBay",
@@ -11285,8 +11515,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/820498971176",
           "price": 75,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "Buy It Now do eBay (anúncio 820498971176) via Lorcana Compare em 30/12/2026; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 820498971176; confira o título; item sem frete)"
         },
         {
           "store": "MYP Cards",
@@ -11295,8 +11525,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/476227/attack-of-the-vine-illumineers-trove",
           "price": 859,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "anúncio do marketplace AleKrabbe (MYP Cards), lido em 30/12/2026: 1 un. na oferta mais barata; 2 ofertas; 2ª ShinyTavern | 1 un. | R$ 1.250,00"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor AleKrabbe; 1 un.; 2 ofertas (2ª ShinyTavern 1 un. R$ 1.250,00))"
         }
       ],
       "history": [
@@ -11339,6 +11569,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 75,
           "bestBR": 859
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 75,
+          "bestBR": 859
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11370,8 +11605,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/706243",
           "price": 62.07,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 57.49; 19 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 57.49; 19 lojas em estoque; 7 dias +1.3%, 30 dias -7.5%"
         },
         {
           "store": "Games and Stuff",
@@ -11380,8 +11615,8 @@ window.__BIDUS__.products = {
           "url": "https://lorcanacompare.com/card/disney-lorcana-hyperia-city-illumineers-trove",
           "price": 59.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 27 de 19 vivas]"
         },
         {
           "store": "Minted TCG",
@@ -11390,8 +11625,8 @@ window.__BIDUS__.products = {
           "url": "https://mintedtcg.com/products/disney-lorcana-hyperia-city-illumineers-trove-hyperia-city?variant=56192176161140",
           "price": 64.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "MYP Cards",
@@ -11400,8 +11635,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/456514/disney-lorcana-hyperia-city-illumineers-trove",
           "price": 1499,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor ShinyTavern; 1 un.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor ShinyTavern; 1 un.)"
         },
         {
           "store": "MYP Cards",
@@ -11410,8 +11645,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/486269/etb-kit-colecionavel-illumineers-trove-hyperia-city",
           "price": 1200,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor OdinRD; 1 un.; Unid. disponíveis 1 · PRONTA ENTREGA.)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor OdinRD; 1 un.; PRONTA ENTREGA; descrição cita '8 boosters Wilds Unknown' (conferir o conteúdo))"
         },
         {
           "store": "Alchemist's Refuge",
@@ -11420,8 +11655,8 @@ window.__BIDUS__.products = {
           "url": "https://alchemistsrefuge.shop/products/disney-lorcana-hyperia-city-illumineers-trove-hyperia-city-14?variant=50684005187839",
           "price": 55.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 29 de 19 vivas]"
         },
         {
           "store": "Hasty Goblin Games",
@@ -11430,8 +11665,8 @@ window.__BIDUS__.products = {
           "url": "https://hastygoblingames.com/products/disney-lorcana-hyperia-city-illumineers-trove?variant=67839189942578",
           "price": 49.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -11514,6 +11749,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 49.99,
           "bestBR": 1200
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 49.99,
+          "bestBR": 1200
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11545,8 +11785,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/723343",
           "price": 90.56,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 77.93; 3 lojas em estoque; 3 lojas em pré-venda; pré-venda"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 77.93; 0 lojas em estoque; 3 lojas em pré-venda; pré-venda; 7 dias -7.1%, 30 dias -20.1%"
         },
         {
           "store": "The Castle Games",
@@ -11555,8 +11795,8 @@ window.__BIDUS__.products = {
           "url": "https://castlegameshoppe.com/products/lorcana-into-the-inkdark-illumineers-trove?variant=67781734236313",
           "price": 89.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (pré-venda aberta na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): pré-venda aberta [tabela]"
         },
         {
           "store": "COLLECTION REALM",
@@ -11565,8 +11805,8 @@ window.__BIDUS__.products = {
           "url": "https://thecollectionrealm.com/products/disney-lorcana-tcg-into-the-inkdark-illumineers-trove-trading-card-game-collection-with-8-booster-packs-storage-box-6-card-dividers-6-damage-dice-lore-counter-preorder-release-date-february-12-2027?variant=53190415515935",
           "price": 79.99,
           "inStock": true,
-          "note": "via Lorcana Compare em 31/12/2026 (pré-venda aberta na tabela do agregador)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): pré-venda aberta [tabela]",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -11649,6 +11889,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 79.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 79.99,
+          "bestBR": null
         }
       ],
       "notes": "8 boosters + box de armazenamento + 6 dados + lore counter (TFC: 2 deck boxes + guia). Sem deck pronto."
@@ -11678,10 +11923,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/543862",
-          "price": 48.62,
+          "price": 49.14,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 48.62; menor anúncio US$ 43.99; 7 dias 0.7%, 30 dias 1.5%; 27 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 43.99; 29 lojas em estoque; 7 dias +1.7%, 30 dias +2.6%"
         },
         {
           "store": "Gator's Card Den",
@@ -11690,8 +11935,8 @@ window.__BIDUS__.products = {
           "url": "https://gatorscardden.com/products/disney-lorcana-illumineers-quest-deep-trouble?variant=45815348592674",
           "price": 37.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via tabela do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -11732,6 +11977,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-30",
+          "bestUS": 37.99,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": 37.99,
           "bestBR": null
         }
@@ -11763,10 +12013,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/623065",
-          "price": 23.15,
+          "price": 24.55,
           "inStock": true,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "market price via Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29); TCGplayer market US$ 23.15; menor anúncio US$ 16.49; 7 dias 2.8%, 30 dias 14.2%; 37 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-29)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 15.49; 37 lojas em estoque; 7 dias +7.5%, 30 dias +21.1%"
         },
         {
           "store": "GameLandia",
@@ -11776,7 +12026,7 @@ window.__BIDUS__.products = {
           "price": 69.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 30/12/2026: loja (Shopify) não listada no agregador e sem leitura direta (HTTP 429 nas últimas rodadas); preço anterior mantido"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "Capes and Crepes Board Game Cafe",
@@ -11785,8 +12035,8 @@ window.__BIDUS__.products = {
           "url": "https://lorcanacompare.com/card/disney-lorcana-illumineers-quest-palace-heist",
           "price": 19.99,
           "inStock": false,
-          "checkedAt": "2026-12-30T08:19:30-03:00",
-          "note": "loja via lista de lojas do Lorcana Compare em 30/12/2026 (preços conferidos em 2026-12-29): esgotado [posição 46 de 37 vivas]"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 47 de 37 vivas]"
         }
       ],
       "history": [
@@ -11829,6 +12079,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 23.15,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 24.55,
+          "bestBR": null
         }
       ],
       "notes": "Jogo cooperativo (não é set numerado). Venda geral: 2025-06-06."
@@ -11858,10 +12113,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/701135",
-          "price": 24.91,
+          "price": 24.73,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 24.91; menor anúncio US$ 24; 7 dias 6%, 30 dias -13%; 47 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 23; 47 lojas em estoque; 7 dias +4.1%, 30 dias -13.7%"
         },
         {
           "store": "Gamers Guild AZ",
@@ -11870,8 +12125,8 @@ window.__BIDUS__.products = {
           "url": "https://gamersguildaz.com/products/disney-lorcana-set-13-attack-of-the-vine-illumineers-quest-great-hunny-rescue?variant=53400940937579",
           "price": 23.8,
           "inStock": false,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via lista de lojas do Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30): esgotado [posição 48 de 47 vivas]"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 49 de 47 vivas]"
         }
       ],
       "history": [
@@ -11914,6 +12169,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 24.91,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 24.73,
+          "bestBR": null
         }
       ],
       "notes": "Jogo cooperativo (não é set numerado). Venda geral: 2026-10-02."
@@ -11945,8 +12205,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/482407",
           "price": 93.62,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 93.62; menor anúncio US$ 78.01; 7 dias 1.4%, 30 dias 4.4%; 0 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 78.01; 0 lojas em estoque; 7 dias +1.3%, 30 dias +4.4%"
         }
       ],
       "history": [
@@ -11989,6 +12249,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 93.62,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 93.62,
+          "bestBR": null
         }
       ],
       "notes": "2 cartas oversize + 2 foil jogáveis + 4 boosters + 32 contadores."
@@ -12015,8 +12280,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/531528",
           "price": 28.18,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 28.18; menor anúncio US$ 14.99; 7 dias 0%, 30 dias 1.1%; 12 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 14.99; 12 lojas em estoque; 7 dias 0.0%, 30 dias +1.1%"
         }
       ],
       "history": [
@@ -12059,6 +12324,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 28.18,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 28.18,
+          "bestBR": null
         }
       ],
       "notes": "MSRP não confirmado nesta pesquisa (market US$28 sugere US$29,99)."
@@ -12085,8 +12355,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/578122",
           "price": 27.39,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 27.39; menor anúncio US$ 24.99; 7 dias 0%, 30 dias -9.4%; 22 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 24.99; 23 lojas em estoque; 7 dias 0.0%, 30 dias -9.4%"
         },
         {
           "store": "GameLandia",
@@ -12096,7 +12366,7 @@ window.__BIDUS__.products = {
           "price": 24.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 2026-12-30: loja (Shopify) não listada no agregador e sem leitura direta (HTTP 429 nas últimas rodadas); preço anterior mantido"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "Gamers Guild AZ",
@@ -12105,8 +12375,8 @@ window.__BIDUS__.products = {
           "url": "https://gamersguildaz.com/products/lorcana-tcg-azurite-sea-stitch-collectors-gift-set?variant=51687085212011",
           "price": 26.02,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via tabela do Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30): em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         }
       ],
       "history": [
@@ -12149,6 +12419,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 26.02,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 26.02,
+          "bestBR": null
         }
       ],
       "notes": "Conteúdo: cartas exclusivas de Stitch + boosters (GameLandia listava a US$24,99)."
@@ -12175,8 +12450,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/607765",
           "price": 38.14,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 38.14; menor anúncio US$ 30; 7 dias 3%, 30 dias 3.2%; 1 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 30; 2 lojas em estoque; 7 dias +1.5%, 30 dias +3.2%"
         }
       ],
       "history": [
@@ -12219,6 +12494,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 38.14,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 38.14,
+          "bestBR": null
         }
       ],
       "notes": "MSRP não confirmado nesta pesquisa."
@@ -12245,8 +12525,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/645308",
           "price": 46.87,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 26.85; 2 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 26.85; 2 lojas em estoque; 7 dias +5.6%, 30 dias +3.6%"
         },
         {
           "store": "Gator's Card Den",
@@ -12255,8 +12535,8 @@ window.__BIDUS__.products = {
           "url": "https://gatorscardden.com/products/disney-lorcana-fabled-gift-box-elsa-does-not-contain-fabled-packs-limit-1?variant=47499534663714",
           "price": 29.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "via Lorcana Compare em 31/12/2026 (loja em estoque na tabela do agregador)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31): em estoque [tabela]"
         },
         {
           "store": "Anime Quest",
@@ -12265,8 +12545,8 @@ window.__BIDUS__.products = {
           "url": "https://animequest.com.br/produtos/disney-lorcana-tcg-elsa-gift-box-ravensburger-1bw9h/",
           "price": 350,
           "inStock": false,
-          "note": "lido direto da loja em 31/12/2026 (nuvemshop:stock 0)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 0; Esgotado)",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         },
         {
           "store": "Mercado Livre",
@@ -12275,7 +12555,7 @@ window.__BIDUS__.products = {
           "url": "https://www.mercadolivre.com.br/caixa-de-presente-ravensburger-lorcana-elsa-5-pacotes-de-re/p/MLB2072409957",
           "price": 489.3,
           "inStock": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador",
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador",
           "checkedAt": null
         },
         {
@@ -12286,7 +12566,7 @@ window.__BIDUS__.products = {
           "url": "https://www.amazon.com.br/dp/B0DTK2D12T",
           "price": 590,
           "inStock": null,
-          "note": "não verificado em 31/12/2026: Amazon bloqueia leitura automática; buscas das 20h sem preço/estoque no snippet (snippet das 08h: R$ 590 · In stock)"
+          "note": "não verificado em 01/01/2027: Amazon bloqueia leitura automática; buscas sem preço/estoque no snippet (snippet de 31/12 08h: R$ 590 · In stock; radardecartas cita Magalu R$ 612,81 em 22/12)"
         }
       ],
       "history": [
@@ -12369,6 +12649,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 29.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 29.99,
+          "bestBR": null
         }
       ],
       "notes": "MSRP não confirmado nesta pesquisa."
@@ -12398,10 +12683,10 @@ window.__BIDUS__.products = {
           "country": "US",
           "currency": "USD",
           "url": "https://www.tcgplayer.com/product/668328",
-          "price": 27.71,
+          "price": 27.63,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 27.71; menor anúncio US$ 25; 7 dias -2.4%, 30 dias 11.9%; 24 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 25; 23 lojas em estoque; 7 dias -2.4%, 30 dias +11.5%"
         },
         {
           "store": "GameLandia",
@@ -12411,7 +12696,7 @@ window.__BIDUS__.products = {
           "price": 24.79,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 2026-12-30: loja (Shopify) não listada no agregador e sem leitura direta (HTTP 429 nas últimas rodadas); preço anterior mantido"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "Mercado Livre",
@@ -12421,7 +12706,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 2026-12-30: loja não permite leitura automática; preço anterior mantido"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Columbus Card Shop",
@@ -12430,18 +12715,18 @@ window.__BIDUS__.products = {
           "url": "https://columbuscardshop.com/products/disney-lorcana-winterspell-gift-box-scrooge-mcduck-11-668328?variant=48001806106775",
           "price": 19.99,
           "inStock": false,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via lista de lojas do Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30): esgotado [posição 44 de 24 vivas]"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 45 de 23 vivas]"
         },
         {
           "store": "eBay",
           "country": "US",
           "currency": "USD",
-          "url": "https://www.ebay.com/itm/198879606000",
-          "price": 29.99,
+          "url": "https://www.ebay.com/itm/358736590095",
+          "price": 32.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "Buy It Now do eBay (anúncio 198879606000) via Lorcana Compare em 2026-12-30; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 358736590095; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -12484,6 +12769,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 27.71,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 27.63,
+          "bestBR": null
         }
       ],
       "notes": "Lançado 13/03/2026 (pós-set)."
@@ -12515,8 +12805,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/719729",
           "price": 36.81,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 23.00; 21 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 23; 21 lojas em estoque; 7 dias +0.1%, 30 dias -18.2%"
         },
         {
           "store": "Amazon US",
@@ -12526,7 +12816,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "eBay",
@@ -12535,8 +12825,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/820540919880",
           "price": 45.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 820540919880; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 820540919880; confira o título; item sem frete)"
         },
         {
           "store": "Mercado Livre",
@@ -12546,7 +12836,7 @@ window.__BIDUS__.products = {
           "price": null,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: loja bloqueia leitura automática; sem snippet de agregador"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "Galaxy Games LLC",
@@ -12556,7 +12846,7 @@ window.__BIDUS__.products = {
           "price": 29.99,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Shopify bloqueia leitura automática (HTTP 429) e a loja não aparece no agregador"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         }
       ],
       "history": [
@@ -12639,6 +12929,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 36.81,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 36.81,
+          "bestBR": null
         }
       ],
       "notes": "5 boosters + carta promo Beast."
@@ -12665,8 +12960,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/646033",
           "price": 106.21,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 95.00; 1 lojas em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 95; 1 lojas em estoque; 7 dias +0.2%, 30 dias +5.5%"
         },
         {
           "store": "Guardian Cards & Comics",
@@ -12675,8 +12970,8 @@ window.__BIDUS__.products = {
           "url": "https://guardiangamingvt.com/products/disney-lorcana-fabled-collection-starter-set-fabled-9?variant=69884308619507",
           "price": 99.99,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 31/12/2026"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 15 de 1 vivas]"
         },
         {
           "store": "Jamble",
@@ -12686,7 +12981,7 @@ window.__BIDUS__.products = {
           "price": 1429.89,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 31/12/2026: Jamble em HTTP 429 (Vercel Security Checkpoint) e sem snippet novo"
+          "note": "não verificado em 01/01/2027: loja bloqueia leitura automática; sem snippet de agregador"
         },
         {
           "store": "MetaCards",
@@ -12695,8 +12990,8 @@ window.__BIDUS__.products = {
           "url": "https://metacards.com.br/product/disney-lorcana-fabled-collection-starter-set-mickey-tinker-bell-en",
           "price": 1199.9,
           "inStock": true,
-          "note": "lido direto da loja em 31/12/2026 (JSON-LD InStock)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD InStock; Disponível)",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -12779,6 +13074,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 106.21,
           "bestBR": 1199.9
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 106.21,
+          "bestBR": 1199.9
         }
       ],
       "notes": "4 boosters + promo + portfolio + guia (sem deck). MSRP não confirmado."
@@ -12810,8 +13110,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/668330",
           "price": 43.83,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 43.83; menor anúncio US$ 34; 7 dias -2.4%, 30 dias 5.9%; 0 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 34; 0 lojas em estoque; 7 dias -2.1%, 30 dias +5.9%"
         },
         {
           "store": "GameLandia",
@@ -12821,7 +13121,7 @@ window.__BIDUS__.products = {
           "price": 39.92,
           "inStock": null,
           "checkedAt": null,
-          "note": "não verificado em 2026-12-30: loja (Shopify) não listada no agregador e sem leitura direta (HTTP 429 nas últimas rodadas); preço anterior mantido"
+          "note": "não verificado em 01/01/2027: loja não aparece na lista do Lorcana Compare (anúncio removido?; preços conferidos em 2026-12-31)"
         },
         {
           "store": "MYP Cards",
@@ -12830,8 +13130,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/393894/kit-colecionavel-collection-starter-set-winterspell",
           "price": 459.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "anúncio do marketplace GuaxiTCG (MYP Cards), lido em 2026-12-30: 1 un.; Marketplace com 1 un. no total (única oferta); lido na listagem Caixa de Booster p.1 (produto 393894: Marketplace, 1 un., R$ 459,99, sem mudança); vendedor conforme leitura anterior (não exibido na listagem)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor GuaxiTCG; 1 un.; única oferta)"
         },
         {
           "store": "Wilson Trading Card Co.",
@@ -12840,8 +13140,8 @@ window.__BIDUS__.products = {
           "url": "https://wilsontradingcardco.com/products/disney-lorcana-lorcana-tcg-winterspell-collection-starter-set-stitch-edition?variant=50521190039771",
           "price": 39.99,
           "inStock": false,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "loja via lista de lojas do Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30): esgotado [posição 13 de 0 vivas]"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "esgotada segundo a lista de lojas do Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31) [posição 14 de 0 vivas]"
         },
         {
           "store": "eBay",
@@ -12850,8 +13150,18 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/257630089504",
           "price": 47.49,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "Buy It Now do eBay (anúncio 257630089504) via Lorcana Compare em 2026-12-30; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 257630089504; confira o título; item sem frete)"
+        },
+        {
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "store": "MYP Cards",
+          "country": "BR",
+          "currency": "BRL",
+          "url": "https://mypcards.com/outros/produto/509225/kit-colecionavel-collection-starter-set-winterspell",
+          "price": 399.99,
+          "inStock": true,
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor SBCardShop; 2 un.; botão Comprar; idioma Inglês; conteúdo: 4 boosters + fichário 2x2 + carta promo foil + guia)"
         }
       ],
       "history": [
@@ -12894,6 +13204,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 43.83,
           "bestBR": 459.99
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 43.83,
+          "bestBR": 399.99
         }
       ],
       "notes": "4 boosters? Não: 48 cartas aleatórias + portfolio + promo (shonentcg)."
@@ -12920,8 +13235,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/696136",
           "price": 28.63,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 28.63; menor anúncio US$ 24.98; 7 dias 3.2%, 30 dias -8.8%; 13 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 24.98; 12 lojas em estoque; 7 dias +2.0%, 30 dias -8.8%"
         }
       ],
       "history": [
@@ -12964,6 +13279,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 28.63,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 28.63,
+          "bestBR": null
         }
       ],
       "notes": "4 boosters + promo Rapunzel + portfolio + guia. MSRP não confirmado ('n/a' nas lojas)."
@@ -12990,8 +13310,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/702474",
           "price": 319.38,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 334.00; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 334; 0 lojas em estoque; 7 dias +0.2%, 30 dias -1.1%"
         },
         {
           "store": "MYP Cards",
@@ -13000,8 +13320,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/454762/curators-collection-heroines-edition",
           "price": 3000,
           "inStock": true,
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor EchoTCG; 3 un.; Unid. disponíveis 3)",
-          "checkedAt": "2026-12-31T20:21:17-03:00"
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor EchoTCG; 3 un.; Unid. disponíveis 3)",
+          "checkedAt": "2027-01-01T08:13:36-03:00"
         }
       ],
       "history": [
@@ -13084,6 +13404,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 319.38,
           "bestBR": 3000
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 319.38,
+          "bestBR": 3000
         }
       ],
       "notes": "Collection box com 6 cartas; preço oficial não divulgado."
@@ -13110,8 +13435,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/712752",
           "price": 206.19,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "market price via Lorcana Compare em 2026-12-30 (preços conferidos em 2026-12-30); TCGplayer market US$ 206.19; menor anúncio US$ 200; 7 dias 0.3%, 30 dias 7%; 0 lojas em estoque na comparação; TCGplayer em estoque (In stock as of 2026-12-30)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 194.99; 0 lojas em estoque; 7 dias +0.3%, 30 dias +7.0%"
         },
         {
           "store": "eBay",
@@ -13120,8 +13445,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/227597088602",
           "price": 179.99,
           "inStock": true,
-          "checkedAt": "2026-12-30T20:16:41.708-03:00",
-          "note": "Buy It Now do eBay (anúncio 227597088602) via Lorcana Compare em 2026-12-30; conferir o título"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 227597088602; confira o título; item sem frete)"
         }
       ],
       "history": [
@@ -13164,6 +13489,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-30",
           "bestUS": 179.99,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 179.99,
+          "bestBR": null
         }
       ],
       "notes": "Lançado 16/10/2026; preço oficial não divulgado."
@@ -13195,8 +13525,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/711071",
           "price": 130.84,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 112.91; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 112.91; 0 lojas em estoque; 7 dias -0.1%, 30 dias -6.3%"
         },
         {
           "store": "MYP Cards",
@@ -13205,8 +13535,8 @@ window.__BIDUS__.products = {
           "url": "https://mypcards.com/outros/produto/458824/disney-lorcana-d23-collection-2026-d23-promos-d23",
           "price": 3500,
           "inStock": null,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido em 31/12/2026 (MYP Cards; anúncio do marketplace, vendedor YassTalon; 1 un.; Unid. disponíveis 1 · Frete grátis; sem botão Comprar)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido em 01/01/2027 (MYP Cards; anúncio do marketplace, vendedor YassTalon; 1 un.; sem botão Comprar (só 'Enviar mensagem ao vendedor'); Frete grátis)"
         },
         {
           "store": "Utopia Collectibles",
@@ -13215,8 +13545,8 @@ window.__BIDUS__.products = {
           "url": "https://www.utopiacollectibles.com.br/produtos/disney-lorcana-exclusivo-d23-box-set-2026-lacrado-18ukg",
           "price": 2199,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (nuvemshop:stock 4)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (nuvemshop:stock 4)"
         }
       ],
       "history": [
@@ -13299,6 +13629,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 130.84,
           "bestBR": 2199
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 130.84,
+          "bestBR": 2199
         }
       ],
       "notes": "Anunciado na D23 (ago/2026); data exata de venda não confirmada."
@@ -13325,8 +13660,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/559531",
           "price": 407.78,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 369.99; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 369.99; 0 lojas em estoque; 7 dias -0.6%, 30 dias -6.5%"
         },
         {
           "store": "eBay",
@@ -13335,8 +13670,8 @@ window.__BIDUS__.products = {
           "url": "https://www.ebay.com/itm/168825779273",
           "price": 404.99,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 31/12/2026 (anúncio 168825779273; confira o título)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "Buy It Now do eBay correspondido pelo Lorcana Compare em 01/01/2027 (anúncio 168825779273; confira o título; item sem frete)"
         },
         {
           "store": "MetaCards",
@@ -13345,8 +13680,8 @@ window.__BIDUS__.products = {
           "url": "https://metacards.com.br/product/ing-colecao-lorcana-d23-collection-2024",
           "price": 5199.9,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (JSON-LD InStock)"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (JSON-LD InStock; Disponível)"
         }
       ],
       "history": [
@@ -13429,6 +13764,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 404.99,
           "bestBR": 5199.9
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 404.99,
+          "bestBR": 5199.9
         }
       ],
       "notes": "Exclusiva da D23 Expo 2024 (set de 6 cartas + acessórios)."
@@ -13455,8 +13795,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/516281",
           "price": 131.12,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 114.49; nenhuma loja em estoque"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 114.49; 0 lojas em estoque; 7 dias -0.7%, 30 dias -11.1%"
         },
         {
           "store": "Loja da Lorcana",
@@ -13465,8 +13805,8 @@ window.__BIDUS__.products = {
           "url": "https://lojadalorcana.com.br/product/disney-lorcana-disney100-collectors-edition",
           "price": 2999,
           "inStock": false,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "lido direto da loja em 31/12/2026 (preço R$ 2999,00; JSON-LD OutOfStock; página diz 'Último disponível')"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "lido direto da loja em 01/01/2027 (preço R$ 2.999,00; JSON-LD OutOfStock; Esgotado)"
         }
       ],
       "history": [
@@ -13549,6 +13889,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 131.12,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 131.12,
+          "bestBR": null
         }
       ],
       "notes": "Data de lançamento não registrada no TCGplayer."
@@ -13580,8 +13925,8 @@ window.__BIDUS__.products = {
           "url": "https://www.tcgplayer.com/product/723333",
           "price": 1160,
           "inStock": true,
-          "checkedAt": "2026-12-31T20:21:17-03:00",
-          "note": "market da TCGplayer via Lorcana Compare em 31/12/2026; menor anúncio US$ 1160.00; 1 lojas em estoque; 1 lojas em pré-venda; pré-venda"
+          "checkedAt": "2027-01-01T08:13:36-03:00",
+          "note": "market da TCGplayer via Lorcana Compare em 01/01/2027 (preços conferidos em 2026-12-31); menor anúncio US$ 1160; 0 lojas em estoque; 1 lojas em pré-venda; pré-venda; 7 dias -7.5%, 30 dias -12.1%"
         }
       ],
       "history": [
@@ -13664,6 +14009,11 @@ window.__BIDUS__.products = {
           "date": "2026-12-31",
           "bestUS": 1160,
           "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
+          "bestUS": 1160,
+          "bestBR": null
         }
       ],
       "notes": "Display = 12 packs (Lorcana Compare). Preço oficial do pack/display não publicado. Pack avulso: TCGplayer 723335 (sem market)."
@@ -13706,6 +14056,11 @@ window.__BIDUS__.products = {
         },
         {
           "date": "2026-12-30",
+          "bestUS": null,
+          "bestBR": null
+        },
+        {
+          "date": "2027-01-01",
           "bestUS": null,
           "bestBR": null
         }
